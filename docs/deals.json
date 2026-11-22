@@ -186,8 +186,8 @@
    "sitio_web": null,
    "pais": "Colombia",
    "ciudad": null,
-   "sector": "Proptech",
-   "etapa": "seed",
+   "sector": "PropTech",
+   "etapa": "pre-seed",
    "monto_usd": 525000.0,
    "inversionistas": [
     "500 Global",
@@ -197,9 +197,9 @@
    "fundadores": [],
    "tecnologia": true,
    "calidad": 8.0,
-   "resumen": "Proptech colombiana Vuun levantó USD 525.000 en ronda seed para expandirse en mercados clave como México.",
-   "razon": "Proptech colombiana con validación de mercado (USD 525k levantados) y expansión geográfica planificada a México.",
-   "mensaje": "Hola equipo de Vuun, vimos que levantaron USD 525k para llevar su solución proptech a México. Desde Latin Leap estamos muy interesados en proptech que genera tracción real en LATAM. ¿Podríamos agendar una conversación sobre vuestros próximos pasos?",
+   "resumen": "PropTech colombiana que acaba de levantar USD 525.000 en ronda pre-seed para escalar su solución digital inmobiliaria.",
+   "razon": "Ronda pre-seed concreta ($525k USD) en proptech, sector con demanda clara en LATAM; ya levantó capital muestra viabilidad.",
+   "mensaje": "Excelente noticia sobre la ronda pre-seed de Vuun. Desde Latin Leap estamos muy interesados en proptech en Colombia. Nos encantaría conectar con ustedes para conocer el traction que han logrado y explorar cómo podemos acompañar el siguiente tramo de crecimiento.",
    "score": 94,
    "desglose": {
     "geografia": 25.0,
@@ -214,7 +214,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-15T13:03:01+00:00",
    "fecha_evidencia": "2026-11-14T21:21:50+00:00",
-   "ultima_senal": "2026-11-21T03:03:33+00:00",
+   "ultima_senal": "2026-11-22T05:51:25+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -262,6 +262,22 @@
      "titulo": "Vuun, proptech colombiana, levanta US$525.000 y va a México",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWi0zdzRFYTFHdmM3OG03Smc2cFUxbEh5ak05TGtBMU5KVlpKUzZTZ3Y5anY2eGZRcTMtZEszMUpZNFR5UWZmUzV2XzR6RmpmcmtSeC1SdkdpWkdOSk5QU2ZJLXVtR0F2b3Z5TjZfSzlKT0tjNHl5QmlBX2V5OUVtNFdhbmhTTnRYSlFGbzJwc2s?oc=5",
      "fecha": "2026-11-21T03:03:33+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 en pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXZUU01YRkZlTnZJTl8wYUFnNHZuM25kLXJuWUw0Wi1NNURubGlOQ2VYZHNnRkdYV2M5T2k3cXZ0aG1GRng4MGdHcWM1Zk5uVmg4eE9RUDlnUnJnX1RlMlJEdU5SOWRZano1Z3pUUzhCbnE5MTNrOUF6MGR2V1k5QlNzSmdqYzQyU05oZjFB?oc=5",
+     "fecha": "2026-11-22T05:51:25+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0xEM0tabXB3bjFnWkpPWDZQeWhaWGdLdW9uTlotOVY1QlFURDR5YmhmY1JjNnphdnZkcjBVRFFXVV83NGZWdGZvR2NPTXFVSFNaWnhPaHRka1c4UkdiUXp3UzVTRmllcGViLTVlR2MwbkpLazMtZ2tqcmdRN3NJMWFBZkF5OGczTTFYcQ?oc=5",
+     "fecha": "2026-11-21T01:18:27+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -2047,16 +2063,16 @@
    "sitio_web": null,
    "pais": "Chile",
    "ciudad": null,
-   "sector": "Govtech",
+   "sector": "GovTech",
    "etapa": "pre-seed",
    "monto_usd": null,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 7.0,
-   "resumen": "Ley de Datos ganó el Demo Day Govtech de Start-Up Chile, enfocada en soluciones de tecnología para gobierno.",
-   "razon": "Ganadora de Demo Day Govtech de Start-Up Chile (aceleradora reconocida en LATAM); en etapa pre-seed/seed; mercado de govtech con demanda regulatoria creciente; ubicación en Chile dentro de tesis.",
-   "mensaje": "Felicidades por ganar el Demo Day Govtech de Start-Up Chile. Nos impresiona tu enfoque en govtech y vemos una oportunidad real en el sector regulatorio de América Latina. Nos encantaría conocer más sobre tu tracción y visión a futuro. ¡Hablamos pronto!",
+   "resumen": "Startup chilena de GovTech que ganó el Demo Day de Start-Up Chile. Soluciones para gobiernos locales.",
+   "razon": "Ganadora de Demo Day de Start-Up Chile (aceleradora de prestigio), enfocada en gobiernos locales, sector en crecimiento en LATAM.",
+   "mensaje": "Felicitaciones por ganar el Demo Day de Start-Up Chile. Desde Latin Leap seguimos de cerca startups de GovTech en la región. Nos gustaría conocer más sobre cómo están escalando con gobiernos locales y conversamos sobre posibles oportunidades de inversión.",
    "score": 85,
    "desglose": {
     "geografia": 25.0,
@@ -2070,7 +2086,7 @@
    "conocido": false,
    "conocido_fuente": null,
    "primera_vista": "2026-11-20T13:25:02+00:00",
-   "fecha_evidencia": "2026-11-20T01:21:31+00:00",
+   "fecha_evidencia": "2026-11-19T21:08:00+00:00",
    "ultima_senal": "2026-11-20T02:48:03+00:00",
    "senales": [
     {
@@ -2088,6 +2104,14 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkpmR0FDUUdoRTh1TWFwc0RTRG5VcTBSNkc2azJrVkdyWnprUkljZkg3bHpJbXdkTTk1LWxtNklHMVgyMHVDR1dfT2ZTS29DcjlKVFhxZkt6MnZjLURlcVozcURzWGF5bEg1T2xTd3lrNEJsaHZmU2dqMGIzVUdsM2ZRYjVtNF9sb1VTMG4zNA?oc=5",
      "fecha": "2026-11-20T01:21:31+00:00",
      "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Startup Ley de Datos gana el Demo Day de Start-Up Chile para gobiernos locales",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1JLMWRhWkhlZWhlRkRnR0tUaEltV3hEenBlSUtJeDVqZTk4RGRVekRwa1MwTm1mZFVXSFBXT0JCUXQ3UDhGc3E2TW9NQW1ESnY2Tlp6VHZGV3U1VDZtc052Sy1ITzFHT1hzT2NPRVotbzh0b0ZkVzBLQjZ4elUtdVJUUThHS0w2bVdxUmdxWDc5OVcyVGRYWmhTMjB3VGRSVjB2LUtn?oc=5",
+     "fecha": "2026-11-19T21:08:00+00:00",
+     "medio": "EntrepreNerd"
     }
    ],
    "motor": "llm"
@@ -9901,13 +9925,13 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-11-21T13:07:24+00:00",
+  "actualizado": "2026-11-22T13:05:20+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 73,
-  "prioridad_a_30d": 20,
-  "incremento_vs_baseline": 1.217,
-  "cumplimiento_meta": 12.17,
+  "calificados_30d": 66,
+  "prioridad_a_30d": 19,
+  "incremento_vs_baseline": 1.1,
+  "cumplimiento_meta": 11.0,
   "total_deals": 209,
   "total_calificados": 136,
   "conocidos_detectados": 2,
@@ -9950,84 +9974,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-10-24T04:26:10+00:00",
-    "fin": "2026-10-24T04:33:14+00:00",
-    "senales_crudas": 379,
-    "descartadas_prefiltro": 159,
-    "procesadas": 200,
-    "deals_nuevos": 71,
-    "calificados_nuevos": 54,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 277,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 6,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 1,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 51,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-10-24T12:48:59+00:00",
     "fin": "2026-10-24T12:50:07+00:00",
@@ -12268,6 +12214,84 @@
       "fuente": "Google News",
       "ok": true,
       "senales": 163,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 36,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-11-22T13:04:29+00:00",
+    "fin": "2026-11-22T13:05:20+00:00",
+    "senales_crudas": 242,
+    "descartadas_prefiltro": 94,
+    "procesadas": 5,
+    "deals_nuevos": 0,
+    "calificados_nuevos": 0,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 12,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 162,
       "error": null
      },
      {

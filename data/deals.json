@@ -8147,6 +8147,22 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWi0zdzRFYTFHdmM3OG03Smc2cFUxbEh5ak05TGtBMU5KVlpKUzZTZ3Y5anY2eGZRcTMtZEszMUpZNFR5UWZmUzV2XzR6RmpmcmtSeC1SdkdpWkdOSk5QU2ZJLXVtR0F2b3Z5TjZfSzlKT0tjNHl5QmlBX2V5OUVtNFdhbmhTTnRYSlFGbzJwc2s?oc=5",
     "fecha": "2026-11-21T03:03:33+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vuun, proptech colombiana, levanta US$525.000 en pre-seed",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXZUU01YRkZlTnZJTl8wYUFnNHZuM25kLXJuWUw0Wi1NNURubGlOQ2VYZHNnRkdYV2M5T2k3cXZ0aG1GRng4MGdHcWM1Zk5uVmg4eE9RUDlnUnJnX1RlMlJEdU5SOWRZano1Z3pUUzhCbnE5MTNrOUF6MGR2V1k5QlNzSmdqYzQyU05oZjFB?oc=5",
+    "fecha": "2026-11-22T05:51:25+00:00",
+    "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0xEM0tabXB3bjFnWkpPWDZQeWhaWGdLdW9uTlotOVY1QlFURDR5YmhmY1JjNnphdnZkcjBVRFFXVV83NGZWdGZvR2NPTXFVSFNaWnhPaHRka1c4UkdiUXp3UzVTRmllcGViLTVlR2MwbkpLazMtZ2tqcmdRN3NJMWFBZkF5OGczTTFYcQ?oc=5",
+    "fecha": "2026-11-21T01:18:27+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [
@@ -8159,15 +8175,15 @@
   "motor": "llm",
   "empresa": "Vuun",
   "pais": "Colombia",
-  "sector": "Proptech",
-  "etapa": "seed",
+  "sector": "PropTech",
+  "etapa": "pre-seed",
   "monto_usd": 525000.0,
   "tecnologia": true,
-  "resumen": "Proptech colombiana Vuun levantó USD 525.000 en ronda seed para expandirse en mercados clave como México.",
-  "mensaje": "Hola equipo de Vuun, vimos que levantaron USD 525k para llevar su solución proptech a México. Desde Latin Leap estamos muy interesados en proptech que genera tracción real en LATAM. ¿Podríamos agendar una conversación sobre vuestros próximos pasos?",
-  "razon": "Proptech colombiana con validación de mercado (USD 525k levantados) y expansión geográfica planificada a México.",
+  "resumen": "PropTech colombiana que acaba de levantar USD 525.000 en ronda pre-seed para escalar su solución digital inmobiliaria.",
+  "mensaje": "Excelente noticia sobre la ronda pre-seed de Vuun. Desde Latin Leap estamos muy interesados en proptech en Colombia. Nos encantaría conectar con ustedes para conocer el traction que han logrado y explorar cómo podemos acompañar el siguiente tramo de crecimiento.",
+  "razon": "Ronda pre-seed concreta ($525k USD) en proptech, sector con demanda clara en LATAM; ya levantó capital muestra viabilidad.",
   "fecha_evidencia": "2026-11-14T21:21:50+00:00",
-  "ultima_senal": "2026-11-21T03:03:33+00:00",
+  "ultima_senal": "2026-11-22T05:51:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 94,
@@ -9002,6 +9018,14 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkpmR0FDUUdoRTh1TWFwc0RTRG5VcTBSNkc2azJrVkdyWnprUkljZkg3bHpJbXdkTTk1LWxtNklHMVgyMHVDR1dfT2ZTS29DcjlKVFhxZkt6MnZjLURlcVozcURzWGF5bEg1T2xTd3lrNEJsaHZmU2dqMGIzVUdsM2ZRYjVtNF9sb1VTMG4zNA?oc=5",
     "fecha": "2026-11-20T01:21:31+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup Ley de Datos gana el Demo Day de Start-Up Chile para gobiernos locales",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1JLMWRhWkhlZWhlRkRnR0tUaEltV3hEenBlSUtJeDVqZTk4RGRVekRwa1MwTm1mZFVXSFBXT0JCUXQ3UDhGc3E2TW9NQW1ESnY2Tlp6VHZGV3U1VDZtc052Sy1ITzFHT1hzT2NPRVotbzh0b0ZkVzBLQjZ4elUtdVJUUThHS0w2bVdxUmdxWDc5OVcyVGRYWmhTMjB3VGRSVjB2LUtn?oc=5",
+    "fecha": "2026-11-19T21:08:00+00:00",
+    "medio": "EntrepreNerd"
    }
   ],
   "inversionistas": [],
@@ -9010,13 +9034,13 @@
   "motor": "llm",
   "empresa": "Ley de Datos",
   "pais": "Chile",
-  "sector": "Govtech",
+  "sector": "GovTech",
   "etapa": "pre-seed",
   "tecnologia": true,
-  "resumen": "Ley de Datos ganó el Demo Day Govtech de Start-Up Chile, enfocada en soluciones de tecnología para gobierno.",
-  "mensaje": "Felicidades por ganar el Demo Day Govtech de Start-Up Chile. Nos impresiona tu enfoque en govtech y vemos una oportunidad real en el sector regulatorio de América Latina. Nos encantaría conocer más sobre tu tracción y visión a futuro. ¡Hablamos pronto!",
-  "razon": "Ganadora de Demo Day Govtech de Start-Up Chile (aceleradora reconocida en LATAM); en etapa pre-seed/seed; mercado de govtech con demanda regulatoria creciente; ubicación en Chile dentro de tesis.",
-  "fecha_evidencia": "2026-11-20T01:21:31+00:00",
+  "resumen": "Startup chilena de GovTech que ganó el Demo Day de Start-Up Chile. Soluciones para gobiernos locales.",
+  "mensaje": "Felicitaciones por ganar el Demo Day de Start-Up Chile. Desde Latin Leap seguimos de cerca startups de GovTech en la región. Nos gustaría conocer más sobre cómo están escalando con gobiernos locales y conversamos sobre posibles oportunidades de inversión.",
+  "razon": "Ganadora de Demo Day de Start-Up Chile (aceleradora de prestigio), enfocada en gobiernos locales, sector en crecimiento en LATAM.",
+  "fecha_evidencia": "2026-11-19T21:08:00+00:00",
   "ultima_senal": "2026-11-20T02:48:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
