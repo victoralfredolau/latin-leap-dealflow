@@ -2908,6 +2908,57 @@
    "motor": "reglas"
   },
   {
+   "key": "d:imagemaker.com",
+   "empresa": "Imagemaker",
+   "sitio_web": "https://www.imagemaker.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Nos llamamos Makers. Somos un equipo de especialistas apasionados por la tecnología y reconocidos en la industria por nuestra dedicación, alta calidad técnica y un fuerte compromiso con nuestros clientes. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-23T16:43:32+00:00",
+   "ultima_senal": "2026-11-23T12:12:32+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Imagemaker está contratando: Back-end Developer Java Semi Senior",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-backend-java-semi-senior-imagemaker-santiago",
+     "fecha": "2026-10-23T16:43:32+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Imagemaker está contratando: Desarrollador Full-Stack Java / React Senior Cl",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-java-react-senior-cl-imagemaker-santiago",
+     "fecha": "2026-11-23T12:12:32+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:42labs.cl",
    "empresa": "42Labs",
    "sitio_web": "https://www.42labs.cl",
@@ -3436,7 +3487,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-11T13:21:52+00:00",
    "fecha_evidencia": "2026-11-10T15:57:51+00:00",
-   "ultima_senal": "2026-11-10T15:57:51+00:00",
+   "ultima_senal": "2026-11-23T13:11:27+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -3444,6 +3495,14 @@
      "titulo": "Agilistik está contratando: IT Specialist (Oracle/Unix)",
      "url": "https://www.getonbrd.com/jobs/it-specialist-oracle-unix-agilistik-santiago",
      "fecha": "2026-11-10T15:57:51+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agilistik está contratando: IT Specialist",
+     "url": "https://www.getonbrd.com/jobs/it-specialist-agilistik-santiago",
+     "fecha": "2026-11-23T13:11:27+00:00",
      "medio": null
     }
    ],
@@ -4115,49 +4174,6 @@
      "titulo": "Niuro está contratando: GTM Engineer, Senior Back-end Developer (.NET), AWS Infrastructure Engineer, AI Infrastructure Platform Engineer, Senior Cloud Engineer, Senior Web Designer & D",
      "url": "https://www.getonbrd.com/jobs/web-designer-design-first-react-typescript-niuro-remote",
      "fecha": "2026-10-22T21:15:48+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:imagemaker.com",
-   "empresa": "Imagemaker",
-   "sitio_web": "https://www.imagemaker.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Nos llamamos Makers. Somos un equipo de especialistas apasionados por la tecnología y reconocidos en la industria por nuestra dedicación, alta calidad técnica y un fuerte compromiso con nuestros clientes. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-23T16:43:32+00:00",
-   "ultima_senal": "2026-10-23T16:43:32+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Imagemaker está contratando: Back-end Developer Java Semi Senior",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-backend-java-semi-senior-imagemaker-santiago",
-     "fecha": "2026-10-23T16:43:32+00:00",
      "medio": null
     }
    ],
@@ -5598,6 +5614,92 @@
    "motor": "llm"
   },
   {
+   "key": "n:grabrfi",
+   "empresa": "GrabrFi",
+   "sitio_web": null,
+   "pais": "Argentina",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "La fintech GrabrFi, con sede en San Francisco, cerró una ronda de US$6 millones liderada por Bling Capital, con participación de BDev Ventures, vehículo de inversión de los fundadores de la firma de software de origen argentino BairesDev. A",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-23T12:30:00+00:00",
+   "ultima_senal": "2026-11-23T12:30:00+00:00",
+   "senales": [
+    {
+     "fuente": "Startups Latam",
+     "tipo": "noticia",
+     "titulo": "GrabrFi levanta US$6 millones liderados por Bling Capital tras superar US$1.000 millones en transacciones",
+     "url": "https://startupslatam.com/grabrfi-levanta-us6-millones-liderados-por-bling-capital-tras-superar-us1-000-millones-en-transacciones/",
+     "fecha": "2026-11-23T12:30:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:swissroboticsstartupcoprod",
+   "empresa": "Swiss Robotics Startup coprod",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Swiss Robotics Startup coprod Raises $6M in Pre-Seed Funding to Simplify Custom Robot Hardware Development AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-23T13:21:36+00:00",
+   "ultima_senal": "2026-11-23T13:21:36+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Swiss Robotics Startup coprod Raises $6M in Pre-Seed Funding to Simplify Custom Robot Hardware Development",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSExoZlJpSmw3ajlnUUhEYTlWaU1aUU0zdFlNNjJrVHlBRlZPTVNRd0NmYjBVZmNWaFprQ0RTYzcyM05yeWxoYXJRZ205N0xRbWh2LXR3WGtscUN1X2tKN2JSRDlKN0xKNV9aTjNubldfTERPWTZxYmh6SlpBbzNxemVFbVFIZXdpNDRPeVFzNnNrSGJ3Ry0zUmV1dEVrV1lEa2w0bnhYOGhDVXg2RWVJclJ4aUp2MWVWZkNXY0wyOUJTSjZnSzdJRkkwbXlpSjFzS0hMSTFLd0Z6UkU?oc=5",
+     "fecha": "2026-11-23T13:21:36+00:00",
+     "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:neofleetcapital",
    "empresa": "NeoFleet Capital",
    "sitio_web": null,
@@ -6474,6 +6576,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:ainwater",
+   "empresa": "Ainwater",
+   "sitio_web": null,
+   "pais": "Paraguay",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Ainwater cierra ronda con fondo paraguayo y el de Karina von Baer para crecer en Brasil Diario Financiero",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 61,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-23T07:00:00+00:00",
+   "ultima_senal": "2026-11-23T07:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Ainwater cierra ronda con fondo paraguayo y el de Karina von Baer para crecer en Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVA4N2VxN3hVWGxXa2dhRzJBM0R5MHJ1SkJrNkJ6Nlpyc01qV1B2NEp5aUhPczNRSTE3aDVuQ2ttbDU1V2FsWUJ0SlZJUU94cHJEeWlhWnVNd0t3bG9IZENVbVZGZUZhcEVwTmlXWVBVc1JxVl81VEVLb0dPRnV2bS15cFllMDJTMnNhc0lZenUybVVXRWkyNXk4UW94LWdydFFFaHFRSEZZV1dFRERQZ0Z4WDJYVUgz?oc=5",
+     "fecha": "2026-11-23T07:00:00+00:00",
+     "medio": "Diario Financiero"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:palomma",
    "empresa": "Palomma",
    "sitio_web": null,
@@ -6886,21 +7031,24 @@
    "motor": "llm"
   },
   {
-   "key": "n:sevamoney",
-   "empresa": "Seva Money",
+   "key": "n:artiso",
+   "empresa": "Artiso",
    "sitio_web": null,
-   "pais": "desconocido",
+   "pais": "España",
    "ciudad": null,
-   "sector": "Fintech/Remesas",
-   "etapa": "seed",
-   "monto_usd": 5000000.0,
-   "inversionistas": [],
+   "sector": "IA",
+   "etapa": "pre-seed",
+   "monto_usd": 3400000.0,
+   "inversionistas": [
+    "Criteria",
+    "Criteria Venture Tech"
+   ],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 7.0,
-   "resumen": "Seva Money ofrece una solución fintech enfocada en el lado receptor de remesas internacionales.",
-   "razon": "Seed round de USD 5M en fintech de remesas, sector relevante para LatAm; sin embargo, no se confirma país latinoamericano en el texto.",
-   "mensaje": "Hola equipo de Seva Money, vimos que levantaron USD 5M en seed para transformar el flujo de remesas. Desde Latin Leap estamos muy interesados en soluciones fintech con tracción en la región. ¿Les gustaría conversar sobre oportunidades de expansión o próxima ronda?",
+   "resumen": "Startup de IA que levantó capital junto a otros emprendimientos en ronda conjunta.",
+   "razon": "Ronda en IA, monto reportado en EUR (~5.5M) sin conversión clara a USD; ubicación geográfica no mencionada; etapa pre-seed estimada por el contexto de noticia.",
+   "mensaje": "Hemos visto que Artiso está levantando capital en el ecosistema IA. Si tienen operaciones en América Latina hispanohablante, nos encantaría conocer más sobre vuestra propuesta y trayectoria.",
    "score": 64,
    "desglose": {
     "geografia": 0.0,
@@ -6913,17 +7061,57 @@
    "en_tesis": false,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-11-21T13:07:24+00:00",
-   "fecha_evidencia": "2026-11-09T13:26:02+00:00",
-   "ultima_senal": "2026-11-09T13:26:02+00:00",
+   "primera_vista": "2026-10-28T13:06:20+00:00",
+   "fecha_evidencia": "2026-10-28T10:39:09+00:00",
+   "ultima_senal": "2026-11-16T08:00:21+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Seva Money raises $5M seed to serve the receiving end of remittances",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0tWUXdpR2k5TEwwT1RZQi01Vld3Si11djUzWEpLMVBMb1gtVUdhQ3FndnkyOW4zSUtOVzFVTFlFc1hfaV9hczZhZ09DbnlzbFY1MmRCc29IUmVkZW9DU21GZk4ycENEY2NDSTBSa0k0QVVTcmlsNTN0R09icEJ4ejZmTFIyQ2VqdXNCeTlwRXY1VGRUWGliS3RrT1B3bEhRQ1cw?oc=5",
-     "fecha": "2026-11-09T13:26:02+00:00",
-     "medio": "Dealroom"
+     "titulo": "Artiso capta más de 3 millones en una ronda pre-semilla liderada por Criteria Venture Tech",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcWdjNG5aWnRJaGQzdUV2REt3b3JVakh3YmJNOXVON19pSnU5RXlGUGxyMTdQLVk1QjdHMDFzSkZPaDJIbE1JYU9mZlF1UFppOWMzV2NRSnZ6UE1rUjVrWWRYbHpvVTdxWTN4TnNqdERRREpLdkNad3QwSHg0eFRlWGd4SHp2OFhDSEVtTjdWa29GSGVSdGR4eW5jczlGT0ZwR2xoTEg1YzU0bWw0VlhUSDVFVk1faDFBLUd2QnRyU0hjaE83WWV0T9IByAFBVV95cUxPcWdjNG5aWnRJaGQzdUV2REt3b3JVakh3YmJNOXVON19pSnU5RXlGUGxyMTdQLVk1QjdHMDFzSkZPaDJIbE1JYU9mZlF1UFppOWMzV2NRSnZ6UE1rUjVrWWRYbHpvVTdxWTN4TnNqdERRREpLdkNad3QwSHg0eFRlWGd4SHp2OFhDSEVtTjdWa29GSGVSdGR4eW5jczlGT0ZwR2xoTEg1YzU0bWw0VlhUSDVFVk1faDFBLUd2QnRyU0hjaE83WWV0Tw?oc=5",
+     "fecha": "2026-10-28T10:39:09+00:00",
+     "medio": "Demócrata"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Artiso AI levanta 3 millones en su ronda pre-seed con Criteria para aplicar la IA al diseño de moda",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53NkxYOUVDa01ST0tuYXZiQmNxaFBOd09iVzFCVHgtTWg2OEgxdWg1dlNkTnVjNm0xaGFTR1FKZ0JjSVBnYzZLNnMtUmNIY3hERklVTHRZVkh2Sk1HNG1JT2Jfb3dHNlE1bGp4aFNYSldzVWJl?oc=5",
+     "fecha": "2026-10-28T20:15:36+00:00",
+     "medio": "Merca2.es"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Artiso capta más de 3 millones en una ronda pre-semilla liderada por Criteria Venture Tech",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMlI5QXYyTHdKd1hrOHFrelJHcGQtNGpCU0FHQTBhYmhqcG9lMElnZnlKN0pfRHY5Ny1DdVg2RHNKendWYjRDbEhzcEw5bFY2TmtYblFTXy1HNTBCb2ltbHZPV0xUMElDaHlfUVcxdVpmYUZlM2lkQWx3UElJbnl1S2l5UEJnWXFxdFMxX0JvNlFjeVRxOEtLYThKbFNySElKdE9rQkE5c0xHRWxQblZwLTI4TDdaZWM2NkQtOFRLeUE0T03SAcgBQVVfeXFMT3FnYzRuWlp0SWhkM3VFdkRLd29yVWpId2JiTTl1TjdfaUp1OUV5RlBscjE3UC1ZNUI3RzAxc0pGT2gySGxNSWFPZmZRdVBaaTljM1djUUp2elBNa1I1a1lkWGx6b1U3cVkzeE5zanREUURKS3ZDWnd0MEh4NHhUZVhneEh6djhYQ0hFbU43VmtvRkhlUnRkeHluY3M5Rk9GcEdsaExINWM1NG1sNFZYVEg1RVZNX2gxQS1HdkJ0clNIY2hPN1lldE8?oc=5",
+     "fecha": "2026-10-28T10:39:09+00:00",
+     "medio": "Demócrata"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Artiso, Talky Labs e YK-Robotics levantan 5,5M€ en IA",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzF1MEthYmZCS1VmNTFvMWlFY0JzWGhwelpFU2RkMVdfaTVGUG14VzZrMWdUeUQtaW9jNWRTa0V5a19WTm9RZzNsRXB6WjVTR2dHUUQxSURNZnlHNHpSejE1alFibmtHSWZSRzF4YzhGSmpLb2loRXk2ZTdkZE1JNmRPa19wV0d2M3c?oc=5",
+     "fecha": "2026-11-03T12:06:37+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Artiso raises more than $3.4m in pre-seed funding for AI fashion platform",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MaVZCX1hSR1hqdkVuUGJqaVhfM3NlV284QnNQY3ZYUmhOXzBXZDNuTjYxRTRLYlFDaXBkSEM2c2ZfVzljZG1EbnNNRUpORmItQnluNUpIR3FfclhzR1A3NkVOMmRpUU0?oc=5",
+     "fecha": "2026-11-04T11:08:22+00:00",
+     "medio": "Just Style"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Artiso cierra una ronda pre-semilla de más de 3 millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX25XQ1lnUVRaZk4xOFVqczlSOXQ3VGRKVS1LNUdQWmdVZUNOMUtTVUZnQ3ROcG5WN19sTXR2MFk2WWNReFBaWVdZX0ZuamFNVm90dG5GYWM5ZllmNFJidVM2X01IZW5UQ1lSNDNRTEFCbm1VdjlIUi15YUVDdDhpNQ?oc=5",
+     "fecha": "2026-11-16T08:00:21+00:00",
+     "medio": "MuyPymes"
     }
    ],
    "motor": "llm"
@@ -7015,24 +7203,21 @@
    "motor": "llm"
   },
   {
-   "key": "n:artiso",
-   "empresa": "Artiso",
+   "key": "n:sevamoney",
+   "empresa": "Seva Money",
    "sitio_web": null,
-   "pais": "España",
+   "pais": "desconocido",
    "ciudad": null,
-   "sector": "IA",
-   "etapa": "pre-seed",
-   "monto_usd": 3400000.0,
-   "inversionistas": [
-    "Criteria",
-    "Criteria Venture Tech"
-   ],
+   "sector": "Fintech/Remesas",
+   "etapa": "seed",
+   "monto_usd": 5000000.0,
+   "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 7.0,
-   "resumen": "Startup de IA que levantó capital junto a otros emprendimientos en ronda conjunta.",
-   "razon": "Ronda en IA, monto reportado en EUR (~5.5M) sin conversión clara a USD; ubicación geográfica no mencionada; etapa pre-seed estimada por el contexto de noticia.",
-   "mensaje": "Hemos visto que Artiso está levantando capital en el ecosistema IA. Si tienen operaciones en América Latina hispanohablante, nos encantaría conocer más sobre vuestra propuesta y trayectoria.",
+   "resumen": "Seva Money ofrece una solución fintech enfocada en el lado receptor de remesas internacionales.",
+   "razon": "Seed round de USD 5M en fintech de remesas, sector relevante para LatAm; sin embargo, no se confirma país latinoamericano en el texto.",
+   "mensaje": "Hola equipo de Seva Money, vimos que levantaron USD 5M en seed para transformar el flujo de remesas. Desde Latin Leap estamos muy interesados en soluciones fintech con tracción en la región. ¿Les gustaría conversar sobre oportunidades de expansión o próxima ronda?",
    "score": 63,
    "desglose": {
     "geografia": 0.0,
@@ -7045,49 +7230,17 @@
    "en_tesis": false,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-10-28T13:06:20+00:00",
-   "fecha_evidencia": "2026-10-28T10:39:09+00:00",
-   "ultima_senal": "2026-11-04T11:08:22+00:00",
+   "primera_vista": "2026-11-21T13:07:24+00:00",
+   "fecha_evidencia": "2026-11-09T13:26:02+00:00",
+   "ultima_senal": "2026-11-09T13:26:02+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Artiso capta más de 3 millones en una ronda pre-semilla liderada por Criteria Venture Tech",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcWdjNG5aWnRJaGQzdUV2REt3b3JVakh3YmJNOXVON19pSnU5RXlGUGxyMTdQLVk1QjdHMDFzSkZPaDJIbE1JYU9mZlF1UFppOWMzV2NRSnZ6UE1rUjVrWWRYbHpvVTdxWTN4TnNqdERRREpLdkNad3QwSHg0eFRlWGd4SHp2OFhDSEVtTjdWa29GSGVSdGR4eW5jczlGT0ZwR2xoTEg1YzU0bWw0VlhUSDVFVk1faDFBLUd2QnRyU0hjaE83WWV0T9IByAFBVV95cUxPcWdjNG5aWnRJaGQzdUV2REt3b3JVakh3YmJNOXVON19pSnU5RXlGUGxyMTdQLVk1QjdHMDFzSkZPaDJIbE1JYU9mZlF1UFppOWMzV2NRSnZ6UE1rUjVrWWRYbHpvVTdxWTN4TnNqdERRREpLdkNad3QwSHg0eFRlWGd4SHp2OFhDSEVtTjdWa29GSGVSdGR4eW5jczlGT0ZwR2xoTEg1YzU0bWw0VlhUSDVFVk1faDFBLUd2QnRyU0hjaE83WWV0Tw?oc=5",
-     "fecha": "2026-10-28T10:39:09+00:00",
-     "medio": "Demócrata"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Artiso AI levanta 3 millones en su ronda pre-seed con Criteria para aplicar la IA al diseño de moda",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53NkxYOUVDa01ST0tuYXZiQmNxaFBOd09iVzFCVHgtTWg2OEgxdWg1dlNkTnVjNm0xaGFTR1FKZ0JjSVBnYzZLNnMtUmNIY3hERklVTHRZVkh2Sk1HNG1JT2Jfb3dHNlE1bGp4aFNYSldzVWJl?oc=5",
-     "fecha": "2026-10-28T20:15:36+00:00",
-     "medio": "Merca2.es"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Artiso capta más de 3 millones en una ronda pre-semilla liderada por Criteria Venture Tech",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMlI5QXYyTHdKd1hrOHFrelJHcGQtNGpCU0FHQTBhYmhqcG9lMElnZnlKN0pfRHY5Ny1DdVg2RHNKendWYjRDbEhzcEw5bFY2TmtYblFTXy1HNTBCb2ltbHZPV0xUMElDaHlfUVcxdVpmYUZlM2lkQWx3UElJbnl1S2l5UEJnWXFxdFMxX0JvNlFjeVRxOEtLYThKbFNySElKdE9rQkE5c0xHRWxQblZwLTI4TDdaZWM2NkQtOFRLeUE0T03SAcgBQVVfeXFMT3FnYzRuWlp0SWhkM3VFdkRLd29yVWpId2JiTTl1TjdfaUp1OUV5RlBscjE3UC1ZNUI3RzAxc0pGT2gySGxNSWFPZmZRdVBaaTljM1djUUp2elBNa1I1a1lkWGx6b1U3cVkzeE5zanREUURKS3ZDWnd0MEh4NHhUZVhneEh6djhYQ0hFbU43VmtvRkhlUnRkeHluY3M5Rk9GcEdsaExINWM1NG1sNFZYVEg1RVZNX2gxQS1HdkJ0clNIY2hPN1lldE8?oc=5",
-     "fecha": "2026-10-28T10:39:09+00:00",
-     "medio": "Demócrata"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Artiso, Talky Labs e YK-Robotics levantan 5,5M€ en IA",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzF1MEthYmZCS1VmNTFvMWlFY0JzWGhwelpFU2RkMVdfaTVGUG14VzZrMWdUeUQtaW9jNWRTa0V5a19WTm9RZzNsRXB6WjVTR2dHUUQxSURNZnlHNHpSejE1alFibmtHSWZSRzF4YzhGSmpLb2loRXk2ZTdkZE1JNmRPa19wV0d2M3c?oc=5",
-     "fecha": "2026-11-03T12:06:37+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Artiso raises more than $3.4m in pre-seed funding for AI fashion platform",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MaVZCX1hSR1hqdkVuUGJqaVhfM3NlV284QnNQY3ZYUmhOXzBXZDNuTjYxRTRLYlFDaXBkSEM2c2ZfVzljZG1EbnNNRUpORmItQnluNUpIR3FfclhzR1A3NkVOMmRpUU0?oc=5",
-     "fecha": "2026-11-04T11:08:22+00:00",
-     "medio": "Just Style"
+     "titulo": "Seva Money raises $5M seed to serve the receiving end of remittances",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0tWUXdpR2k5TEwwT1RZQi01Vld3Si11djUzWEpLMVBMb1gtVUdhQ3FndnkyOW4zSUtOVzFVTFlFc1hfaV9hczZhZ09DbnlzbFY1MmRCc29IUmVkZW9DU21GZk4ycENEY2NDSTBSa0k0QVVTcmlsNTN0R09icEJ4ejZmTFIyQ2VqdXNCeTlwRXY1VGRUWGliS3RrT1B3bEhRQ1cw?oc=5",
+     "fecha": "2026-11-09T13:26:02+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "llm"
@@ -8452,6 +8605,49 @@
    "motor": "llm"
   },
   {
+   "key": "n:coprod",
+   "empresa": "coprod",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "coprod Raises $6M to Make Robot Hardware as Easy to Build as Software PR Newswire",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-23T09:00:00+00:00",
+   "ultima_senal": "2026-11-23T09:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "coprod Raises $6M to Make Robot Hardware as Easy to Build as Software",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVjJoR0d5UFpEeVdOMVhfSFVqQm5hNXRoM0hqakVUR1dQUVlvVVF0YzNCUFVuRHZzRUFVRzJ4VEpsWUpIeHRES0F3SVJUNVFCV25hbHJ1VlhxbTZGUGF1Qm9BU3IxTGU2Wk5tV0xZNDcxUF9zMnNXM0QwM3g1c21RUXpLVllIb09GMDROWm5kUkFPY2otR2tuY2ZmOThBMGY4QWhSenJOTnZuWWd5V1BGa3A4VXZDS0tvYWl0ZDNlVnMyUQ?oc=5",
+     "fecha": "2026-11-23T09:00:00+00:00",
+     "medio": "PR Newswire"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:flai",
    "empresa": "Flai",
    "sitio_web": null,
@@ -9145,6 +9341,92 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTY0M1dNT2tiS2JOaGVCLTZ5OU5yOGxxTGhOU0Jxa0pJdEM1cnNSbl80azRJTU9IMWR6TUtzLTRuaTllZThVMnJyNEZrUjNXR3FfNUg4d2FFb1I4Y1d2Y0M1ZEdwUXk5cy10a1BrUU93OGxMQXc5REFqOHkyME8tOEpnMnI1WEtEaGtEY0NR?oc=5",
      "fecha": "2026-11-16T05:28:57+00:00",
      "medio": "MLQ.ai"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:xlue",
+   "empresa": "Xlue",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 35000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Xlue levanta US$35M para su IA que predice riesgo de cáncer El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-22T18:33:29+00:00",
+   "ultima_senal": "2026-11-22T18:33:29+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Xlue levanta US$35M para su IA que predice riesgo de cáncer",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdE1vdWpndmZXeXR1dU9Bc3FTUGFLMTE3RUNKYzYzTjFZblkwbEZnXzV4VHdVWVZ4WXBsUkp1dzB5RFhZZ0hmZGlFVXhSTTNXVGpwQVkxN0tZN1h4NkFMWTdnOHVScW5tNERLUFZxUlpXQ3FlMFpTTzZNbHJldHBXZldoSUxRNjdBZjZ6VEp1eUhkY2M?oc=5",
+     "fecha": "2026-11-22T18:33:29+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:genesis",
+   "empresa": "Genesis AI",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 500000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Genesis AI levanta US$500M con un robot sin cabeza El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-21T11:21:41+00:00",
+   "ultima_senal": "2026-11-21T11:21:41+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Genesis AI levanta US$500M con un robot sin cabeza",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkxUU1Y3U0hYUkk0YU9QZWxJaU9yM3Q3VExULThjRHliUGwyR2I0R0VuZzVial9jN1lOOW9sNkZ4MmlhTUJuQk42MktVN0pYSXRwVjhIQ1dJQnFMby1GOXpoLXoxYmZrNXBTVFRuT21HRlJhb1oycHJ6emFfUTJnWDBzdHQ4Nlk?oc=5",
+     "fecha": "2026-11-21T11:21:41+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -9925,18 +10207,17 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-11-22T13:05:20+00:00",
+  "actualizado": "2026-11-23T13:32:34+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 66,
+  "calificados_30d": 64,
   "prioridad_a_30d": 19,
-  "incremento_vs_baseline": 1.1,
-  "cumplimiento_meta": 11.0,
-  "total_deals": 209,
-  "total_calificados": 136,
+  "incremento_vs_baseline": 1.067,
+  "cumplimiento_meta": 10.67,
+  "total_deals": 215,
+  "total_calificados": 139,
   "conocidos_detectados": 2,
   "por_semana": {
-   "2025-06-30": 1,
    "2025-10-13": 1,
    "2026-05-25": 1,
    "2026-07-20": 1,
@@ -9947,21 +10228,22 @@
    "2026-10-26": 21,
    "2026-11-02": 12,
    "2026-11-09": 12,
-   "2026-11-16": 16
+   "2026-11-16": 16,
+   "2026-11-23": 3
   },
   "por_fuente": {
-   "Google News": 66,
+   "Google News": 68,
    "Get on Board": 60,
+   "Startups Latam": 7,
    "LatamList": 6,
    "Y Combinator": 6,
-   "Startups Latam": 6,
    "Techla Media": 1,
    "Contxto": 1
   },
   "por_pais": {
    "Chile": 58,
-   "?": 29,
-   "Argentina": 14,
+   "?": 30,
+   "Argentina": 15,
    "México": 12,
    "Colombia": 10,
    "Uruguay": 3,
@@ -9971,87 +10253,10 @@
    "Panamá": 1,
    "Costa Rica": 1,
    "Bolivia": 1,
-   "Ecuador": 1
+   "Ecuador": 1,
+   "Paraguay": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-10-24T12:48:59+00:00",
-    "fin": "2026-10-24T12:50:07+00:00",
-    "senales_crudas": 376,
-    "descartadas_prefiltro": 157,
-    "procesadas": 13,
-    "deals_nuevos": 2,
-    "calificados_nuevos": 1,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 274,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 6,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 1,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 51,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-10-25T12:48:15+00:00",
     "fin": "2026-10-25T12:49:33+00:00",
@@ -12310,6 +12515,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 36,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-11-23T13:30:35+00:00",
+    "fin": "2026-11-23T13:32:34+00:00",
+    "senales_crudas": 246,
+    "descartadas_prefiltro": 97,
+    "procesadas": 16,
+    "deals_nuevos": 6,
+    "calificados_nuevos": 3,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 11,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 166,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 37,
       "error": null
      }
     ]
