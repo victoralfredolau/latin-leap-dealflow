@@ -849,6 +849,14 @@
     "url": "https://www.getonbrd.com/jobs/data-governance-gcp-dsac-chile-remote",
     "fecha": "2026-10-24T13:42:15+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "DSAC Chile está contratando: Líder Técnico de Datos AWS",
+    "url": "https://www.getonbrd.com/jobs/lider-tecnico-de-datos-aws-dsac-chile-santiago",
+    "fecha": "2026-11-23T21:06:25+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -866,15 +874,15 @@
   "mensaje": "Nos atrae el enfoque de DSAC Chile en IA y automatización para empresas en LATAM. Vemos que están contratando talento senior, lo que sugiere momentum. Nos gustaría conocer la tracción actual y visión de scaling. ¿Disponibles para una conversación en el próximo mes?",
   "razon": "Startup tecnológica chilena con foco en IA, ciberseguridad y automatización; equipo creciente; temas de alto impacto para empresas LATAM.",
   "fecha_evidencia": "2026-10-07T17:08:06+00:00",
-  "ultima_senal": "2026-10-24T13:42:15+00:00",
+  "ultima_senal": "2026-11-23T21:06:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 85,
+  "score": 86,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -1257,6 +1265,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-java-react-senior-cl-imagemaker-santiago",
     "fecha": "2026-11-23T12:12:32+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Imagemaker está contratando: Ingeniero DevOps Cl",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-devops-cl-imagemaker-santiago",
+    "fecha": "2026-11-24T22:22:37+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1271,7 +1287,7 @@
   "resumen": "Nos llamamos Makers. Somos un equipo de especialistas apasionados por la tecnología y reconocidos en la industria por nuestra dedicación, alta calidad técnica y un fuerte compromiso con nuestros clientes. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T16:43:32+00:00",
-  "ultima_senal": "2026-11-23T12:12:32+00:00",
+  "ultima_senal": "2026-11-24T22:22:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1613,6 +1629,14 @@
     "url": "https://www.getonbrd.com/jobs/product-designer-bice-vida-santiago-137c",
     "fecha": "2026-11-03T19:13:25+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "BICE VIDA está contratando: Analista Senior de Riesgos Técnicos, Product Designer Beliv",
+    "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
+    "fecha": "2026-11-17T15:54:57+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1627,15 +1651,15 @@
   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
-  "ultima_senal": "2026-11-03T19:13:25+00:00",
+  "ultima_senal": "2026-11-17T15:54:57+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1718,6 +1742,14 @@
     "url": "https://www.getonbrd.com/jobs/back-end-developer-java-springboot-apigee-42labs-santiago",
     "fecha": "2026-11-19T16:43:14+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "42Labs está contratando: Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API), Full-Stack Sr (Java, Spring Boot, Angular, Apigee)",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-42labs-santiago",
+    "fecha": "2026-11-23T19:18:46+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1732,7 +1764,7 @@
   "resumen": "En 42Labs, no solo desarrollamos tecnología, construimos soluciones donde lo técnico y lo humano van de la mano, aprendemos, colaboramos y celebramos",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:50:01+00:00",
-  "ultima_senal": "2026-11-19T16:43:14+00:00",
+  "ultima_senal": "2026-11-23T19:18:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1820,12 +1852,12 @@
   "ultima_senal": "2026-11-09T22:00:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1936,6 +1968,14 @@
     "url": "https://www.getonbrd.com/jobs/qa-tester-grupo-mariposa-remote-8728",
     "fecha": "2026-10-28T15:17:11+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Grupo Mariposa está contratando: Tech Lead",
+    "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
+    "fecha": "2026-11-24T15:45:05+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1950,15 +1990,15 @@
   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-  "ultima_senal": "2026-10-28T15:17:11+00:00",
+  "ultima_senal": "2026-11-24T15:45:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2138,6 +2178,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollad-r-mobile-ctv-mediastream-bogota-9881",
     "fecha": "2026-10-21T19:04:14+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Mediastream está contratando: Desarrollador Full-Stack, Desarrollad@R Mobile",
+    "url": "https://www.getonbrd.com/jobs/desarrollad-r-mobile-mediastream-remote",
+    "fecha": "2026-11-24T16:28:46+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2152,15 +2200,15 @@
   "resumen": "Más de 18 años liderando la tecnología streaming, trabajando con grandes empresas y broadcasters en todo el mundo.\n",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-21T19:04:14+00:00",
-  "ultima_senal": "2026-10-21T19:04:14+00:00",
+  "ultima_senal": "2026-11-24T16:28:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -4724,6 +4772,14 @@
     "url": "https://www.getonbrd.com/jobs/devops-engineer-gcp-xintec-santiago",
     "fecha": "2026-10-14T14:43:14+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Xintec está contratando: Software Engineer Full-Stack, Software Engineer Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
+    "fecha": "2026-11-18T14:30:33+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -4738,15 +4794,15 @@
   "resumen": "Expertos en Integración e Innovación Tecnológica. Consultora de tecnología desde 2008, creemos en la innovación, en las relaciones a largo plazo, en las personas y su capacidad de conformar equipos de trabajo para alcanzar grandes objetivos",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-14T14:43:14+00:00",
-  "ultima_senal": "2026-10-14T14:43:14+00:00",
+  "ultima_senal": "2026-11-18T14:30:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -6924,31 +6980,39 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQm4wcG1HbDZ0bWpHY3JfRGtpMnFic0RBMGpHcWE5ZHBWODEwU21EVkRydEhOdGZtblBFajBhd1BXczNoWGhNMktxZUZXTXdOM0VmX1Y1SWlxbkZYZlhUaE1rWDZPWHAzTG9QOUMyR1EwZmItdmxZQTNBV05VOTRWb250V0U2SWU3NW13SnFyenU3aHBmeEhnTml5aUJpZzhCUThVN3VydUo3OFFIWjBXQk4wUU4?oc=5",
     "fecha": "2026-11-05T11:33:46+00:00",
     "medio": "AI Insider"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AFORMIC Raises $6.95M to Accelerate Growth in Industrial Robotics",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVNVdDhFNlNlR1NJeVhvYVpSZ2piUDNwRlNpakItcExtWWdsdzQ5M1NRZlJ4aERoNnMzaEdjSFVGMm5pa29qaTRlLVlpY2R0eC12WHZKTXlxWjVVbXJ0enZ5aHlORWhQUFhtb3l5dlptNFhvanVMRW5zeURnRGtYUGVQejF6dG9vNXQ4RHpMRHBET1d5UDFvSjFjY1gxSkRVM0VFZjY0Rzd2RmlYMVFBT0xQVFBoQVk?oc=5",
+    "fecha": "2026-11-12T08:00:00+00:00",
+    "medio": "A3 Association for Advancing Automation"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "Aformic",
-  "etapa": "seed",
+  "empresa": "AFORMIC",
+  "etapa": "serie-a",
   "monto_usd": 6950000.0,
   "tecnologia": true,
   "resumen": "Aformic Raises $6.95M in Seed Funding to Develop Autonomous Industrial Robots AI Insider",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-05T11:33:46+00:00",
-  "ultima_senal": "2026-11-05T11:33:46+00:00",
+  "ultima_senal": "2026-11-12T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 66,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 25.0,
+   "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 9.0,
+   "senal": 10.5,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:shackleton": {
@@ -7203,12 +7267,12 @@
   "ultima_senal": "2026-11-10T11:19:57+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 0.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 12.0
   },
   "prioridad": "Fuera de tesis",
@@ -7285,12 +7349,12 @@
   "ultima_senal": "2026-11-09T15:47:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 0.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -7418,12 +7482,12 @@
   "ultima_senal": "2026-11-10T21:38:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7493,12 +7557,12 @@
   "ultima_senal": "2026-11-10T05:29:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7604,12 +7668,12 @@
   "ultima_senal": "2026-11-10T21:46:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7685,12 +7749,12 @@
   "ultima_senal": "2026-11-10T13:19:07+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 66,
+  "score": 64,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 12.0
   },
   "prioridad": "B",
@@ -7725,12 +7789,12 @@
   "ultima_senal": "2026-11-10T18:58:56+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 70,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -7765,12 +7829,12 @@
   "ultima_senal": "2026-11-10T17:24:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -7827,6 +7891,14 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDB4eV9XaXFOWjNabHJqMDdsQXBHV3VlS003R0pYbTBWTnd3N1V0V20wcmpKU2pZaWNfMHNRYU12Nk1CVlcwMnk1VDNFNmlJSE1IcF9QZEtYdS1lTThvemdrcHhXUmdUcnZCQkl1QTZ0SEF1SFN6dDVfRE1mcHJvdg?oc=5",
     "fecha": "2026-11-13T15:51:27+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Palomma Secures $14M to Revolutionize Latin American Real Estate with AI-Driven Fintech",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWdVMmNuNUVpYi1KMGxIbGs3RU5iQnE3NzBSdEg1SWFNQWlBVTI2QUZkcElIcHNoVmNQQkRHTWxOT0NNTEVKeUUzanZvN0VPNXNRMjlTMkViN2hsNlp1MUdBRzJNTjFlUV9TNm5JT2d1SjEtUXBWQVYtbE9GVVNmcGpnZ3hTUWhSaW5jcWpaZEZUOTh4YlRhaHVVdw?oc=5",
+    "fecha": "2026-11-11T08:00:00+00:00",
+    "medio": "FF News"
    }
   ],
   "inversionistas": [
@@ -7838,26 +7910,26 @@
   "empresa": "Palomma",
   "pais": "Chile",
   "sector": "Fintech",
-  "etapa": "serie-b+",
+  "etapa": "serie-a",
   "monto_usd": 14000000.0,
   "tecnologia": true,
   "resumen": "Palomma es una fintech especializada en soluciones de financiamiento para arriendos en Chile.",
   "mensaje": "Hola equipo Palomma, vimos que levantaron US$14M para revolucionar el mercado de arriendos en Chile. Desde Latin Leap seguimos de cerca a los mejores fintechs de la región. Nos gustaría conocer más sobre vuestro tracción y visión regional. ¡Saludos!",
   "razon": "Fintech chilena con tracción clara (levanta US$14M), mercado de arriendos es relevante en LATAM. Ya en etapa posterior a seed, pero demuestra validación.",
-  "fecha_evidencia": "2026-11-11T13:51:43+00:00",
+  "fecha_evidencia": "2026-11-11T08:00:00+00:00",
   "ultima_senal": "2026-11-13T15:51:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 77,
   "desglose": {
    "geografia": 25.0,
-   "etapa": 0.0,
+   "etapa": 7.5,
    "tecnologia": 15.0,
    "senal": 13.5,
    "calidad": 16.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false
+  "prioridad": "A",
+  "en_tesis": true
  },
  "n:clara": {
   "key": "n:clara",
@@ -8543,6 +8615,14 @@
     "url": "https://www.getonbrd.com/jobs/data-scientist-neuralworks-santiago-69ce",
     "fecha": "2026-11-17T18:18:59+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "NeuralWorks está contratando: Applied Scientist",
+    "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0",
+    "fecha": "2026-11-17T18:18:59+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -8711,6 +8791,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMEZaT2JDeDdqUnZqZTFhSW5pdzNGemZZSS1xb2VFbktTRFFWdjJnNnpzZ1JGZ1h3SHhobFlUYVF6MTFvQlJFWHFWU096MW9zZzY0MTk3b08xeGJKSTZFYUFyejAzc000a3MwZ1BGUnJfbXVnWHp3REhBZnJDTGx3anRYTGtxVnZzQlh3?oc=5",
     "fecha": "2026-11-17T15:09:34+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Voyage Labs Secures $12M Seed Round to Build a Specialised AI Travel-Planning Agent",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXZHNDBIZ3E5blBQM2xnb2JaZ2RHa2k3SHhSRGpiLS1vUE14bzBxRUgwQWhsNnNRMmhuT1ZuZVVfLU56VFlITXBESmptU3FNYU16eWN3TVV3OF9PaGlkM291eWxwMmZwbmI5RmpwdGJyYkUxTVJGQW15YmZoVXc1cHp3TzZWWnUyRUFEeEs2SHlnV0RTbmdsVzQ1TllQQ1lwblRITkk1Y0M5TzU1cVFveTlSei1TYUlGV3ktNg?oc=5",
+    "fecha": "2026-11-23T07:16:29+00:00",
+    "medio": "AI Insider"
    }
   ],
   "inversionistas": [],
@@ -8727,7 +8815,7 @@
   "mensaje": "¡Hola! Vimos que Voyage Labs ha levantado USD 12M para escalar el agente de viajes con IA. Nos interesa mucho el potencial de este modelo en Latam. ¿Estarían abiertos a conversar sobre oportunidades de expansión regional?",
   "razon": "Ronda seed de USD 12M en travel tech con IA desde Perú; mercado global relevante y producto con potencial de expansión.",
   "fecha_evidencia": "2026-11-17T15:09:34+00:00",
-  "ultima_senal": "2026-11-17T18:06:52+00:00",
+  "ultima_senal": "2026-11-23T07:16:29+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 90,
@@ -8760,6 +8848,22 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTY0M1dNT2tiS2JOaGVCLTZ5OU5yOGxxTGhOU0Jxa0pJdEM1cnNSbl80azRJTU9IMWR6TUtzLTRuaTllZThVMnJyNEZrUjNXR3FfNUg4d2FFb1I4Y1d2Y0M1ZEdwUXk5cy10a1BrUU93OGxMQXc5REFqOHkyME8tOEpnMnI1WEtEaGtEY0NR?oc=5",
     "fecha": "2026-11-16T05:28:57+00:00",
     "medio": "MLQ.ai"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Bharat Semi raises $24 million in seed funding to scale AI sensor technology",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbGNtcTgwWmptWWl2SjlvQ2p5Mk9heEpWVWowaXFJbk9yV196UkI3VlZtTEdlYUZIOVdXRGFyOFRZVEItRWFCSnF0R3hTcHY3ZV9uMHN2SzJQeTF5Q283dHp5bzdYb3p6RlF0X2M4Nmh1WVBoWmdQVmVjdXk5bUdHV0libE14UkRWS0dXX1NFVXNKUWRLSFd2UzVrR1pqN1FSVFZZMURWVTljRmI3U2k2WVU3Rm9RZGsxdW5XSW5wZVNrVmV0YnJZRHBwbVZmellTTWViZUozNHA5a1M2eC1WUVVUMNIB6AFBVV95cUxPUURSSUo1NzRrM2xPbG82cWhYVzAwQlVLM1B0dlRrc2FfaW1ES1pKYmFndko2bDdBSEhWYUwzQ1d1R1ZyLVJzOXNuelltWUVqUGdJZUNNWlNrNi1sbXBfVzB4UmRNdTdSNTRJcjFpXzNKTmVTSkhYdE9MUTgyY0gwOWdKcURsbmM2d2ZsTnNuY3FPWWltWXlWQWFzWVI4VW1KNTg3UXFBb1NoUjBlS3dpcXVKQTI3clItUnlYdm4xLTU5OWpQTHJtTVo0eE5udEVIaWtITEhra1QzbXZCVUk4dUwyN2pVRVFY?oc=5",
+    "fecha": "2026-11-16T07:15:45+00:00",
+    "medio": "ET Enterprise AI"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Bharat Semi Raises $24M Seed to Put AI Directly on Image Sensors",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sUXBPLUtHQUFvN3RLLXBtUGlLWDdMZGZaN0lSRlp4NFRUMzJVY25taWhlOVdRdzE0Vi03WWFqelloZmg0X0g3ajVyYm5sM25aSjVqcWVOcUlSTm94WGtmYWd2SXpHRG9RTEt1WmZzSUhjWWczTVE?oc=5",
+    "fecha": "2026-11-16T01:55:00+00:00",
+    "medio": "BigGo Finance"
    }
   ],
   "inversionistas": [],
@@ -8767,25 +8871,25 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Bharat Semi",
-  "etapa": "serie-b+",
+  "etapa": "seed",
   "monto_usd": 24000000.0,
   "tecnologia": true,
   "resumen": "Bharat Semi levanta US$24M para chips de imagen con IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-15T23:51:26+00:00",
-  "ultima_senal": "2026-11-16T05:28:57+00:00",
+  "ultima_senal": "2026-11-16T07:15:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 68,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 0.0,
+   "etapa": 25.0,
    "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false
+  "prioridad": "B",
+  "en_tesis": true
  },
  "n:mosaico": {
   "key": "n:mosaico",
@@ -8798,6 +8902,14 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNVRoYU5RUHRCY2h2WS1TUVJ4UTRyMDVHTlRZNHRLMC1Wa2pHNEtTcWpoWHlqOHo1Wl95RnN0OHhScUoxaFpxb1R5UDhZTWhRc1BCeDhFNlljQ2ZEYUo0ZTdmUTh2RDY0d0gwTXpKT0kxTFBiM3p6MWp4TlRaQQ?oc=5",
     "fecha": "2026-11-16T09:43:57+00:00",
     "medio": "Startups Magazine"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Mosaico raises €7.5m for robotics sensor-data infrastructure",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORU5QSDc5UU5IUFptWWtLY20yYm55WjQ2empWSnoxSzdRd1NRbHNycmRsdnQwWTN2MnRrMWdJb2l0d1dERnN1M213UXk3V1hPZUczTEtqM1ByUjRLb2FMM0VJUlZyTmlCY3RCQ2lCOWpyRm1DTUVTTkh4NWRvd2ZUTU5B?oc=5",
+    "fecha": "2026-11-16T12:13:58+00:00",
+    "medio": "CASRAI"
    }
   ],
   "inversionistas": [],
@@ -8809,19 +8921,20 @@
   "resumen": "Mosaico raises €7.5M in seed funding round Startups Magazine",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-16T09:43:57+00:00",
-  "ultima_senal": "2026-11-16T09:43:57+00:00",
+  "ultima_senal": "2026-11-16T12:13:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 64,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
-   "tecnologia": 7.5,
+   "tecnologia": 15.0,
    "senal": 6.0,
    "calidad": 10.0
   },
-  "prioridad": "C",
-  "en_tesis": true
+  "prioridad": "B",
+  "en_tesis": true,
+  "tecnologia": true
  },
  "n:spines": {
   "key": "n:spines",
@@ -9422,5 +9535,799 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "d:macal.cl": {
+  "key": "d:macal.cl",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Macal está contratando: Ingeniero/a de Software Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-software-full-stack-macal-santiago",
+    "fecha": "2026-11-23T16:21:01+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Macal",
+  "sitio_web": "https://www.macal.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Macal lleva más de 40 años liderando la compra y venta de propiedades y autos en Chile. Hoy construimos nuestra propia plataforma AI-powered, apalancada en el mayor volumen de transacciones reales del país, para transparentar el mercado.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-23T16:21:01+00:00",
+  "ultima_senal": "2026-11-23T16:21:01+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:magnet.cl": {
+  "key": "d:magnet.cl",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React)",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
+    "fecha": "2026-11-23T21:24:17+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Magnet",
+  "sitio_web": "http://www.magnet.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Magnet es una empresa de ingeniería enfocada en usar software para entregar soluciones de alta calidad a  los problemas de nuestros clientes.  Nos gusta entender sus procesos y necesidades para así entregarles el máximo valor posible.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-23T21:24:17+00:00",
+  "ultima_senal": "2026-11-23T21:24:17+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:checkr.com": {
+  "key": "d:checkr.com",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Checkr está contratando: Senior Software Engineer Data Acquisition Team, Software Engineer Technical Lead Data Acquisition, Engineering Manager, Data Acquisition Livecheck, Ingeniero de",
+    "url": "https://www.getonbrd.com/jobs/senior-devops-engineer-checkr-santiago-4551",
+    "fecha": "2026-11-24T14:54:05+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Checkr",
+  "sitio_web": "https://checkr.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Checkr is a San Francisco–based tech company that modernizes verification checks with AI and automation. Founded in 2014, it helps over 100,000 employers make faster, fairer, and more compliant hiring decisions. ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T14:54:05+00:00",
+  "ultima_senal": "2026-11-24T14:54:05+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:sonda.com": {
+  "key": "d:sonda.com",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "SONDA está contratando: Desarrollador Oracle, Desarrollador Java",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-java-sonda-santiago",
+    "fecha": "2026-11-06T19:43:37+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "SONDA",
+  "sitio_web": "http://sonda.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Empresa líder en transformación digital de la región",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-06T19:43:37+00:00",
+  "ultima_senal": "2026-11-06T19:43:37+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:kunstigaero": {
+  "key": "n:kunstigaero",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Startups Latam",
+    "tipo": "noticia",
+    "titulo": "Kunstig Aero levanta US$270.000 con Althing Ventures y ya tiene su primer cliente pago en California con su plataforma de IA para seguridad aérea",
+    "url": "https://startupslatam.com/kunstig-aero-levanta-us270-000-con-althing-ventures-y-ya-tiene-su-primer-cliente-pago-en-california-con-su-plataforma-de-ia-para-seguridad-aerea/",
+    "fecha": "2026-11-24T18:24:54+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kunstig Aero",
+  "pais": "Uruguay",
+  "etapa": "pre-seed",
+  "monto_usd": 270.0,
+  "tecnologia": true,
+  "resumen": "La startup uruguaya Kunstig Aero cerró una ronda de US$270.000 con Althing Ventures, fondo pre-seed y seed de Carolina del Norte que invierte en infraestructura de IA, aeroespacial, energía y robótica, para el que esta es apenas su segunda ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T18:24:54+00:00",
+  "ultima_senal": "2026-11-24T18:24:54+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:mercadolivre": {
+  "key": "n:mercadolivre",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Mercado Livre secures $735M in financing from IFC and international banks",
+    "url": "https://latamlist.com/mercado-livre-secures-735m-in-financing-from-ifc-and-international-banks/",
+    "fecha": "2026-11-19T17:26:48+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Mercado Livre",
+  "etapa": "serie-b+",
+  "monto_usd": 735000000.0,
+  "tecnologia": true,
+  "resumen": "Mercado Livre secured $735M in financing from the International Finance Corporation (IFC) and six international banks. IFC provided… The post Mercado Livre secures $735M in financing from IFC and international banks appeared first on LatamL",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-19T17:26:48+00:00",
+  "ultima_senal": "2026-11-19T17:26:48+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:corma": {
+  "key": "n:corma",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Corma Raises $125M Series A at $1B Valuation to Scale Its Frontier Foundation Model for Cyber Defense as Fortune 500 Adoption of Its Models Surges",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUnFaRmNiXzlXRUFJaHhBOF9xbF9GTUJGcWVrc0s3S25Wb3RJOS1Sd1ZsaEE5OWFoZ0RHWnVLTnoyYnlKcl9YY1ktTEJjM3YtbUpEcnVSa3VqNHpYN1BDdXRwSzRfRHg1YUQtMTFCY2lwRXhya0ljSnZpbXRsNW5kTUdwQVpZMDZQendvYlFJZ2xoajFndmtZcU1CM08tMWM1WTN6eTNKWC1GWlJOSWtzSDlCSnJ4RVVQUGl0U2Q1YnBOVUVzVm4wSHM2LUZ5M0szVk5UeGF4UllrT2FSNV9QZGNQSjg0cFowTFlaWDhNU3VlaF8zd0M2MHhiVVlMdnFiazZIZWZSVmRfSVdLNDBZ?oc=5",
+    "fecha": "2026-11-20T08:34:44+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Corma",
+  "etapa": "serie-a",
+  "monto_usd": 125000000.0,
+  "tecnologia": true,
+  "resumen": "Corma Raises $125M Series A at $1B Valuation to Scale Its Frontier Foundation Model for Cyber Defense as Fortune 500 Adoption of Its Models Surges AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-20T08:34:44+00:00",
+  "ultima_senal": "2026-11-20T08:34:44+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:graphon": {
+  "key": "n:graphon",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Graphon Labs raises $35M for persistent graphon intelligence memory it hopes will 'accelerate progress' towards AGI",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORkF6dk5oWXhTT3NTNk9MYWE2MzkxTVE0c1FXY192OWpYNjVsSnNEcnd0T09kc2J0eEhmcEtWSFV2V2poOXJLOUI3RlVkZ0xHMkZlc0N2S1pKZS1zaTRsQjZkYTZaVXpGMEZhOGdhVlZmMkdSNzZyRHU4emVZcVJhMzRiN3ZhTmtJUzNXckh3WU9KWGo5alEwTno0ZE1jUXprX21LVVNlQkZkNmhaRHVvcHdFWEgyQkNIUG0xVnVheGRMb3lON1B6T0VMLW4wOFZaY2NIWWtHNjRITndrajdGX1VfX3J6bjJxenMwZFlqMEY5Q19fWlhydFBCZEk?oc=5",
+    "fecha": "2026-11-13T15:38:00+00:00",
+    "medio": "Blocks & Files"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Graphon Labs",
+  "etapa": "serie-b+",
+  "monto_usd": 35000000.0,
+  "resumen": "Graphon Labs raises $35M for persistent graphon intelligence memory it hopes will 'accelerate progress' towards AGI Blocks & Files",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-13T15:38:00+00:00",
+  "ultima_senal": "2026-11-13T15:38:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:egyptianstartupchipverse": {
+  "key": "n:egyptianstartupchipverse",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and Launch AI Tools",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzFzMDRKVVJDQUFVX1c4bGtORGNlanpOWXo0UlE2eGVFZ0NXTC1SY0JRdFZkem05SXRxUDBMQ2s1MUd5d20tUzdjeWRaWnh4LXFfdGQ4NlNzUTZhM2Vjbmdxc3F3ZnY0QW8yaU5nV0RCaUw2dFJiS1ZXY3RHY2hqUEJ1b0FNby1SZnk2WDFWS2lINjUtUERlRVRoTWJwTXg0TEdBMHk3V1l3dFo5LXFmNWZmdWp5QW9KTUwzZThCMjRnTkdQdHFieHRQeG9vQQ?oc=5",
+    "fecha": "2026-11-20T08:50:21+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Egyptian AI Startup Chipverse",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and Launch AI Tools Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-20T08:50:21+00:00",
+  "ultima_senal": "2026-11-20T08:50:21+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:supertake": {
+  "key": "n:supertake",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Supertake Raises $20 Million Seed Funding to Build AI Agents for Stock Portfolios: how 5 outlets framed it",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWTJUS2JlcjVReHVOLU5LR1dva05fV2VqSVV2ZTczQk1ZT1JHSXE1U0FpWGUyRW1tSjZQQ3BWbThCUVJJZFgtS19BeXpJV05wdjR6ZTVSR0U5QV9iMF9sNkM1aW9nMUE4bXRYbUJ3Q2VNVFBxazlHVk9RLWZZUE95ME83azVjbldWMDlOV3YzZ3NRT2pZbjFJVnRsSmlRYUFBV21NaE1GcmZWSVg5YVdyeTJsNTlydUtZYTlRVnVCTHVBSFJqd01VN3N4UElzdV9vbXpIMmFWTFpDSTBZR0tBeHo0eXpvUWpEU1E?oc=5",
+    "fecha": "2026-11-24T17:30:22+00:00",
+    "medio": "NewsCord"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Supertake levanta US$20M para invertir en bolsa con IA",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmdhZFhKZmpiR0F0Ymk1aUxxUGlJWjJnS3ZRdGZKZnRVcmRxcDdmb01taTJOZXVuaDdlMGw5SXc5REF2T29qT3c5bUNPTjdQaUJRYlB3VzdZTW15R005bjZlZkJwSmdMeTBKalZGMkgtcVlNczhMcHl3VGJvQ1hfZ2FheFJPeGZaQnZHeg?oc=5",
+    "fecha": "2026-11-24T02:36:40+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Supertake",
+  "etapa": "serie-b+",
+  "monto_usd": 20000000.0,
+  "tecnologia": true,
+  "resumen": "Supertake Raises $20 Million Seed Funding to Build AI Agents for Stock Portfolios: how 5 outlets framed it NewsCord",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T02:36:40+00:00",
+  "ultima_senal": "2026-11-24T17:30:22+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:kaszek": {
+  "key": "n:kaszek",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kaszek recauda US$650 millones para invertir en startups de IA en América Latina",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjZhTGFpUTZ0ZUUxc2N0eXZkS3cyU0d0LWxYYm9QRHJ5NWhyQ1NUaGVKNTQyTzJkRUpMQXdvbjlkb1FkU1B5c2Z5MXJTWTF5a1hPN1RjVWFYN1VmcEMydWt2SE1UQzIyeUVyM2lfUVNNaUxnSFZFV2ZaV1hmS2g1T2toeTJVdDAtam9jck42UzJxRmpZY0JsVFJyWUJUQ2hsMGY0LUYtYXNHSlNYVGNKNnJYU1RtZ1JkVFB1d1JZVTRfdW_SAdcBQVVfeXFMUHc5M1ViZkhoQ18wc0ZxcWFyR3BCVEs1QXJ6MC1qdEVfNGYwUXlNdnBxajJqU3c1T1ZNamUzWDN0UDR4eVhQTFBVQm5IbVJ3aWEyYktzd2lMZkpXek5ULWE3cGx3QUI1M01LeXRuNUxjNDRuR25VZHBxWFAyWmxTQk1FMWNoSFBrb215WER0SWQxTlN1UnNTajI4LVJsaEd0VVRvNjdMNWNvMmJhWDczVDcxNlFYcmZkMEFRVFF4ZVNfd1VBRUVONTF5N2VYdXI1ZmNMa2dFd2s?oc=5",
+    "fecha": "2026-11-24T14:53:39+00:00",
+    "medio": "Bloomberg Línea"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kaszek closes $650M fund to back AI startups across Latin America",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90b285cjNJa1lOeThLOHBjY0RhMkN1ZUdJVTFNNlVXRGVzSzdTNldtd2haTW1EUU4tU2tfa01sRmpOSFc4UDlrZHdmOGJ5VE5sNmZQUVNjWDNnbnlOOHo3aFRpdTA3NmVtOHpoOURxZm1sZWx2azNndkh3?oc=5",
+    "fecha": "2026-11-24T16:59:36+00:00",
+    "medio": "The Next Web"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kaszek Raises $650 Million Fund for Latin America’s AI Startups",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3NNYlMxYzRneHlCRDZmYUh4bjVmOVgxT0dTNnVlbGVCaEZOLXBQbDdfQmZRN1Qtams2YnRNOEVoNGhrdnNROURDUzFnM1Jxd19sLWw2VTg2Xzl6dVp0RzZNdk45YVdoUkdSVzBZa1hGajZqbHRVbDRDLXM4NldDT1pfZkpqR3REQ0V4QUg3UkxGV2p0SzkxMUY5eXluSVBnZWxmZFdSQTZZOUxCMFpmN2Z5QQ?oc=5",
+    "fecha": "2026-11-24T14:00:00+00:00",
+    "medio": "Bloomberg.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kaszek recauda US$650M para startups de IA en LatAm",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmtuM0xtMGp1cmMyUmNHQUhkeTlSRFNFWkN0VzlBUnF1Sko4ZWxEQW1UX0szYzZ1RHlmN3hiQUVRaWZzSkQ4X190eE9ibkhqUDRfQk8wMFdxNTZramVkS1RDR2FWWld1dGFLOW5laDVFbXBVMXJSeDVDTmFIdnhZNFdaOHRTSnRO?oc=5",
+    "fecha": "2026-11-24T16:57:47+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kaszek",
+  "etapa": "serie-b+",
+  "monto_usd": 650000000.0,
+  "tecnologia": true,
+  "resumen": "Kaszek recauda US$650 millones para invertir en startups de IA en América Latina Bloomberg Línea",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T14:00:00+00:00",
+  "ultima_senal": "2026-11-24T16:59:36+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:firstcirclecapital": {
+  "key": "n:firstcirclecapital",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "First Circle Capital raises $26 mln for African fintech startups - Tech - Business",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTRwRTg1b0c0VURqd2JtQmJOQ1BHbnRQVDZIdkdkQXBrM0JnME9JRVZUQm4xQm5ESkVPZTE2bTNnUk1sVFBRcVFkUXFsX0h6N2RFZExNeTM1dHdLOFNPVzNoUjZsVFF6Z2lmb1Nxbk1McldFTTJpX0toT3FVOXRRbjNET1pnMkNOVGlDQ0xHd1QzeTBMV2FVSFNQcUg3emROYXNjR19aUEVjaF94UjdfV1d6SzdYQQ?oc=5",
+    "fecha": "2026-11-24T13:20:16+00:00",
+    "medio": "Ahram Online"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "First Circle Capital",
+  "etapa": "seed",
+  "monto_usd": 26.0,
+  "tecnologia": true,
+  "resumen": "First Circle Capital raises $26 mln for African fintech startups - Tech - Business Ahram Online",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T13:20:16+00:00",
+  "ultima_senal": "2026-11-24T13:20:16+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:iconic": {
+  "key": "n:iconic",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Iconic Raises $10M to Build Software That Understands the World’s Biggest Projects",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdDNqRTkyaUdQZWFMYVlhUEVxNGJhc3hEM0hBUkhaQmJxcE12cVh6emNjV0pyZTZESXVKbXAtUV9lTnVKYzJfRVk5NXNuRlVrakViLWlWZFg0ZWZ0S1pacXFzSFgwNWliTDIza0hkajhkd3hvVS15Tll3YTQ2QVhreW9GSE1yVHhEWFpSd1VIQ2NKZUVoYjZIdVZOVUg5MFVNTmk4UHNHSlRITnJKY3h3cDVyLVRVWnU5M1E?oc=5",
+    "fecha": "2026-11-24T06:50:15+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Iconic",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "tecnologia": true,
+  "resumen": "Iconic Raises $10M to Build Software That Understands the World’s Biggest Projects AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T06:50:15+00:00",
+  "ultima_senal": "2026-11-24T06:50:15+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:unsiloed": {
+  "key": "n:unsiloed",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Unsiloed AI raises $7.5 million seed round to expand enterprise document tools",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXhsOXdEcDhITGpXSU5TNzlNaTFkX2lSRUlBRlJXR05lcFd5cWhHU0dZVFVua2tpVy0wZnlGcWR2ZDV0cUtkeF9qYjVWOFE5MDJRTXROV18xT0RLMVI3UXd1U1dCSGhzTWc5NjRrQVJQa0FQZV9JSDA0dHVrQ2R6ZGhlVGh0VDJZZGRhYV9B?oc=5",
+    "fecha": "2026-11-18T12:41:44+00:00",
+    "medio": "Traders Union"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Unsiloed AI",
+  "etapa": "seed",
+  "monto_usd": 7500000.0,
+  "tecnologia": true,
+  "resumen": "Unsiloed AI raises $7.5 million seed round to expand enterprise document tools Traders Union",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-18T12:41:44+00:00",
+  "ultima_senal": "2026-11-18T12:41:44+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:tamara": {
+  "key": "n:tamara",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGxnZTM3dnR3c1JjUWpja2tOT0gzNm10dDJJTGg0RUc2aGtxUm9aMmF6Q2UtRVVJSnpkUVlIM3RKYzlXUjdfVXBQNHJxWEpYdHRvMDBjNlA1MXhfUm5ienNCcDJHaVhrYk1Ea3VyQkMtNW5tWVZzSHNnWEZYb2dhbVJ2Q1JUdWR3anV0d2lPRlRoWFBDclRmVmtkdjZxZnM?oc=5",
+    "fecha": "2026-11-23T09:16:45+00:00",
+    "medio": "waya.media"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Tamara",
+  "etapa": "serie-b+",
+  "monto_usd": 400000000.0,
+  "resumen": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered waya.media",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-23T09:16:45+00:00",
+  "ultima_senal": "2026-11-23T09:16:45+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:mountain": {
+  "key": "n:mountain",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "MountAIn Secures €7.3M Seed Round to Run Advanced AI on Sub-$10 Microcontrollers",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDJtcXpqempjR2kyQzFIbklYbTM5Mi13VzlDQjN2UDEybzRZSHd0WEF6ZGN1MndqUnllOXRTbm9YMWdMbkxqaDh0ODhnYTdtT3dtcWdDUWl3UUptcFBZQTJRMTJQWU1BQ0lqR1hhRy0ydWVzWHE0N3Nld2hUVElEN3B1MXROUm16N1JkZVBsSno4ZHFfYm1YZzFaenR5eFRVOGZERU82ZUJTUWlld2xwQ2t4alNlMlRi?oc=5",
+    "fecha": "2026-11-24T07:24:43+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "MountAIn",
+  "etapa": "seed",
+  "monto_usd": 10.0,
+  "tecnologia": true,
+  "resumen": "MountAIn Secures €7.3M Seed Round to Run Advanced AI on Sub-$10 Microcontrollers AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T07:24:43+00:00",
+  "ultima_senal": "2026-11-24T07:24:43+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:serenawilliams": {
+  "key": "n:serenawilliams",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Serena Williams levanta US$ 200 millones para startup de tenis e IA",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaV9RQzJGbHo0X0llcm0xdHNNOWRwOHNLWXB3dzVxUy1ZRk5XX1kwOUt5T2hoQ1NYZ1ljSWhJZjhqZk9DSTVnbUxQTXVveWxyZGN5cHJ4cE5oZXoyaGVZVmZ1VWtxazVNa0tFUWlJdkQzMFRNYjR2bUYzQUpjNlEtc1BDS1ZyWmM5MS1ycUZRU3ZKeW9MWTcweldSNGExXzdNUGk5ckFTSi1rSGhwZ2IxOEc0RG9mQXk0cklZTFp0VUxhN2Y0?oc=5",
+    "fecha": "2026-11-17T14:35:32+00:00",
+    "medio": "Panorama Ecuador"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Serena Williams",
+  "pais": "Ecuador",
+  "etapa": "serie-b+",
+  "monto_usd": 200000000.0,
+  "tecnologia": true,
+  "resumen": "Serena Williams levanta US$ 200 millones para startup de tenis e IA Panorama Ecuador",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-17T14:35:32+00:00",
+  "ultima_senal": "2026-11-17T14:35:32+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:coastaldatastartuprcoast": {
+  "key": "n:coastaldatastartuprcoast",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Coastal data startup RCOAST raises $945K pre-seed as revenue grows fivefold",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLTlXb21jaHEzT3hmOENBeHpqem5sSFl1WlVMTUNYbUIyckpmbkpYcDFycHJoSjNVUzlFU0hOanZwSjlLTXBpTHNxeDJDYWduUUxGYUZyZE1YU1lEQU1yVDRkRjBkWk9rUVpEd1gyQlN0dVN2WFkzMXB0S012elltWTllcjhsOE0xRE1jOXJBMmJESkVReWhZQjZCQm9nODQ1UEZVOHZpc2ZaT0U5?oc=5",
+    "fecha": "2026-11-24T21:26:51+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Coastal data startup RCOAST",
+  "etapa": "pre-seed",
+  "monto_usd": 945000.0,
+  "tecnologia": true,
+  "resumen": "Coastal data startup RCOAST raises $945K pre-seed as revenue grows fivefold Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T21:26:51+00:00",
+  "ultima_senal": "2026-11-24T21:26:51+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:deandrehopkinsbackedvacachips": {
+  "key": "n:deandrehopkinsbackedvacachips",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "DeAndre Hopkins-Backed Vaca Chips Raises $5.6 million",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LOG51REl6TjZXWHgwUEF4Rm1LN0VIa0Y1RmE5eHgzZDI0Y2hTVXktODExQzNlc3V0bWtXeWFtRHRIaENHWWkwVW9PY0ZwNklzbzVoX0dMZzFNeUo3TXFiMks3OGI2UmFOZmRVTjlCbVJ1UnlWYkE?oc=5",
+    "fecha": "2026-11-11T08:00:00+00:00",
+    "medio": "Lyndy's Sports Annuals"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "DeAndre Hopkins-Backed Vaca Chips",
+  "etapa": "serie-a",
+  "monto_usd": 5600000.0,
+  "resumen": "DeAndre Hopkins-Backed Vaca Chips Raises $5.6 million Lyndy's Sports Annuals",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-11T08:00:00+00:00",
+  "ultima_senal": "2026-11-11T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:embo": {
+  "key": "n:embo",
+  "primera_vista": "2026-11-24T22:26:28+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Embo Raises $110M Seed Round to Develop World Models for Robots",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkFqZXhjUTZBMkEzZUlOU21vbEJQeWxtOTByeG11NlQ5RkExSnpZcXFYbmlxVE9nbVAtZFdYNzVENS1KNW5CRWRuTlJlQks5VjN5dURtN3FWT2h5SlIwMnVOak14clF2TTNMLXdSMnlkOGJQaE9PUExYbmdjN2xIdUMxdm1NWWNQTVN3NHdGX2pycmpuZlVpVm1fajZwa1Zncmc?oc=5",
+    "fecha": "2026-11-24T01:34:10+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Embo",
+  "etapa": "seed",
+  "monto_usd": 110000000.0,
+  "tecnologia": true,
+  "resumen": "Embo Raises $110M Seed Round to Develop World Models for Robots AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T01:34:10+00:00",
+  "ultima_senal": "2026-11-24T01:34:10+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
  }
 }
