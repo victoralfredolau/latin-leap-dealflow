@@ -3321,6 +3321,14 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW1QQUM1Zjd5SzdrSEZVbklhQy1CVHl0clhWVGVqdUlpaE5ybVJhN2FJdW01cmFQU1Z2RWgwRDgyRnoxR3g4VkZ5NVpCeC1QSVJFTFlLdGpNNy1OMTctQVJqd3A0TFM4VFFlVTY1dnVTdEl1dXJlejJtTVc0T3BKQ21nUHBRYlI5ODlWLUhrZTc?oc=5",
     "fecha": "2026-10-10T15:03:50+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Eclectic levanta US$410K con agentes de IA para ventas",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlh3cjBKTTdqbFlGcEJ2QVE0RFR0eXhVajNDZWxTSkhEVkRfNVYxcHN1eFJKTG03NmlBZVg4NEdyYmFXZ3RxbWpsUGZMTXV2elVfeGgwNVZvcldCc00zbjZVb3VBNmItbThjTW5rSy15M184aG9lQy1KRTVQRUxrNzRsUGs2SF9Sb2FRcA?oc=5",
+    "fecha": "2026-11-26T13:03:28+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [
@@ -3329,7 +3337,7 @@
   "fundadores": [],
   "calidad": 6.0,
   "motor": "llm",
-  "empresa": "Eclectic AI",
+  "empresa": "Eclectic",
   "pais": "Chile",
   "sector": "IA/Agentes",
   "etapa": "seed",
@@ -3338,19 +3346,20 @@
   "mensaje": "Nos llama la atención Eclectic AI y vuestra apuesta por agentes de IA en Chile. ¿Estarían abiertos a conversar sobre una posible inversión pre-seed o seed? Nos encantaría conocer el producto y el equipo en mayor detalle.",
   "razon": "IA es sector atractivo con tracción, pero sin detalles de ronda o traction reportados.",
   "fecha_evidencia": "2026-10-10T15:03:50+00:00",
-  "ultima_senal": "2026-10-10T15:03:50+00:00",
+  "ultima_senal": "2026-11-26T13:03:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 9.0,
+   "senal": 10.5,
    "calidad": 12.0
   },
   "prioridad": "A",
-  "en_tesis": true
+  "en_tesis": true,
+  "monto_usd": 410000.0
  },
  "n:chariot": {
   "key": "n:chariot",
@@ -6717,12 +6726,12 @@
   "ultima_senal": "2026-11-12T21:10:30+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 74,
+  "score": 72,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -7012,12 +7021,12 @@
   "ultima_senal": "2026-11-12T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -7234,12 +7243,12 @@
   "ultima_senal": "2026-11-12T06:03:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 88,
+  "score": 86,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 12.0
   },
   "prioridad": "A",
@@ -7451,12 +7460,12 @@
   "ultima_senal": "2026-11-12T19:43:53+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8019,12 +8028,12 @@
   "ultima_senal": "2026-11-12T19:03:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8067,12 +8076,12 @@
   "ultima_senal": "2026-11-12T20:03:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 54,
+  "score": 53,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "C",
@@ -8147,12 +8156,12 @@
   "ultima_senal": "2026-11-12T11:57:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 70,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -9004,6 +9013,14 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXpqTEV5b1lZTFZDci1PYVB3czg2SHVvSUl1QkZESThPam1hdlpvTjgzMW5FaXM4U1FhZklPRjJzRnhvWDlrR2E5VVN2RlV6b2tWd1Q3VUVpa3ZmaDY0czRsc0NYa1RuZ05nNS1mNTVJdGxVVEJYWGpVRmxnakx3Tk9oQWRudEE?oc=5",
     "fecha": "2026-11-19T09:06:58+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Wilco levanta €2,5M contra la fuga de pacientes en clínicas",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3RPRUhBTWh5Vkh2Y3VHY0xrZDk0Ukk0X2t0SWFIMkpqcFpWQ3lwZ1N3UGpCdDJXTEdNdy1fY3cxWU5lMGU3SmRMQXQ0TmYxdHVwSnNYdXRJby1HNWdLZFJSY0hsUDFxSHc0MGVoYTUzZWdBOVlWOHl2YVVFUHlxZWV6UVVPLXZQVDZXNWNfVUJ4eE0?oc=5",
+    "fecha": "2026-11-26T00:03:25+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [
@@ -9022,7 +9039,7 @@
   "mensaje": "Hola equipo de Wilco, excelente noticia sobre su ronda con Samaipata. IA aplicada a clínicas es un espacio con enorme potencial en la región. Nos gustaría conversar sobre vuestro traction y planes de expansión en LATAM. ¡Enhorabuena!",
   "razon": "IA para clínicas en Chile con ronda seed de USD 2.75M respaldada por Samaipata (fondo de VC reconocido en LATAM). Tracción clara en healthtech, mercado de alto valor.",
   "fecha_evidencia": "2026-11-19T09:06:58+00:00",
-  "ultima_senal": "2026-11-19T09:06:58+00:00",
+  "ultima_senal": "2026-11-26T00:03:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 90,
@@ -9062,12 +9079,12 @@
   "ultima_senal": "2026-11-12T12:54:07+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -10004,6 +10021,14 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGx1aW8yYjJ5YUF6WlBmQ21hOWdic244NjV6WHhPbVc4cnBrNW1vR0FwS2NFa3RVSFQ0UlduT3U5ZDFMNUdxaWpwX0hQcVBYTC1aRV9CeUkxbzdQR21LLXc5ZmtTdnMxS194ZzZWS24xbElZbFpBNHAydGItR1ZDaDFQeUNYN0E2V3FWMDBCVU1weUpoN196ZlRWUVJjc1BlLS1ETlBwaVRNOThxRGZ2TmlGd9IBuAFBVV95cUxNYktCWTAtRFYtSkdQdzJZc29LaGI4cTFEYkZiV2ttRG1OT1NlZkR3d1dwbEJmS1FmeEFDODFneGN5X0c3QVZGTl9jcFljb20ya2lWMXFSQU9ZZDA5R29UaFNfRmdudUZLNWh2eWhwWVVaTUV2blRSamdvZzNkQnp4OHU2emxlV0EwS2lhSGlFSGNXcFlDOHdwRGNRTno3QW1fZjc1Q1BJSDNfSXliMzczLVR4aERLMkhQ?oc=5",
     "fecha": "2026-11-24T15:50:00+00:00",
     "medio": "Forbes Argentina"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kaszek levanta US$650M para startups de IA en LatAm",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0h5bUh0cVBDQmZybkowelE5WnBNMGVaWjMxSVdVUDhUZ1ZWQ3pnVVRVcm5JUFlwR1JYNlVKd3NhREdsRnJyLTV1WFk3dXB2VzU5ODRDRXN4N1VsT0xuQ2NZclNJUkpjNkczQzFPdDRJVE5iZGYzVEh0S0kzQ1FoSVhBUWE1QTB1?oc=5",
+    "fecha": "2026-11-25T16:36:37+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -10017,7 +10042,7 @@
   "resumen": "Kaszek recauda US$650 millones para invertir en startups de IA en América Latina Bloomberg Línea",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-24T14:00:00+00:00",
-  "ultima_senal": "2026-11-24T16:59:36+00:00",
+  "ultima_senal": "2026-11-25T16:36:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 60,
@@ -10041,6 +10066,14 @@
     "tipo": "noticia",
     "titulo": "First Circle Capital raises $26 mln for African fintech startups - Tech - Business",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTRwRTg1b0c0VURqd2JtQmJOQ1BHbnRQVDZIdkdkQXBrM0JnME9JRVZUQm4xQm5ESkVPZTE2bTNnUk1sVFBRcVFkUXFsX0h6N2RFZExNeTM1dHdLOFNPVzNoUjZsVFF6Z2lmb1Nxbk1McldFTTJpX0toT3FVOXRRbjNET1pnMkNOVGlDQ0xHd1QzeTBMV2FVSFNQcUg3emROYXNjR19aUEVjaF94UjdfV1d6SzdYQQ?oc=5",
+    "fecha": "2026-11-24T13:20:16+00:00",
+    "medio": "Ahram Online"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "First Circle Capital raises $26 mln for African fintech startups - Tech - Business",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjFMdFhETU01N2VOYlFPYzdCSk5VLW11amNlZzFraXpVdXo5cFg2TVdISk9wYlpSVm1aZkkxekVYQjRPM3hQNjBBMmJKMEloYkZMZEZCNW9GcGtwM0lzQlZrcDQ0X3ZGRHBDMTU4b2ExU05MclI1YlpxblJZWWRfQWhKM04xUWxJOWJLLV9PLUdXaVdwSVBUYXMydWhOUFp3ZEZjLWlmUVp6ZmFrRlphTkcxbHFhd3ZXdzZuSW5jNTIyUQ?oc=5",
     "fecha": "2026-11-24T13:20:16+00:00",
     "medio": "Ahram Online"
    }
@@ -10732,20 +10765,28 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnVQOGJPMzE0T1BUbFFrSW1qN2liNmxZVG93My1aYjVPbGlfLXFadUtwdTZ6a0cwbm51Z3p5ZUdIOGRnVjR1YlZaOUdqcVF0enVxNVFWbWF6OXRyaDdhV2ZXUWtjS2NxT0pBZE5KcFVyN2lwSEt2aW56dmYwU24xQ0NfSk9kVUlMTFNEU29hUVJfTzVER08zLU85RkJYbkxYX19hLTVia3dxOHM?oc=5",
     "fecha": "2026-11-25T10:39:08+00:00",
     "medio": "Wamda"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saudi startup 009 raises $1.4 million for AI that runs inside customers’ systems",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0hSY0J4OUp2WVdLekhlbTZKR1BadUltVU00MkxGY2x1allmQV9DcTgwYmp0Zkdzc2dBNE81aGh2VzhiVTFURmxhemduSTJGR0tQbWNNMThlbVVodmMzbDFOckJhc183c2d4dndBVXQwYW1aU0UtbTViZmlMQll2UXdTMVJEa0RnaEFoTkEzTDF0X0FBWG44MDBzLVVTVURxWEpKMkFLQ2hXWV9RVlZnNHhn?oc=5",
+    "fecha": "2026-11-25T10:51:42+00:00",
+    "medio": "Superpower Daily"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "Saudi AI startup 009",
-  "etapa": "pre-seed",
+  "empresa": "Saudi startup 009",
+  "etapa": "seed",
   "monto_usd": 1400000.0,
   "tecnologia": true,
   "resumen": "Saudi AI startup 009 raises $1.4 million pre-seed led by Outliers Venture Capital Wamda",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T10:39:08+00:00",
-  "ultima_senal": "2026-11-25T10:39:08+00:00",
+  "ultima_senal": "2026-11-25T10:51:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -10981,5 +11022,305 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "n:paraventasdeempresas": {
+  "key": "n:paraventasdeempresas",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup de agentes de IA para ventas de empresas cierra ronda a través de Broota para crecer en Chile",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUtrM3RfWnRzeUpZZXRvUEFIdjVvMXVYMkpJNzI3TnB6a1dJOFdMOE5Ua0Q5dVlBUUtBSGNXb0xiTmgwU050eFFYOGhjalNqcmNBeTNjSy1lUWMzQ1UyQmRPQ3YzbTlKanJRbHBEbWhsMElmN3hZQlFPTDFCNTVKNTMzTzhpSzYtVlFNanFFVkFoczVnR3VFVnUzQ18tN3h1enpVZ3F3UjktQU9OYmZvUXcwRUhuWjdwMTNONg?oc=5",
+    "fecha": "2026-11-26T12:11:00+00:00",
+    "medio": "Diario Financiero"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "para ventas de empresas",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Startup de agentes de IA para ventas de empresas cierra ronda a través de Broota para crecer en Chile Diario Financiero",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T12:11:00+00:00",
+  "ultima_senal": "2026-11-26T12:11:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:arkcapturesolutions": {
+  "key": "n:arkcapturesolutions",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2dHWlNVRW45WjJWdWVuOFBzMzh1X2pBZHJzRE5rRF9vLXRRXzRLT3NoWGUwREZfX011dXhrMHBXY2xDWUQ5dXZxX1RWUjd3VnNBeWZ0SVhPbi1DODB3b2xPWjJpdUVnRGltaGlJRE1zOThXS3ljbUZGUXdHM3NkQ0o0MmdnYzJKYVRoeXBUWFotd0ZobTdxR20xd01zcTEyVUUxekx6Uks0Qmt3TEE4OENCNjFHamJ0R0FwSzIzeGxxNXI2MmNzbUk3enZQVWxYRjJPWXhtUW5tRmdD?oc=5",
+    "fecha": "2026-11-26T06:00:02+00:00",
+    "medio": "EU-Startups"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ARK Capture Solutions",
+  "etapa": "desconocida",
+  "resumen": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases EU-Startups",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T06:00:02+00:00",
+  "ultima_senal": "2026-11-26T06:00:02+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:perry": {
+  "key": "n:perry",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Perry AI Secures $2.2M Oversubscribed Seed Round to Build AI Legal Operating System for Private Capital",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUFRid2JhRVBseXQ0MUJ3XzZjUzNYMGJCZGNqemxoUVpUS0plV3JKenJPZHBwcUN0WDJFOGRwTHg0TGVMbGYzMVo4VFlqWVp1Z2hSZVZsOGpwdnVTNWlLZkYyOG1VSnJqQW5HSF9ld1l5RHlrYUd5UjVzN3JTME41V2VvMXVDdUdzdERwSHI2c3pIbGVDallIaHpKdVplWGl4T2ZpMk5yZFJhWmpDMlNHNkNwNjYzYjFaRzNaWnJyR2EyUzl0MUVJNmcwRGdWZjd4Qm5ZZVdISQ?oc=5",
+    "fecha": "2026-11-26T07:31:38+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Perry AI",
+  "etapa": "seed",
+  "monto_usd": 2200000.0,
+  "tecnologia": true,
+  "resumen": "Perry AI Secures $2.2M Oversubscribed Seed Round to Build AI Legal Operating System for Private Capital AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T07:31:38+00:00",
+  "ultima_senal": "2026-11-26T07:31:38+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:sequent": {
+  "key": "n:sequent",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Sequent raises $2.2M from Frachtis and Metaplanet to develop AI-powered smart contract security",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeXphMklZSUNHa1dYemRiN2RTVHZZV1JRT2QySEZhTmZBMm5xcFpWMzVkRU1kaG5GUkJ0SlZVV2phUjl0c0Rxa3d2OUlWOU4teVJpcmJhWGQ3QW1EcGlDTl82Y2Q3ZlB6bzZlN0N1Znk2SmE0SVNDalV0S0RaR0k?oc=5",
+    "fecha": "2026-11-25T11:22:03+00:00",
+    "medio": "Crypto News"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Sequent",
+  "etapa": "seed",
+  "monto_usd": 2200000.0,
+  "tecnologia": true,
+  "resumen": "Sequent raises $2.2M from Frachtis and Metaplanet to develop AI-powered smart contract security Crypto News",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-25T11:22:03+00:00",
+  "ultima_senal": "2026-11-25T11:22:03+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:luparobotics": {
+  "key": "n:luparobotics",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Lupa Robotics raises $1.67 million seed round to teach robots human dexterity",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0w3RXBKeG8zbHUwM0RLblg0SUJCcVZvN1ZvZTA3T2IwSmtrOGlka2lORXZMOHdrUUxxSnFYWmc1eE15N2Z4NFpnR2ZGaEJJeHRkV3Jid3pHaUlDZU81d2lNX09xdzdrUjgtVEdrS1dOejRCMzFoaEt3RnFGcVVWVmtqbHZLSlJ3QXltbWNOcnFWTG9oYjFpMDZxSWEyZF9hRE9wTWpyaU9VQQ?oc=5",
+    "fecha": "2026-11-26T14:15:34+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Lupa Robotics",
+  "etapa": "seed",
+  "monto_usd": 1670000.0,
+  "tecnologia": true,
+  "resumen": "Lupa Robotics raises $1.67 million seed round to teach robots human dexterity Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T14:15:34+00:00",
+  "ultima_senal": "2026-11-26T14:15:34+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:paidefence": {
+  "key": "n:paidefence",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Pai Defence Raises $5 Million to Scale Drone Detection Technology - Oj",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYlZTbmE2N3M4eVhaVl8tXzl5RU5qNmUzVU9sTzZidm5iMDFfWFZEMEdXWURjRE1PeVVkTE8wN3VyQVFPTjJWY3NjNFZQUE5OcWd0UXdZajJKY2lReDRzdThZZ2EzeV9SRGlycGJ4TUd5N1RKVTFCTkMzUVJfVHZzTTdhQXVPb0V3YWo4SHJtcEp6UGFEeGFoN2hnbF9SbG9Qa1JjSG1rMFJTbi04ajZVOWtOTExtbm1C?oc=5",
+    "fecha": "2026-11-24T15:08:05+00:00",
+    "medio": "Odessa Journal"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Pai Defence",
+  "etapa": "serie-a",
+  "monto_usd": 5000000.0,
+  "tecnologia": true,
+  "resumen": "Pai Defence Raises $5 Million to Scale Drone Detection Technology - Oj Odessa Journal",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T15:08:05+00:00",
+  "ultima_senal": "2026-11-24T15:08:05+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:emeraldbattery": {
+  "key": "n:emeraldbattery",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Emerald Battery Labs Raises $1.1M for Sodium-Ion",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmRvR2tpcVZtVWVNNUs3aTRzb2ZPTVBwWDJTdnh6R3llLVBqX1lRSW5scFQ2YndSdUl6UlBsQk8zSHZBd04tY292WHd4MlpPYU9SMzJaS1lDMk9CVjJoQ1ZPZmlaZTRqSnBrM2dtcnlyWV8tSkIxeFdLV3V0aVFaQXEyUXRjMkJrcUZPUTIwczhhMTdpWVRjSkFOQVczWXBM?oc=5",
+    "fecha": "2026-11-25T22:33:18+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Emerald Battery Labs",
+  "etapa": "seed",
+  "monto_usd": 1100000.0,
+  "resumen": "Emerald Battery Labs Raises $1.1M for Sodium-Ion Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-25T22:33:18+00:00",
+  "ultima_senal": "2026-11-25T22:33:18+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:ikkb": {
+  "key": "n:ikkb",
+  "primera_vista": "2026-11-26T21:32:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "IKKB Raises $3M Seed Round Led by Canary",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
+    "fecha": "2026-11-26T15:43:11+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "IKKB",
+  "etapa": "seed",
+  "monto_usd": 3000000.0,
+  "resumen": "IKKB Raises $3M Seed Round Led by Canary Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T15:43:11+00:00",
+  "ultima_senal": "2026-11-26T15:43:11+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
  }
 }
