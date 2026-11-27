@@ -899,6 +899,14 @@
     "url": "https://www.getonbrd.com/jobs/qa-funcional-manual-y-automatizacion-factor-it-santiago",
     "fecha": "2026-10-22T21:22:44+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Desarrollador SAP ABAP Senior, Desarrollador Back-end Senior, Tech Lead Senior – Riesgo GCP, Desarrollador SAP ABAP Senior, DBA Oracle Middle Bilingüe, SRE Engi",
+    "url": "https://www.getonbrd.com/jobs/sre-engineer-site-reliability-engineer-factor-it-bogota",
+    "fecha": "2026-11-27T21:07:25+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -913,15 +921,15 @@
   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-  "ultima_senal": "2026-10-22T21:22:44+00:00",
+  "ultima_senal": "2026-11-27T21:07:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1090,6 +1098,14 @@
     "url": "https://www.getonbrd.com/jobs/dba-senior-administrador-a-lisit-santiago",
     "fecha": "2026-11-16T20:48:43+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Lisit está contratando: SAP Fi Public Cloud Uruguay, Administrador Azure Semi Sr, DevOps (a Demanda, Híbrido)",
+    "url": "https://www.getonbrd.com/jobs/devops-a-demanda-hibrido-lisit-santiago",
+    "fecha": "2026-11-27T13:02:35+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1104,7 +1120,7 @@
   "resumen": "Creamos, desarrollamos e implementamos servicios de software capaces de proporcionar herramientas de automatización y optimización requeridos manteniendo constante el foco de innovación y pasión por los desafíos.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-20T19:46:35+00:00",
-  "ultima_senal": "2026-11-16T20:48:43+00:00",
+  "ultima_senal": "2026-11-27T13:02:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1218,6 +1234,14 @@
     "url": "https://www.getonbrd.com/jobs/web-designer-design-first-react-typescript-niuro-remote",
     "fecha": "2026-10-22T21:15:48+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Front-end Engineer (React), Senior .NET Back-end Engineer (Modern Platform), Senior .NET Back-end Developer (Legacy",
+    "url": "https://www.getonbrd.com/jobs/access-network-engineer-gpon-ftth-niuro-san-salvador",
+    "fecha": "2026-11-27T19:49:23+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1232,15 +1256,15 @@
   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-  "ultima_senal": "2026-10-22T21:15:48+00:00",
+  "ultima_senal": "2026-11-27T19:49:23+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7937,12 +7961,12 @@
   "ultima_senal": "2026-11-13T15:51:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 77,
+  "score": 76,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 16.0
   },
   "prioridad": "A",
@@ -7986,12 +8010,12 @@
   "ultima_senal": "2026-11-13T16:09:36+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 66,
+  "score": 65,
   "desglose": {
    "geografia": 25.0,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 16.0
   },
   "prioridad": "Fuera de tesis",
@@ -8116,12 +8140,12 @@
   "ultima_senal": "2026-11-12T22:36:34+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 12.0
   },
   "prioridad": "B",
@@ -8198,12 +8222,12 @@
   "ultima_senal": "2026-11-13T16:34:12+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 12.0
   },
   "prioridad": "B",
@@ -9064,6 +9088,14 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTjV5ZXJha1VvSUw2dEVKdFRsTEg4amIwWHlFTWxYNG1DUFcxeHBHcXpWMkZfVEZwd1pDV1VsWm5QbU1qdEpRbzVzSW9YbWVkLTZRb2tQYmp5Y0lJc2Y2RTExakxWSDJ3cG5ENmdHcFFweWNYUjAyWm1WRFJQdk1qd3RsdXNLZDUzWTkteA?oc=5",
     "fecha": "2026-11-12T12:54:07+00:00",
     "medio": "Payload Space"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUdSM1Q3X0xVenQ0VW1JcEpLT1g3N1pDcHl6cFFUbFM3eFhNWjdiQlAwLTRQOW5maVd4Z2xCb1M5bmhOWlVfN3FJT3RwY3llaXp3MVZwbXhRNlJNdTVxQnpqZ2VUWHJZMHZtM210cFI1M3lhNV93aTN6SGJQUVNBbFMzZ1lCUEF2SWZYWFJxaWhuejZkN25pUDhJTlVyQldGLV94eC1yOTd5SnBpTU1NLW9rZE9jc3NWUUt6dS1YaUZQLVNQSTAyZUh1UWk?oc=5",
+    "fecha": "2026-11-27T13:34:31+00:00",
+    "medio": "Data Center Dynamics"
    }
   ],
   "inversionistas": [],
@@ -9071,24 +9103,25 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "NeuralSat",
-  "etapa": "desconocida",
+  "etapa": "pre-seed",
   "tecnologia": true,
   "resumen": "NeuralSat Raises €2.9M to Build Orbital Data Relay Network Payload Space",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-12T12:54:07+00:00",
-  "ultima_senal": "2026-11-12T12:54:07+00:00",
+  "ultima_senal": "2026-11-27T13:34:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 68,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 12.5,
+   "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 4.5,
+   "senal": 10.5,
    "calidad": 10.0
   },
-  "prioridad": "C",
-  "en_tesis": true
+  "prioridad": "B",
+  "en_tesis": true,
+  "monto_usd": 3200000.0
  },
  "n:egyptschipverse": {
   "key": "n:egyptschipverse",
@@ -9360,6 +9393,14 @@
     "url": "https://startupslatam.com/grabrfi-levanta-us6-millones-liderados-por-bling-capital-tras-superar-us1-000-millones-en-transacciones/",
     "fecha": "2026-11-23T12:30:00+00:00",
     "medio": null
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "GrabrFi raises $6M to launch business accounts in US dollars",
+    "url": "https://latamlist.com/grabrfi-raises-6m-to-launch-business-accounts-in-us-dollars/",
+    "fecha": "2026-11-24T20:10:02+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9374,15 +9415,15 @@
   "resumen": "La fintech GrabrFi, con sede en San Francisco, cerró una ronda de US$6 millones liderada por Bling Capital, con participación de BDev Ventures, vehículo de inversión de los fundadores de la firma de software de origen argentino BairesDev. A",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-23T12:30:00+00:00",
-  "ultima_senal": "2026-11-23T12:30:00+00:00",
+  "ultima_senal": "2026-11-24T20:10:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 71,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 13.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9445,6 +9486,14 @@
     "url": "https://startupslatam.com/ainwater-cierra-su-segunda-ronda-por-us134-millones-para-acelerar-su-expansion-en-brasil-y-desarrollar-plantas-de-tratamiento-de-agua-autonomas-con-ia/",
     "fecha": "2026-11-25T17:00:00+00:00",
     "medio": null
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Chilean startup AInwater raises $1.34M to expand in Brazil",
+    "url": "https://latamlist.com/chilean-startup-ainwater-raises-1-34m-to-expand-in-brazil/",
+    "fecha": "2026-11-26T20:28:44+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9452,24 +9501,24 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "AInwater",
-  "pais": "Brasil",
+  "pais": "Chile",
   "etapa": "seed",
   "resumen": "Ainwater cierra ronda con fondo paraguayo y el de Karina von Baer para crecer en Brasil Diario Financiero",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-23T07:00:00+00:00",
-  "ultima_senal": "2026-11-25T17:00:00+00:00",
+  "ultima_senal": "2026-11-26T20:28:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 88,
   "desglose": {
-   "geografia": 0.0,
+   "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
    "senal": 13.5,
    "calidad": 10.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false,
+  "prioridad": "A",
+  "en_tesis": true,
   "monto_usd": 1340000.0,
   "tecnologia": true
  },
@@ -9522,20 +9571,28 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVjJoR0d5UFpEeVdOMVhfSFVqQm5hNXRoM0hqakVUR1dQUVlvVVF0YzNCUFVuRHZzRUFVRzJ4VEpsWUpIeHRES0F3SVJUNVFCV25hbHJ1VlhxbTZGUGF1Qm9BU3IxTGU2Wk5tV0xZNDcxUF9zMnNXM0QwM3g1c21RUXpLVllIb09GMDROWm5kUkFPY2otR2tuY2ZmOThBMGY4QWhSenJOTnZuWWd5V1BGa3A4VXZDS0tvYWl0ZDNlVnMyUQ?oc=5",
     "fecha": "2026-11-23T09:00:00+00:00",
     "medio": "PR Newswire"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Coprod raises 6 million US dollars for robotics platform",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNzhhcTVrX3lhdldHM3pmT043N0hid04yRVduNHZMbUpuYUN1Ym1tZ2tGdXR3V0I2YzdwWVh0a3pyMWY1UDdIQjI2VjlxR2dkSGd3MzJkTXlpcHpyOVh3RjdWVkxGeF8yVDNJZHNOaE1WaXlSSkQzMnNKMHZkUDJZR2lXdVl4eXI3dFQ2T1BBMkVOaGtHWERrd0lBN1VKUQ?oc=5",
+    "fecha": "2026-11-25T08:00:00+00:00",
+    "medio": "S-GE"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "coprod",
+  "empresa": "Coprod",
   "etapa": "serie-a",
   "monto_usd": 6000000.0,
   "tecnologia": true,
   "resumen": "coprod Raises $6M to Make Robot Hardware as Easy to Build as Software PR Newswire",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-23T09:00:00+00:00",
-  "ultima_senal": "2026-11-23T09:00:00+00:00",
+  "ultima_senal": "2026-11-25T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 50,
@@ -9637,6 +9694,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
     "fecha": "2026-11-23T21:24:17+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Arquitecto / Ingeniero Senior de Infraestructura y Migración",
+    "url": "https://www.getonbrd.com/jobs/arquitecto-ingeniero-senior-de-infraestructura-y-migracion-magnet-santiago",
+    "fecha": "2026-11-27T12:56:13+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9651,7 +9716,7 @@
   "resumen": "Magnet es una empresa de ingeniería enfocada en usar software para entregar soluciones de alta calidad a  los problemas de nuestros clientes.  Nos gusta entender sus procesos y necesidades para así entregarles el máximo valor posible.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-23T21:24:17+00:00",
-  "ultima_senal": "2026-11-23T21:24:17+00:00",
+  "ultima_senal": "2026-11-27T12:56:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -9884,12 +9949,12 @@
   "ultima_senal": "2026-11-13T15:38:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -10029,6 +10094,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0h5bUh0cVBDQmZybkowelE5WnBNMGVaWjMxSVdVUDhUZ1ZWQ3pnVVRVcm5JUFlwR1JYNlVKd3NhREdsRnJyLTV1WFk3dXB2VzU5ODRDRXN4N1VsT0xuQ2NZclNJUkpjNkczQzFPdDRJVE5iZGYzVEh0S0kzQ1FoSVhBUWE1QTB1?oc=5",
     "fecha": "2026-11-25T16:36:37+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Kaszek closes $650M fund to invest in Latin American startups",
+    "url": "https://latamlist.com/kaszek-closes-650m-fund-to-invest-in-latin-american-startups/",
+    "fecha": "2026-11-27T20:50:41+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -10042,15 +10115,15 @@
   "resumen": "Kaszek recauda US$650 millones para invertir en startups de IA en América Latina Bloomberg Línea",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-24T14:00:00+00:00",
-  "ultima_senal": "2026-11-25T16:36:37+00:00",
+  "ultima_senal": "2026-11-27T20:50:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 64,
   "desglose": {
    "geografia": 25.0,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 13.5,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11321,6 +11394,497 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:cmtsalud.cl": {
+  "key": "d:cmtsalud.cl",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Centro Medico del Trabajador está contratando: Ingeniero en Eficiencia y CX Analytics",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-en-eficiencia-y-cx-analytics-centro-medico-del-trabajador-santiago",
+    "fecha": "2026-11-27T19:37:06+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Centro Medico del Trabajador",
+  "sitio_web": "http://www.cmtsalud.cl/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "Somos un centro de salud dedicado a la realización de exámenes preocupacionales y medicina preventiva, con altos estándares de calidad y profesionales capacitados que permiten asegurar que sus trabajadores se encuentren en óptimas condicion",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T19:37:06+00:00",
+  "ultima_senal": "2026-11-27T19:37:06+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:psgrupohunting.cl": {
+  "key": "d:psgrupohunting.cl",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "PS GRUPO HUNTING está contratando: Desarrollador/a Full-Stack Senior, Ingeniero/a de Software .NET, Ingeniero/a Senior de Automatización, Ingeniero/a Senior de Redes e Infraestructura TI",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-senior-de-redes-e-infraestructura-ti-ps-grupo-hunting-santiago",
+    "fecha": "2026-11-27T18:47:14+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "PS GRUPO HUNTING",
+  "sitio_web": "https://www.psgrupohunting.cl/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "PS GRUPO HUNTING se encuentra en búsqueda activa de profesionales TI para incorporar talentos de todos los senioritys en los equipos de nuestros clientes.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T18:47:14+00:00",
+  "ultima_senal": "2026-11-27T18:47:14+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:witi.cl": {
+  "key": "d:witi.cl",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Desarrollador/a Back-end (NestJS / TypeScript), B",
+    "url": "https://www.getonbrd.com/jobs/product-designer-ai-first-mercado-usa-ingles-avanzado-witi-santiago-montevideo",
+    "fecha": "2026-11-25T21:05:58+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "WiTi",
+  "sitio_web": "http://www.witi.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "WiTi, Tecnología para innovar.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-25T21:05:58+00:00",
+  "ultima_senal": "2026-11-25T21:05:58+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:ninjahubs": {
+  "key": "n:ninjahubs",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQemVTTmJYUGFlWmpwdl9VUXVDUm13cS1aaTFKOW13TVhRWFhuamoyb3E4R2c2eVpaTFNka3J3TUhBeVBmVFF2cExZVEhKSlJFbG9xUU1tTmlDek1GZ3k2YmZGLURCVUdtUUpBcmtMOHJEZzA5T05DYVktazVtWEQ0UUVvazlIZ0dXVXBjM3Uzb09oWUVaYXVNWjZCSDREcHI2d3dDVjRBOXZqQUprUXJqZ3JmQ2ZTSVpOenNqb1RaQTRnU2RMV21rc3VMekxpa3BGRlZfV05lNTdQckllbjlEd1pCemdIMExyeU9wbk90OHRWeHYwRXU4TFlEbTdQNWpRX2gtOXRzMllkX28z?oc=5",
+    "fecha": "2026-11-27T01:58:34+00:00",
+    "medio": "Tierramarillano"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Ninja Hubs",
+  "pais": "Chile",
+  "etapa": "seed",
+  "monto_usd": 200000.0,
+  "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T01:58:34+00:00",
+  "ultima_senal": "2026-11-27T01:58:34+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 78,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:linq": {
+  "key": "n:linq",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Linq Raises $90M in New Funding Led by Andreessen Horowitz to Build the Infrastructure Platform for AI Agents",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUF0cjhkT0o1UEY1cWtnLUJXRUg5TXNVYlBJOEo5azdXT1pLMnNsdWVHc3liUkFEWVRPdHAxRUNOMXc0TGNGUWwxaXp2a0stZGlhUWpNRHctWjEtODV5R2ljdEIwYlp4MWFiY19JbGNIT044eGl6Z19aaGNCaEM2TEdtT0JOaGxzUWk3ZlZvMndrT1pRU3g2a1NoYmpSQ1RORk12NTFJTDZTMVBoN1pIdktmVmxuaW5OczhSNDREUVozd2p5bTNldTZURUFkcGxkOUZQVVB3UXNvN0dqQ2RF?oc=5",
+    "fecha": "2026-11-26T08:04:30+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Linq",
+  "etapa": "serie-b+",
+  "monto_usd": 90000000.0,
+  "tecnologia": true,
+  "resumen": "Linq Raises $90M in New Funding Led by Andreessen Horowitz to Build the Infrastructure Platform for AI Agents AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-26T08:04:30+00:00",
+  "ultima_senal": "2026-11-26T08:04:30+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:audun": {
+  "key": "n:audun",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Audun cierra un pre-seed de 3 M$ para reconstruir con tecnología el cobro de deudas",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LNE5XYlRpcGU1N19pTXlfeWdQVXFUNmZZaDBlaFhUYnpSU0NpNm8xRk9qNFh3N19YS2c0M0VkVm5aWDdrZS1sWFo0MFFmbHNqTUhWaHNvTzQtc2NOa0h4ZVJkUkRHR3d1QzlOdnRsT01iWmVZQlVFTmFB?oc=5",
+    "fecha": "2026-11-27T14:33:49+00:00",
+    "medio": "Merca2.es"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Audun",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Audun cierra un pre-seed de 3 M$ para reconstruir con tecnología el cobro de deudas Merca2.es",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T14:33:49+00:00",
+  "ultima_senal": "2026-11-27T14:33:49+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:korben": {
+  "key": "n:korben",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Korben Raises €10.2M in Seed Funding to Expand Robotics Software Across Europe",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3J6N0ZOdWNLQUliQ3V0N3hTWklLa29rWFRMaXgzQlpmRzdCWUVVLWZRbzBucHdjb054LVU3MzUySjZ6ZUI1czhoOGpyR3MwRkI2djF5Y0hneVdLMFZ0dWN1NUJra1hLYndVeWlkRjg5el9qOWlGcFNBWWpzazNKanlFenczeEg1YllCLWg5bkhUWlhrWHNWQXpWeEkyRnpBQUFqZWtkbUNkQ0FXMnpYYlhNLXpXZFk?oc=5",
+    "fecha": "2026-11-27T12:55:32+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Korben",
+  "etapa": "seed",
+  "tecnologia": true,
+  "resumen": "Korben Raises €10.2M in Seed Funding to Expand Robotics Software Across Europe AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T12:55:32+00:00",
+  "ultima_senal": "2026-11-27T12:55:32+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:generalflash": {
+  "key": "n:generalflash",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "General Flash raises $128 million to scale US critical metals production",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFFNXg1TEcxdG9Ec2sxeDFEX3ZfUGtEZGVocEVtclJlcVhVQ1R5MV9IRUhQZ0VHbFJaWk9sRDVfV2JjQ0pNNFhVZC1fR2xnZ3dPbzBJMFBhYXE2MDVudDFvQXh5MlhhamFSVHQwOVgyMVN0WkM2Sl9XY1p1Y1RfTFJfNFVHVU5sbGFRYmJKdDE2RElzZXRyVUQ2SQ?oc=5",
+    "fecha": "2026-11-17T23:16:40+00:00",
+    "medio": "Mining.com"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "General Flash",
+  "etapa": "serie-b+",
+  "monto_usd": 128000000.0,
+  "resumen": "General Flash raises $128 million to scale US critical metals production Mining.com",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-17T23:16:40+00:00",
+  "ultima_senal": "2026-11-17T23:16:40+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:lute": {
+  "key": "n:lute",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5",
+    "fecha": "2026-11-27T14:00:01+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Lute",
+  "etapa": "serie-b+",
+  "monto_usd": 20000000.0,
+  "tecnologia": true,
+  "resumen": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T14:00:01+00:00",
+  "ultima_senal": "2026-11-27T14:00:01+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:dantesecurity": {
+  "key": "n:dantesecurity",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Dante Security levanta US$10M para agentes con dueño humano",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0JYNFdyRXNUd0VFMmVEajNmOFg2QkdFTWZoV2hMUThuMU82RHRxeGI2bzd5TXB5NlhSY25mTWl0azhiQWprRUFPZ0ZzTlRwNFBjbXcxY2lja3VUN3ZDMFowNmtaQUEwUVpKLTg1VGdya0RnbVhRSHFzMnUzb1NNd1JGYjNmYVpEUUhwekIxUWJMajg?oc=5",
+    "fecha": "2026-11-24T16:54:42+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Dante Security",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "resumen": "Dante Security levanta US$10M para agentes con dueño humano El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-24T16:54:42+00:00",
+  "ultima_senal": "2026-11-24T16:54:42+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:chilesstilo": {
+  "key": "n:chilesstilo",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Chile's Stilo raises $765K to take its AI influencer platform to Mexico",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd245bUZaQi1xbkM2Uld1V00zMDZqOGJhTms5Q1d1eW14MjVRN1Y1Sng4NGpIeTdKM2JrWTdmam5Udmc0Yy1KVXlVUmRsSERxSk5rUjZSTmpUR2tlejJ1d1FhZ1UzZnlkdVpGaVprMnZPeWlkYnByOVYzZVJRckdhS3gzNXNPWS1nZ180N3dGb2cyRHB6UGJ4dVN3a2RKZ2lnZDQ4TlcxYw?oc=5",
+    "fecha": "2026-11-27T19:51:13+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Chile's Stilo",
+  "pais": "Chile",
+  "etapa": "seed",
+  "monto_usd": 765000.0,
+  "tecnologia": true,
+  "resumen": "Chile's Stilo raises $765K to take its AI influencer platform to Mexico Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T19:51:13+00:00",
+  "ultima_senal": "2026-11-27T19:51:13+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:eightaussiestartupsthat": {
+  "key": "n:eightaussiestartupsthat",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Eight Aussie startups that raised $111.2 million this week",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXQ1ZkpwRDlxX05zZElmejdyVzN6MnczbHpTTlFBQUF4WmFOZXBlenpuTXR0U1FDMjNYRjFKOGlTUkh5QmZva00tNkRwV1JucURoV09ZSEtlcmdrTmhzYzUzNmxhN2pfTVBrSW1xUXFWcHN6aDV6ZzBPVkh2MEFISzZuQnJNQ1F3WG8tVmtNc09MMWZNa0VpamZsLWc2ZENMOGwwdkFB?oc=5",
+    "fecha": "2026-11-27T00:53:05+00:00",
+    "medio": "SmartCompany"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Eight Aussie startups that",
+  "etapa": "serie-b+",
+  "monto_usd": 111200000.0,
+  "resumen": "Eight Aussie startups that raised $111.2 million this week SmartCompany",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T00:53:05+00:00",
+  "ultima_senal": "2026-11-27T00:53:05+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:egyptsconnectmoney": {
+  "key": "n:egyptsconnectmoney",
+  "primera_vista": "2026-11-27T21:16:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Egypt's Connect Money raises $3.5 million pre-Series A",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFWcXF0bTFtZDNpR3JMSkNPQWtXU2NOZTVMblViUUc5V3Q3b1NDeEpjNU1mUHJzWmRLNDA0aXgtcnZZaVAzY2hGd2pwMDlGODRLR3hjRDFsemthOTBqVDhmVlRSX3F0S3ZFRjdUMEhXYjdKZW03YnZ5S0g4QXdjRnNHbFZQQQ?oc=5",
+    "fecha": "2026-11-19T13:14:28+00:00",
+    "medio": "Wamda"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Egypt's Connect Money",
+  "etapa": "serie-a",
+  "monto_usd": 3500000.0,
+  "resumen": "Egypt's Connect Money raises $3.5 million pre-Series A Wamda",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-19T13:14:28+00:00",
+  "ultima_senal": "2026-11-19T13:14:28+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
   "en_tesis": true
  }
 }
