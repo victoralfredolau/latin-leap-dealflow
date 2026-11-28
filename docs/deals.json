@@ -1,107 +1,6 @@
 {
  "deals": [
   {
-   "key": "n:peso",
-   "empresa": "Peso",
-   "sitio_web": null,
-   "pais": "Bolivia",
-   "ciudad": null,
-   "sector": "Fintech (Pagos)",
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [
-    "Tether"
-   ],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 8.0,
-   "resumen": "Peso es una fintech boliviana que busca integrar USDT de Tether en pagos cotidianos, con liderazgo de inversión del protocolo Tether.",
-   "razon": "Fintech boliviana en etapa seed liderada por Tether, enfoque en pagos con stablecoin USDT. Mercado de pagos digitales en LATAM es prioritario; respaldo de Tether indica validación de modelo.",
-   "mensaje": "Notamos que Peso cierra ronda seed liderada por Tether para impulsar pagos con USDT en Bolivia. Es un caso interesante de fintech regulada con activos digitales. Nos encantaría conocer vuestro equipo y el potencial de expansión regional.",
-   "score": 94,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 16.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-21T07:00:00+00:00",
-   "ultima_senal": "2026-11-14T18:33:20+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Fintech boliviana Peso levanta una ronda pre-semilla liderada por Tether para expandir los pagos con USDT en Latam",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNWVkbzZSdklVQjRlOUl2SHEwOWdBOUJ1X1h6dDBUNlo2cHhTVmxJeVY3X2QzZkQ5N3JqbWYyS0NOQzBpRnVEWWJsZ2FsWmJQNWZuM1NQaHU1SkU0VUFrd0MtSkYtZHlmWWotaUowREM4VjVPQUhqVThXZmJDZmxPcHA5b1p1LVJFeWo1YlZNVUFmNGRUY1VEekYxLUhrOGhlTGpfT1FJTU5oZGxqVzhqc1Jld1lsS1VsMWNUaWd1TkZpX0Vja1BxSk5IcTdzSEk2M2I3Ymt0ODNaSUx6TmRmLV8zV2xyUQ?oc=5",
-     "fecha": "2026-10-22T14:32:25+00:00",
-     "medio": "Latam Fintech Hub"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tether Leads Pre-Seed Round In Bolivia’s Peso To Expand USDT Payments Across Latin America: 11 outlets compared",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzg4TFE0ckpEQjJoQ2tLQ2ZRaGx2cllzNWphZElLbVVpY1k4b1BVYndmNXI0S21fQjZaWDRWc3JpQlhBMFV2MjhIaE1HSDJPMnlCbmszSWFHLVJWN3pfdGxoTkpfTVV3cGpTS25NeEpVS3pFZ1NBSmVicmwtQ3JpOWw5bWhpQlhKOGExeHlTZ1prNkxyS2xtcFlQTXBsYnA2ME9pWGNycnRXM3djMnJpWmZpYUcwdXE4a1hsYW1vWHUySG16YVRyWldmZVZaVEh6TmJsY09HVWkyRFVJQmlHdDM5MEdrTGJDTmc?oc=5",
-     "fecha": "2026-10-22T00:10:47+00:00",
-     "medio": "NewsCord"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tether Leads Pre-Seed Investment in Bolivian Fintech Peso to Scale USDT Payments Across Latin America",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaUVQdTQ4MWdMbVFMZmpUejFMUTNWYlAyeFhHLUE4bVNocmUzQ2JkM3JJd0hXLWFxS3JjdTZlUE1GTXdKaE1TTmRaX1IwRG41S3hhRU5rTVhRY1NhZWdGbVhVejJkemhqRVVYTlJMYlp5MjdZZTk4c1F3aUxhdXpzRGVDMXBaQTVVeFliaHNkamNoajA0bzNNTjZJcWh3X243MFBIQ3NqWTBpX1pQWmwxMTNZZ3paZzZtZ1VicGtNOFVralp4RnVQb0RIenpGOU1pNWxEVEJ5OTktc21nVFYwaWpKZU8?oc=5",
-     "fecha": "2026-10-23T01:27:08+00:00",
-     "medio": "Crowdfund Insider"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Bolivian fintech Peso raises pre-seed led by Tether to expand USDT payments in Latin America",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOaXVTYUVIZl9kZkwyT3pGRk5PTXdxd01sYVg4NmRhT2lkVEdMZXdPTGd4LXo5c2pEMmdMa2F3cGp4U1JEbktQS25NLWZnMTlFbU94WlZyQlB6Y1pHTjNQQ2Z3NzFsb0JBUHpsb0p3?oc=5",
-     "fecha": "2026-10-21T13:25:21+00:00",
-     "medio": "CryptoRank"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Fintech boliviana Peso capta pre-seed con Tether para ampliar pagos USDT en Latinoamérica",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDbUxWU0t0dWV4aE8xWk9qZTJPRVB0YkxSSEJsNHpldi1KUmNLMVVGRFVRY2RmaUNneHBwVHppT0t6dTdrbDl4MEZEYmtLRjRFVTMwTi1oeW9rU0NFaXJfM2xsbmo5WGh1MUQ5S1J5dWc4Zw?oc=5",
-     "fecha": "2026-10-21T13:25:21+00:00",
-     "medio": "CryptoRank"
-    },
-    {
-     "fuente": "Startups Latam",
-     "tipo": "noticia",
-     "titulo": "Tether lidera la ronda presemilla de Peso, la fintech boliviana que lleva el USDT a los pagos cotidianos en América Latina",
-     "url": "https://startupslatam.com/tether-lidera-la-ronda-presemilla-de-peso-la-fintech-boliviana-que-lleva-el-usdt-a-los-pagos-cotidianos-en-america-latina/",
-     "fecha": "2026-10-26T12:45:00+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tether Leads Pre-Seed Round for Bolivia's Peso to Expand Stablecoin Payments in Latin America",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDlkd2pBc2s3ZWtfcmREbG1UYVdaeEVWc0tUYnZiT2FpT1VjWFJZYzVBTlJLbXAxRU1zR0x3bWZCNm1ZUDRYbl9rZU1OVWtMSHhVMnV5UGIwVE5HUUdNOE5qOVBxYTFzbU9qeUxTRjBVZWV6X28ySnFGaHRwX19TOG5fTkNUaS04bHFIaG9aVHVnSXE5ekV0eDBNQjRieDlHaE9CWXo5b1dENndmOEVMbWNzR3pKN0dROUJoYTFGUDVYTkxSaWc?oc=5",
-     "fecha": "2026-10-21T07:00:00+00:00",
-     "medio": "KuCoin"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tether leads seed round for Bolivian fintech Peso to push USDT into daily payments",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzdrR3VmMC1NTGFHbXRXUzR0X2c0V0xhQjVKbTBMdVlMcUZ6X1BUeGdnNXA4ckVGZE9PaU95SS1sakFjRE9TV0NlME9zNTBxbXUwMzVKbXRIbHMwRnlQV2d5NlhNNDVvOVM4TkZ0YXE4WkZ2aVNmZ0V3eGdNTDZEMUxyWFIzTlFyRk0zSnlsR1lZYURJUEdhcDlqZUhCbXJ2TDlmT0tXX0NjU19LdDIxN2FrUFEtNG8?oc=5",
-     "fecha": "2026-11-14T18:33:20+00:00",
-     "medio": "Dealroom"
-    }
-   ],
-   "motor": "llm"
-  },
-  {
    "key": "n:celes",
    "empresa": "Celes",
    "sitio_web": null,
@@ -358,6 +257,107 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTjhkOUNRLS1iUGJoY1Q1NkNvQk9JOFF6NjlDNWtJRTMtWWtRcGJrS2p0NXFVN3VCWXRwY1F2X0RkcWEyZnJWcGVzcmNMWUh6LTZhNEZ0T21oX1ItRE91UEFlejgtWU1nNUVmWC1NNk4wY3lMcUJQLXpWWjZRZENRSXQ2VlhUdnZvNUlaNVZvSm9pLTJIUUFTWEhFbmF4empSVm5rSDllR21IdV9KTnJFazN2YUUtWWdxT2lqVWRaTFpNTlVidW42SXlxLTlSanljOXkwYWJ2aGg1SmZIQVhMa01B?oc=5",
      "fecha": "2026-11-20T07:15:50+00:00",
      "medio": "EL PAÍS Uruguay"
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "n:peso",
+   "empresa": "Peso",
+   "sitio_web": null,
+   "pais": "Bolivia",
+   "ciudad": null,
+   "sector": "Fintech (Pagos)",
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [
+    "Tether"
+   ],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 8.0,
+   "resumen": "Peso es una fintech boliviana que busca integrar USDT de Tether en pagos cotidianos, con liderazgo de inversión del protocolo Tether.",
+   "razon": "Fintech boliviana en etapa seed liderada por Tether, enfoque en pagos con stablecoin USDT. Mercado de pagos digitales en LATAM es prioritario; respaldo de Tether indica validación de modelo.",
+   "mensaje": "Notamos que Peso cierra ronda seed liderada por Tether para impulsar pagos con USDT en Bolivia. Es un caso interesante de fintech regulada con activos digitales. Nos encantaría conocer vuestro equipo y el potencial de expansión regional.",
+   "score": 93,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 12.0,
+    "calidad": 16.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-21T07:00:00+00:00",
+   "ultima_senal": "2026-11-14T18:33:20+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fintech boliviana Peso levanta una ronda pre-semilla liderada por Tether para expandir los pagos con USDT en Latam",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNWVkbzZSdklVQjRlOUl2SHEwOWdBOUJ1X1h6dDBUNlo2cHhTVmxJeVY3X2QzZkQ5N3JqbWYyS0NOQzBpRnVEWWJsZ2FsWmJQNWZuM1NQaHU1SkU0VUFrd0MtSkYtZHlmWWotaUowREM4VjVPQUhqVThXZmJDZmxPcHA5b1p1LVJFeWo1YlZNVUFmNGRUY1VEekYxLUhrOGhlTGpfT1FJTU5oZGxqVzhqc1Jld1lsS1VsMWNUaWd1TkZpX0Vja1BxSk5IcTdzSEk2M2I3Ymt0ODNaSUx6TmRmLV8zV2xyUQ?oc=5",
+     "fecha": "2026-10-22T14:32:25+00:00",
+     "medio": "Latam Fintech Hub"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tether Leads Pre-Seed Round In Bolivia’s Peso To Expand USDT Payments Across Latin America: 11 outlets compared",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzg4TFE0ckpEQjJoQ2tLQ2ZRaGx2cllzNWphZElLbVVpY1k4b1BVYndmNXI0S21fQjZaWDRWc3JpQlhBMFV2MjhIaE1HSDJPMnlCbmszSWFHLVJWN3pfdGxoTkpfTVV3cGpTS25NeEpVS3pFZ1NBSmVicmwtQ3JpOWw5bWhpQlhKOGExeHlTZ1prNkxyS2xtcFlQTXBsYnA2ME9pWGNycnRXM3djMnJpWmZpYUcwdXE4a1hsYW1vWHUySG16YVRyWldmZVZaVEh6TmJsY09HVWkyRFVJQmlHdDM5MEdrTGJDTmc?oc=5",
+     "fecha": "2026-10-22T00:10:47+00:00",
+     "medio": "NewsCord"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tether Leads Pre-Seed Investment in Bolivian Fintech Peso to Scale USDT Payments Across Latin America",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaUVQdTQ4MWdMbVFMZmpUejFMUTNWYlAyeFhHLUE4bVNocmUzQ2JkM3JJd0hXLWFxS3JjdTZlUE1GTXdKaE1TTmRaX1IwRG41S3hhRU5rTVhRY1NhZWdGbVhVejJkemhqRVVYTlJMYlp5MjdZZTk4c1F3aUxhdXpzRGVDMXBaQTVVeFliaHNkamNoajA0bzNNTjZJcWh3X243MFBIQ3NqWTBpX1pQWmwxMTNZZ3paZzZtZ1VicGtNOFVralp4RnVQb0RIenpGOU1pNWxEVEJ5OTktc21nVFYwaWpKZU8?oc=5",
+     "fecha": "2026-10-23T01:27:08+00:00",
+     "medio": "Crowdfund Insider"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Bolivian fintech Peso raises pre-seed led by Tether to expand USDT payments in Latin America",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOaXVTYUVIZl9kZkwyT3pGRk5PTXdxd01sYVg4NmRhT2lkVEdMZXdPTGd4LXo5c2pEMmdMa2F3cGp4U1JEbktQS25NLWZnMTlFbU94WlZyQlB6Y1pHTjNQQ2Z3NzFsb0JBUHpsb0p3?oc=5",
+     "fecha": "2026-10-21T13:25:21+00:00",
+     "medio": "CryptoRank"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fintech boliviana Peso capta pre-seed con Tether para ampliar pagos USDT en Latinoamérica",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDbUxWU0t0dWV4aE8xWk9qZTJPRVB0YkxSSEJsNHpldi1KUmNLMVVGRFVRY2RmaUNneHBwVHppT0t6dTdrbDl4MEZEYmtLRjRFVTMwTi1oeW9rU0NFaXJfM2xsbmo5WGh1MUQ5S1J5dWc4Zw?oc=5",
+     "fecha": "2026-10-21T13:25:21+00:00",
+     "medio": "CryptoRank"
+    },
+    {
+     "fuente": "Startups Latam",
+     "tipo": "noticia",
+     "titulo": "Tether lidera la ronda presemilla de Peso, la fintech boliviana que lleva el USDT a los pagos cotidianos en América Latina",
+     "url": "https://startupslatam.com/tether-lidera-la-ronda-presemilla-de-peso-la-fintech-boliviana-que-lleva-el-usdt-a-los-pagos-cotidianos-en-america-latina/",
+     "fecha": "2026-10-26T12:45:00+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tether Leads Pre-Seed Round for Bolivia's Peso to Expand Stablecoin Payments in Latin America",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDlkd2pBc2s3ZWtfcmREbG1UYVdaeEVWc0tUYnZiT2FpT1VjWFJZYzVBTlJLbXAxRU1zR0x3bWZCNm1ZUDRYbl9rZU1OVWtMSHhVMnV5UGIwVE5HUUdNOE5qOVBxYTFzbU9qeUxTRjBVZWV6X28ySnFGaHRwX19TOG5fTkNUaS04bHFIaG9aVHVnSXE5ekV0eDBNQjRieDlHaE9CWXo5b1dENndmOEVMbWNzR3pKN0dROUJoYTFGUDVYTkxSaWc?oc=5",
+     "fecha": "2026-10-21T07:00:00+00:00",
+     "medio": "KuCoin"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tether leads seed round for Bolivian fintech Peso to push USDT into daily payments",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzdrR3VmMC1NTGFHbXRXUzR0X2c0V0xhQjVKbTBMdVlMcUZ6X1BUeGdnNXA4ckVGZE9PaU95SS1sakFjRE9TV0NlME9zNTBxbXUwMzVKbXRIbHMwRnlQV2d5NlhNNDVvOVM4TkZ0YXE4WkZ2aVNmZ0V3eGdNTDZEMUxyWFIzTlFyRk0zSnlsR1lZYURJUEdhcDlqZUhCbXJ2TDlmT0tXX0NjU19LdDIxN2FrUFEtNG8?oc=5",
+     "fecha": "2026-11-14T18:33:20+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "llm"
@@ -8019,6 +8019,92 @@
    "motor": "reglas"
   },
   {
+   "key": "d:cenacgroup.cl",
+   "empresa": "cenac",
+   "sitio_web": "https://www.cenacgroup.cl/",
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "\r\n Somos una consultora de recursos humanos con 43 años de experiencia",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 62,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-28T20:01:52+00:00",
+   "fecha_evidencia": "2026-11-28T02:14:43+00:00",
+   "ultima_senal": "2026-11-28T02:14:43+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "cenac está contratando: Desarrollador/a Semi Senior Full-Stack",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-semi-senior-full-stack-cenac-santiago-fb1f",
+     "fecha": "2026-11-28T02:14:43+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:xrosshire.com",
+   "empresa": "Xrosshire",
+   "sitio_web": "https://xrosshire.com/",
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "XROSSHIRE.  CROSSING BORDERS. DELIVERING TALENT",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 62,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-28T20:01:52+00:00",
+   "fecha_evidencia": "2026-11-28T00:11:51+00:00",
+   "ultima_senal": "2026-11-28T00:11:51+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Xrosshire está contratando: Senior Site Reliability Engineer",
+     "url": "https://www.getonbrd.com/jobs/senior-site-reliability-engineer-xrosshire-remote",
+     "fecha": "2026-11-28T00:11:51+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:graftonlatam.com",
    "empresa": "Grafton Latam",
    "sitio_web": "https://graftonlatam.com/",
@@ -8848,7 +8934,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-24T22:26:28+00:00",
    "fecha_evidencia": "2026-11-24T14:00:00+00:00",
-   "ultima_senal": "2026-11-27T20:50:41+00:00",
+   "ultima_senal": "2026-11-27T20:52:46+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -8905,6 +8991,14 @@
      "url": "https://latamlist.com/kaszek-closes-650m-fund-to-invest-in-latin-american-startups/",
      "fecha": "2026-11-27T20:50:41+00:00",
      "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Kaszek closes $650M fund to invest in Latin American startups",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHlVMjJ0bE5oMXN5bTdNU3YyQzdnUU1manlKSW95MWFWa0RyZ1czZVJldklBSDBzVDRXR2FETm1OSVJmU1M3Yk5jSXhBSzlkYnJEWlg2TkxvR0RzQXhlNXUwUG43REhtZ2JKMzFidVE3OFNCX08yQV8yZThPSGJFb05LeUJneVVnMUFN0gGQAUFVX3lxTE0xMVdVeWNzSVVkMERUWlNydTNOX0E2bXdnVjdNY2tJdmZtMTgzek9IRDM1UDlnMy1SQWU0MGlHNGl6aVJ5NHBTNzMwMWoxejk0MUFtaDVoZnBHYy1sclFEZ2pPOS1NR21NenVTTll0bnM5a1JXTXM2ODZFZmhoR2JWUXZrNl84bXpxMGdKV2NXdg?oc=5",
+     "fecha": "2026-11-27T20:52:46+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -9899,6 +9993,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:indianstartupsukm",
+   "empresa": "Indian startup SUK-M",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Indian startup SUK-M raises pre-seed funding to develop thorium-based nuclear reactor Indian Chemical News",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 56,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-28T20:01:52+00:00",
+   "fecha_evidencia": "2026-11-27T10:15:27+00:00",
+   "ultima_senal": "2026-11-27T10:15:27+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Indian startup SUK-M raises pre-seed funding to develop thorium-based nuclear reactor",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjlGbGhrbC1TOWJXZl9TRE45WEQtUVdkVi1fUnNCMHZDZTJXY1FGODlLR1lheUpMeWNOR25OdlVQZHNmWnBhS0J6U0xWbFZJdXZCZ3VWT1lNcFhKY0UyRkQzcnQ0bUZPMWRyVUlNa2tockJWS21FU2pQMGRoMjBMWENkN2haMnR6NmdHSXQzNTN5dDdpbVpwT1NlOEQ1NElRU05GRm5EUmFwd0xXSEtzamM5SllTeDlzRnhMcVE2aXRGM0pHVHYwQTkyN20zSDUwNWfSAdgBQVVfeXFMTzRCMEltR0J4MV9kVXhPOUZkVlZHQTh5RTR3MVJuOGFDamdMRlphTEo1cHpuWVpJYXVvQmdoejd4M2RfajdOS3piNjBEbFUxRHdoOHlNSHVJVHQ3TDA3MHhfdC1oa1BTRnhLR2s5OUpEWVk1SEQ5M2dhZ2JjVk9lYUJMYkVnR2UwejhTMTg1X3V0c1pJX0d2Y09aMUdnU2dtdHhqUFVmRnFMNjVvRmtTWm9DYW1DS1hvcnd4SUYwZmV1a2dJVk5PQS1uX2dvcHZEd216Mm5CTjha?oc=5",
+     "fecha": "2026-11-27T10:15:27+00:00",
+     "medio": "Indian Chemical News"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:town",
    "empresa": "Town",
    "sitio_web": null,
@@ -10264,6 +10401,57 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWxqek84bDA5NXVndncxR080U0R3c0hFQjhpY0tpUkFzXzRQbVVmTWtFTi1LX1dMbXQ0TzZkTWR1UlFTeXo0dmh1WUFFb2thd0NNYkt1VEtUMzFTNVNySWxUaTg3YmVSdTdDSlFSX2QzWHloS2R6Y00yaFpSQWhKSUVkcGtFbUozVnFYNndlQ29yUQ?oc=5",
      "fecha": "2026-11-25T09:54:11+00:00",
      "medio": "Tech.eu"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:arkcapturesolutions",
+   "empresa": "ARK Capture Solutions",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases EU-Startups",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-26T21:32:10+00:00",
+   "fecha_evidencia": "2026-11-26T06:00:02+00:00",
+   "ultima_senal": "2026-11-26T08:45:09+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2dHWlNVRW45WjJWdWVuOFBzMzh1X2pBZHJzRE5rRF9vLXRRXzRLT3NoWGUwREZfX011dXhrMHBXY2xDWUQ5dXZxX1RWUjd3VnNBeWZ0SVhPbi1DODB3b2xPWjJpdUVnRGltaGlJRE1zOThXS3ljbUZGUXdHM3NkQ0o0MmdnYzJKYVRoeXBUWFotd0ZobTdxR20xd01zcTEyVUUxekx6Uks0Qmt3TEE4OENCNjFHamJ0R0FwSzIzeGxxNXI2MmNzbUk3enZQVWxYRjJPWXhtUW5tRmdD?oc=5",
+     "fecha": "2026-11-26T06:00:02+00:00",
+     "medio": "EU-Startups"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "ARK Capture Solutions Secures 5.4 Million Euro for Carbon Tech",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkNkNzE4M004SUhhUGZiaDdULUNGTnI3OWdVdzQ5d2ZhOVU4OXRrT2Nxc3BTcXU4Q3BMc1h4SVBLUGVDR29Vc2ZEMERENmtPNmRJUExyUTNVRmtOMGFwUzRvdV9KRGoxV01HcnY3NzU0YzhySk03c2NlOEc4alo3c3lyQ1owZkVFYzdJMVFqSGVCd3h5UmgxRjA0Z05Odw?oc=5",
+     "fecha": "2026-11-26T08:45:09+00:00",
+     "medio": "n24.com.tr"
     }
    ],
    "motor": "reglas"
@@ -11319,49 +11507,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:arkcapturesolutions",
-   "empresa": "ARK Capture Solutions",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases EU-Startups",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 44,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-26T21:32:10+00:00",
-   "fecha_evidencia": "2026-11-26T06:00:02+00:00",
-   "ultima_senal": "2026-11-26T06:00:02+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2dHWlNVRW45WjJWdWVuOFBzMzh1X2pBZHJzRE5rRF9vLXRRXzRLT3NoWGUwREZfX011dXhrMHBXY2xDWUQ5dXZxX1RWUjd3VnNBeWZ0SVhPbi1DODB3b2xPWjJpdUVnRGltaGlJRE1zOThXS3ljbUZGUXdHM3NkQ0o0MmdnYzJKYVRoeXBUWFotd0ZobTdxR20xd01zcTEyVUUxekx6Uks0Qmt3TEE4OENCNjFHamJ0R0FwSzIzeGxxNXI2MmNzbUk3enZQVWxYRjJPWXhtUW5tRmdD?oc=5",
-     "fecha": "2026-11-26T06:00:02+00:00",
-     "medio": "EU-Startups"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:xlue",
    "empresa": "Xlue",
    "sitio_web": null,
@@ -11838,6 +11983,49 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFWcXF0bTFtZDNpR3JMSkNPQWtXU2NOZTVMblViUUc5V3Q3b1NDeEpjNU1mUHJzWmRLNDA0aXgtcnZZaVAzY2hGd2pwMDlGODRLR3hjRDFsemthOTBqVDhmVlRSX3F0S3ZFRjdUMEhXYjdKZW03YnZ5S0g4QXdjRnNHbFZQQQ?oc=5",
      "fecha": "2026-11-19T13:14:28+00:00",
      "medio": "Wamda"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:promiserobotics",
+   "empresa": "Promise Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 40000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Promise Robotics levanta CAD $40M para fábricas de casas El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-28T20:01:52+00:00",
+   "fecha_evidencia": "2026-11-19T08:00:00+00:00",
+   "ultima_senal": "2026-11-19T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Promise Robotics levanta CAD $40M para fábricas de casas",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFEd24wQ2xDUTlqQUduM2FyN3hnbnEydjJZWTJKSE1lYWtwYWd4QjJVeDBBbGtVc2pxMmxrVjg5YjhCYkQ0OU5tclcxei14ZkhBcVRMVi1sakctMTdPRHo1Q0E1QkhmR2MxOUZSeGwwbE1pZTVaeGRrTFFjZUtqd0NDUEpzV2d6VkMwN21Rcw?oc=5",
+     "fecha": "2026-11-19T08:00:00+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -12646,7 +12834,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-24T22:26:28+00:00",
    "fecha_evidencia": "2026-11-23T09:16:45+00:00",
-   "ultima_senal": "2026-11-23T09:16:45+00:00",
+   "ultima_senal": "2026-11-28T12:35:21+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -12655,6 +12843,14 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGxnZTM3dnR3c1JjUWpja2tOT0gzNm10dDJJTGg0RUc2aGtxUm9aMmF6Q2UtRVVJSnpkUVlIM3RKYzlXUjdfVXBQNHJxWEpYdHRvMDBjNlA1MXhfUm5ienNCcDJHaVhrYk1Ea3VyQkMtNW5tWVZzSHNnWEZYb2dhbVJ2Q1JUdWR3anV0d2lPRlRoWFBDclRmVmtkdjZxZnM?oc=5",
      "fecha": "2026-11-23T09:16:45+00:00",
      "medio": "waya.media"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
+     "fecha": "2026-11-28T12:35:21+00:00",
+     "medio": "shattered.io"
     }
    ],
    "motor": "reglas"
@@ -12962,15 +13158,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-11-27T21:16:45+00:00",
+  "actualizado": "2026-11-28T20:01:52+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 83,
+  "calificados_30d": 84,
   "prioridad_a_30d": 19,
-  "incremento_vs_baseline": 1.383,
-  "cumplimiento_meta": 13.83,
-  "total_deals": 272,
-  "total_calificados": 174,
+  "incremento_vs_baseline": 1.4,
+  "cumplimiento_meta": 14.0,
+  "total_deals": 276,
+  "total_calificados": 176,
   "conocidos_detectados": 2,
   "por_semana": {
    "2025-10-13": 1,
@@ -12984,11 +13180,11 @@
    "2026-11-02": 12,
    "2026-11-09": 15,
    "2026-11-16": 20,
-   "2026-11-23": 31
+   "2026-11-23": 33
   },
   "por_fuente": {
    "Google News": 91,
-   "Get on Board": 71,
+   "Get on Board": 73,
    "Startups Latam": 10,
    "LatamList": 8,
    "Y Combinator": 6,
@@ -12999,7 +13195,7 @@
    "Chile": 74,
    "?": 49,
    "Argentina": 15,
-   "México": 12,
+   "México": 14,
    "Colombia": 10,
    "Uruguay": 4,
    "Perú": 2,
@@ -13011,84 +13207,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-10-29T13:06:20+00:00",
-    "fin": "2026-10-29T13:07:57+00:00",
-    "senales_crudas": 360,
-    "descartadas_prefiltro": 149,
-    "procesadas": 35,
-    "deals_nuevos": 8,
-    "calificados_nuevos": 6,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 17,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 260,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 48,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-10-30T13:04:17+00:00",
     "fin": "2026-10-30T13:06:09+00:00",
@@ -15347,6 +15465,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 42,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-11-28T20:00:30+00:00",
+    "fin": "2026-11-28T20:01:52+00:00",
+    "senales_crudas": 285,
+    "descartadas_prefiltro": 135,
+    "procesadas": 11,
+    "deals_nuevos": 4,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 11,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 8,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 194,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 44,
       "error": null
      }
     ]
