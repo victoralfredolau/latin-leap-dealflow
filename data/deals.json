@@ -9617,6 +9617,14 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkxUU1Y3U0hYUkk0YU9QZWxJaU9yM3Q3VExULThjRHliUGwyR2I0R0VuZzVial9jN1lOOW9sNkZ4MmlhTUJuQk42MktVN0pYSXRwVjhIQ1dJQnFMby1GOXpoLXoxYmZrNXBTVFRuT21HRlJhb1oycHJ6emFfUTJnWDBzdHQ4Nlk?oc=5",
     "fecha": "2026-11-21T11:21:41+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Genesis AI levanta US$500M para robots que imitan al humano",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHNWNjZBb09nYnRWOW5LYkdyTjJMVERLZk5EM2k5aTV5Z1J4d0NZWWlDd3g4d3ZLQW1jVzVHU05ydFlLNnlhSl9jQzlhMUwtRUdtckM3eFR6VzVHcWR4ajJoclUzZXpRamI3blkycTNSOGMzWWVBbTRBaUIzd0VjV2NkRXZSVEQ4bkdSd1ppeEpqTzA?oc=5",
+    "fecha": "2026-11-17T08:00:00+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -9629,7 +9637,7 @@
   "tecnologia": true,
   "resumen": "Genesis AI levanta US$500M con un robot sin cabeza El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-  "fecha_evidencia": "2026-11-21T11:21:41+00:00",
+  "fecha_evidencia": "2026-11-17T08:00:00+00:00",
   "ultima_senal": "2026-11-21T11:21:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
@@ -12061,5 +12069,41 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "n:startupsespanolas": {
+  "key": "n:startupsespanolas",
+  "primera_vista": "2026-11-29T20:31:36+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startups españolas captan 3.827M€: el 67% en 16 rondas",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWpkWVp1NGNVWEFhMzY2Zmc3dW9TSGN5QzhMTzRPa2wxeVoyX1lUSXdVWV9OYklIdm1HUkRpWjhnWWZJUldkMWZ1bmZVQjRCc0M0VnFVZ3V4RmVXdkI1VDlGNnF2b2RpWTczT1pFTkpnQUl5Vk95elJlM1FqNUZFcUVyX3RhcFI1Qk9V?oc=5",
+    "fecha": "2026-11-29T12:21:41+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Startups españolas",
+  "etapa": "desconocida",
+  "resumen": "Startups españolas captan 3.827M€: el 67% en 16 rondas El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-29T12:21:41+00:00",
+  "ultima_senal": "2026-11-29T12:21:41+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
  }
 }
