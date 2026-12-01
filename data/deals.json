@@ -1242,6 +1242,14 @@
     "url": "https://www.getonbrd.com/jobs/access-network-engineer-gpon-ftth-niuro-san-salvador",
     "fecha": "2026-11-27T19:49:23+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET)",
+    "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
+    "fecha": "2026-11-27T19:49:23+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2000,6 +2008,14 @@
     "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
     "fecha": "2026-11-24T15:45:05+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
+    "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
+    "fecha": "2026-11-30T18:59:24+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2014,7 +2030,7 @@
   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-  "ultima_senal": "2026-11-24T15:45:05+00:00",
+  "ultima_senal": "2026-11-30T18:59:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -4813,6 +4829,14 @@
     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
     "fecha": "2026-11-18T14:30:33+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Xintec está contratando: Software Engineer Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago-13d8",
+    "fecha": "2026-11-18T14:30:33+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -5310,12 +5334,12 @@
   "ultima_senal": "2026-11-16T08:00:21+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 63,
   "desglose": {
    "geografia": 0.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "Fuera de tesis",
@@ -6797,12 +6821,12 @@
   "ultima_senal": "2026-11-16T17:14:38+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8361,12 +8385,12 @@
   "ultima_senal": "2026-11-16T20:56:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8438,12 +8462,12 @@
   "ultima_senal": "2026-11-16T21:32:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8552,12 +8576,12 @@
   "ultima_senal": "2026-11-16T19:48:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8929,12 +8953,12 @@
   "ultima_senal": "2026-11-16T07:15:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8973,12 +8997,12 @@
   "ultima_senal": "2026-11-16T12:13:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10024,6 +10048,14 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmdhZFhKZmpiR0F0Ymk1aUxxUGlJWjJnS3ZRdGZKZnRVcmRxcDdmb01taTJOZXVuaDdlMGw5SXc5REF2T29qT3c5bUNPTjdQaUJRYlB3VzdZTW15R005bjZlZkJwSmdMeTBKalZGMkgtcVlNczhMcHl3VGJvQ1hfZ2FheFJPeGZaQnZHeg?oc=5",
     "fecha": "2026-11-24T02:36:40+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Supertake Secures $20M Seed to Turn Market Views Into AI-Managed Portfolios",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelhDYkxMX2pjTHpLNVlvcnJvWDRPamh4c0lJS2ltdFRQQllFaHNCUGRkUjE4Rl9ub3ZvUjFHV0lVYV9iV21RamRISG5RRUZqS2tSX2JpWndzMzQ1SzVLX0QwelZDcVRod1BkQ3AtU0txbEhXZEJKQmx6S2RoOURXdVhiZGF3aGl5SVpQN2dvdXIxRzBWRWxVQ09lNlJUVXpRV1VqMGpScnlRMFJEVlR3eDF3?oc=5",
+    "fecha": "2026-11-30T08:10:37+00:00",
+    "medio": "AI Insider"
    }
   ],
   "inversionistas": [],
@@ -10031,25 +10063,25 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Supertake",
-  "etapa": "serie-b+",
+  "etapa": "seed",
   "monto_usd": 20000000.0,
   "tecnologia": true,
   "resumen": "Supertake Raises $20 Million Seed Funding to Build AI Agents for Stock Portfolios: how 5 outlets framed it NewsCord",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-24T02:36:40+00:00",
-  "ultima_senal": "2026-11-24T17:30:22+00:00",
+  "ultima_senal": "2026-11-30T08:10:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 68,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 0.0,
+   "etapa": 25.0,
    "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false
+  "prioridad": "B",
+  "en_tesis": true
  },
  "n:kaszek": {
   "key": "n:kaszek",
@@ -11556,6 +11588,14 @@
     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQemVTTmJYUGFlWmpwdl9VUXVDUm13cS1aaTFKOW13TVhRWFhuamoyb3E4R2c2eVpaTFNka3J3TUhBeVBmVFF2cExZVEhKSlJFbG9xUU1tTmlDek1GZ3k2YmZGLURCVUdtUUpBcmtMOHJEZzA5T05DYVktazVtWEQ0UUVvazlIZ0dXVXBjM3Uzb09oWUVaYXVNWjZCSDREcHI2d3dDVjRBOXZqQUprUXJqZ3JmQ2ZTSVpOenNqb1RaQTRnU2RMV21rc3VMekxpa3BGRlZfV05lNTdQckllbjlEd1pCemdIMExyeU9wbk90OHRWeHYwRXU4TFlEbTdQNWpRX2gtOXRzMllkX28z?oc=5",
     "fecha": "2026-11-27T01:58:34+00:00",
     "medio": "Tierramarillano"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup chilena Ninja Hubs levanta US$200 mil y apuesta por ampliar su operación logística en México",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRGYXp4djZ0UkszTThXRU1nTmliLVA0LVpXVWpEcTI2Q29YaHM5Q2ZYa1A5aVFjMTJocHFxLXhIWGhBSXVEN3l0ZVhtVkFRWXhnTmMtQ1JLOWpScmluVTRTR0JqR2hyeGVXSWprbjNHV0pPeld1TTBrLWJaRXZFS0d1Z1lrNl9oTjA0bDhMbTF1dkM3RWNOWlBB?oc=5",
+    "fecha": "2026-11-30T08:30:00+00:00",
+    "medio": "DUPLOS.CL"
    }
   ],
   "inversionistas": [],
@@ -11569,7 +11609,7 @@
   "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-27T01:58:34+00:00",
-  "ultima_senal": "2026-11-27T01:58:34+00:00",
+  "ultima_senal": "2026-11-30T08:30:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 78,
@@ -12093,6 +12133,272 @@
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-29T12:21:41+00:00",
   "ultima_senal": "2026-11-29T12:21:41+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "d:geovictoria.com": {
+  "key": "d:geovictoria.com",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "GeoVictoria está contratando: Software Engineer",
+    "url": "https://www.getonbrd.com/jobs/software-engineer-geovictoria-santiago-4bc9",
+    "fecha": "2026-11-30T14:43:51+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "GeoVictoria",
+  "sitio_web": "https://www.geovictoria.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos una empresa tecnológica orientada a valores, con una visión global, un fuerte enfoque en el crecimiento tanto a nivel empresarial como personal y comprometidos con la satisfacción de nuestros clientes.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T14:43:51+00:00",
+  "ultima_senal": "2026-11-30T14:43:51+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:arkho.io": {
+  "key": "d:arkho.io",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ARKHO está contratando: Java Back-end Developer, Data Engineer",
+    "url": "https://www.getonbrd.com/jobs/data-engineer-arkho-remote-0384",
+    "fecha": "2026-11-30T17:17:57+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ARKHO",
+  "sitio_web": "http://www.arkho.io",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos una consultora experta en tecnologías de la información, que ofrece servicios de consultoría en el marco de la buena arquitectura, modernización de aplicaciones y analítica de datos. ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T17:17:57+00:00",
+  "ultima_senal": "2026-11-30T17:17:57+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:alluxi.com": {
+  "key": "d:alluxi.com",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Alluxi está contratando: Desarrollador Semi Senior Vue y C# (.NET)",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-semi-senior-vue-y-c-net-alluxi-remote-d2a3",
+    "fecha": "2026-11-30T15:51:10+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Alluxi",
+  "sitio_web": "https://alluxi.com",
+  "pais": "México",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Our mission is simple — to build stunning, performant, and safe digital products for people.\n",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T15:51:10+00:00",
+  "ultima_senal": "2026-11-30T15:51:10+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:nuvacorestartup": {
+  "key": "n:nuvacorestartup",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Nuvacore startup raises more than $200 million at valuation above $2.2 billion — TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3RsbDAzMkE5a1RXV0RxUWozdjQ5X042eU4xOGNhZFNtajFtcVV4bm5SbVF3Zl9JNi1UZmtQVDMybGNaajl0TDR5TmxOWWkySy03NTZIbk1taC14YkwtUEhPaDVLeGJTeGpJUlI4RE9BbGMtaTg2ZTdfeVdZMDhvWWlKdDJmdnlwMnJPREdFZHo4VE0zS2hOaVhFalZYVG8taW1IX01mQzRodlJFNnc?oc=5",
+    "fecha": "2026-11-30T14:22:39+00:00",
+    "medio": "UA.NEWS"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Nuvacore startup",
+  "etapa": "serie-b+",
+  "monto_usd": 200000000.0,
+  "tecnologia": true,
+  "resumen": "Nuvacore startup raises more than $200 million at valuation above $2.2 billion — TechCrunch UA.NEWS",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T14:22:39+00:00",
+  "ultima_senal": "2026-11-30T14:22:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:remanence": {
+  "key": "n:remanence",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDhVcXpNUHBJSl9zMFctZlhmQjB2RU9UQmNNY2ZLWUVVejA1T21KVVR3cmFfNVB6ODkyNDlEWXcxSWdfb0VjaVhTMjk3Y3hOR0VLUXJFb3RraS12eGhFUzJVdjMyMzFTWVFWZGxDWjUwbkNXM05Tdk80RTJ3TW84b3h4VVp0am90NHfSAYoBQVVfeXFMT2w4VXF6TVBwSUpfczBXLWZYZkIwdkVPVEJjTWNmS1lFVXowNU9tSlVUd3JhXzVQejg5MjQ5RFl3MUlnX29FY2lYUzI5N2N4TkdFS1FyRW90a2ktdnhoRVMyVXYzMjMxU1lRVmRsQ1o1MG5DVzNOU3ZPNEUyd01vOG94eFVadGpvdDR3?oc=5",
+    "fecha": "2026-11-17T08:00:00+00:00",
+    "medio": "Ventureburn"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Remanence",
+  "etapa": "serie-b+",
+  "monto_usd": 30000000.0,
+  "tecnologia": true,
+  "resumen": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models Ventureburn",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-17T08:00:00+00:00",
+  "ultima_senal": "2026-11-17T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:rivalsecurity": {
+  "key": "n:rivalsecurity",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Rival Security levanta US$10M para agentes de ciberseguridad",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjRMZU5SNnBlZklnbWZ6QzRpaXFTekxOcnBmVDJnSEZsakFCTFEyU09TSGR4M2VPODhZMWpzNGhtenY0TnVfQTV3eVdqY3poNE5IRWFncEwyN1JELXdfTThkV0RxeFZFU2hGSHVRM1N0Q1NGUER6empORUdsQnNBTFVJR3Z6eEtMV0ItVl9UNHBmYUxL?oc=5",
+    "fecha": "2026-11-30T20:54:52+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Rival Security",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "resumen": "Rival Security levanta US$10M para agentes de ciberseguridad El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T20:54:52+00:00",
+  "ultima_senal": "2026-11-30T20:54:52+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:momoven": {
+  "key": "n:momoven",
+  "primera_vista": "2026-12-01T02:03:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Momoven levanta 3,5M€ para alquilar motos de particulares",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcTdCOENuQ1puRVhRZk9WNmExX2hLTGFLWWlDVFA5bnFxSWt2WUVqZFFlWVpFSDZIZFUyNVV1WTBSRXEyUXYyZGxXeXJWblZPclA5MUJiUjhVN2k4UmJBeVFKcGZFMmhKRXJLVXVzQzd6NjRoQ0g1SmF0Z1RLSThiRTJwVmJIM3YzVUZrSVA2cGI?oc=5",
+    "fecha": "2026-11-30T19:06:48+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Momoven",
+  "etapa": "desconocida",
+  "resumen": "Momoven levanta 3,5M€ para alquilar motos de particulares El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T19:06:48+00:00",
+  "ultima_senal": "2026-11-30T19:06:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 44,
