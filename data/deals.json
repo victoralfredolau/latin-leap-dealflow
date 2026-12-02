@@ -1250,6 +1250,14 @@
     "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
     "fecha": "2026-11-27T19:49:23+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer",
+    "url": "https://www.getonbrd.com/jobs/senior-data-engineer-niuro-remote-d443",
+    "fecha": "2026-12-01T16:28:26+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1264,7 +1272,7 @@
   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-  "ultima_senal": "2026-11-27T19:49:23+00:00",
+  "ultima_senal": "2026-12-01T16:28:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1686,12 +1694,12 @@
   "ultima_senal": "2026-11-17T15:54:57+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -5199,6 +5207,14 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dTlUTXZYQVp5azVnTFRtMTEzUXpRczFpdU1YbUZEd3g4WUQzclRmNndNSkdmYkU5d2VVcmpjR3plZ293LUthUXNSenlpeXhEMElKMEU1NDM1SHhhcndKX2NDenk0MUZEZ2JZd1k1R3hsWDNLNDktd3BVZGRMX0E?oc=5",
     "fecha": "2026-10-27T13:00:00+00:00",
     "medio": "Technext24.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Madica Secures $6 Million from Flourish Ventures to Back 30 More African Startups",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXZSaFJsaHJrTnJ6VE1BSUwwMmFrUmNqX2E1bjByMVI2WGJQZ21mMDhaSlRsNGlnbWFkX3N5WUE0Tml6c1kxX05RWXBMRzBVczVuOEszd242a080b3M5Zno0RUY2a0NIN3c1Q1pJa29wNTZfY0wwaU9DYVVjc2xrdno5OGdaX3pGbElxSVI1WXVBUHVINVVUb2RTMjludmRnQVpOQ0FkMHQ4dWx2RkNj?oc=5",
+    "fecha": "2026-11-27T08:27:44+00:00",
+    "medio": "Tech In Africa"
    }
   ],
   "inversionistas": [],
@@ -5212,15 +5228,15 @@
   "resumen": "Madica raises $6m to back early-stage African startups overlooked by traditional investors Technext24.com",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-27T13:00:00+00:00",
-  "ultima_senal": "2026-10-27T13:00:00+00:00",
+  "ultima_senal": "2026-11-27T08:27:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 49,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 9.0,
+   "senal": 10.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -6968,6 +6984,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-frontend-remplazo-1-mes-3it-santiago",
     "fecha": "2026-11-25T14:01:04+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "3IT está contratando: Desarrollador Full-Stack Senior Java + AngularJS, Ingeniero QA Funcional",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-qa-funcional-3it-santiago",
+    "fecha": "2026-12-01T18:38:11+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -6982,7 +7006,7 @@
   "resumen": "Empresa especializada en desarrollo de software a medida, hunting, ciberseguridad y outsourcing TI estratégico. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-05T18:41:38+00:00",
-  "ultima_senal": "2026-11-25T14:01:04+00:00",
+  "ultima_senal": "2026-12-01T18:38:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -8424,12 +8448,12 @@
   "ultima_senal": "2026-11-17T12:45:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8616,12 +8640,12 @@
   "ultima_senal": "2026-11-17T05:39:12+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 66,
+  "score": 64,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 8.0
   },
   "prioridad": "B",
@@ -8658,12 +8682,12 @@
   "ultima_senal": "2026-11-17T19:22:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 85,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -8708,12 +8732,12 @@
   "ultima_senal": "2026-11-17T18:18:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 85,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -8749,12 +8773,12 @@
   "ultima_senal": "2026-11-18T01:58:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 84,
+  "score": 83,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 12.0
   },
   "prioridad": "A",
@@ -8789,12 +8813,12 @@
   "ultima_senal": "2026-11-17T18:22:55+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9039,12 +9063,12 @@
   "ultima_senal": "2026-11-18T06:21:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 6.0
   },
   "prioridad": "B",
@@ -10419,12 +10443,12 @@
   "ultima_senal": "2026-11-17T14:35:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 25.0,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11435,6 +11459,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
     "fecha": "2026-11-26T15:43:11+00:00",
     "medio": "Wisevoter"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "IKKB raises $3M in seed round",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYXZTOEluYnQxUC12VzdVRFpwc2YwUXZjWGNHU0NDVFBvRGQ4ZmprajNxdE95LUFUOUJtamFFMXRrNE12ZVFqejhhYlFOWFc3bmVsRTZ4OFhTV0t2ZWxZM9IBZkFVX3lxTE9KS28xSndmdmphTFVNbEdTT0FQNUVxUmhkRGU5Y3BQeXNpdlBHRm40dU9La0pEa2o2S0s2LUtURURvNU9mUW9ReXlRZ1FkOGxvQm1XOTNTTG02M2lhaHFYQ0hwMjB2Zw?oc=5",
+    "fecha": "2026-12-01T16:54:45+00:00",
+    "medio": "LatamList"
    }
   ],
   "inversionistas": [],
@@ -11447,7 +11479,7 @@
   "resumen": "IKKB Raises $3M Seed Round Led by Canary Wisevoter",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-26T15:43:11+00:00",
-  "ultima_senal": "2026-11-26T15:43:11+00:00",
+  "ultima_senal": "2026-12-01T16:54:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 60,
@@ -11596,6 +11628,14 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRGYXp4djZ0UkszTThXRU1nTmliLVA0LVpXVWpEcTI2Q29YaHM5Q2ZYa1A5aVFjMTJocHFxLXhIWGhBSXVEN3l0ZVhtVkFRWXhnTmMtQ1JLOWpScmluVTRTR0JqR2hyeGVXSWprbjNHV0pPeld1TTBrLWJaRXZFS0d1Z1lrNl9oTjA0bDhMbTF1dkM3RWNOWlBB?oc=5",
     "fecha": "2026-11-30T08:30:00+00:00",
     "medio": "DUPLOS.CL"
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Ninja Hubs raises $200K to expand its logistics software",
+    "url": "https://latamlist.com/ninja-hubs-raises-200k-to-expand-its-logistics-software/",
+    "fecha": "2026-12-01T15:20:00+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11609,19 +11649,20 @@
   "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-27T01:58:34+00:00",
-  "ultima_senal": "2026-11-30T08:30:00+00:00",
+  "ultima_senal": "2026-12-01T15:20:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 78,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
-   "tecnologia": 7.5,
-   "senal": 10.5,
+   "tecnologia": 15.0,
+   "senal": 13.5,
    "calidad": 10.0
   },
   "prioridad": "A",
-  "en_tesis": true
+  "en_tesis": true,
+  "tecnologia": true
  },
  "n:linq": {
   "key": "n:linq",
@@ -11761,12 +11802,12 @@
   "ultima_senal": "2026-11-17T23:16:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12328,12 +12369,12 @@
   "ultima_senal": "2026-11-17T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12411,5 +12452,501 @@
   },
   "prioridad": "C",
   "en_tesis": true
+ },
+ "n:stilo": {
+  "key": "n:stilo",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Stilo raises $765K to expand in Mexico",
+    "url": "https://latamlist.com/stilo-raises-765k-to-expand-in-mexico/",
+    "fecha": "2026-12-01T15:50:00+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Stilo",
+  "pais": "México",
+  "etapa": "seed",
+  "monto_usd": 765000.0,
+  "tecnologia": true,
+  "resumen": "Chilean startup Stilo raised $765K led by Fen Ventures, with participation from Platanus Ventures and angel investors. Founded… The post Stilo raises $765K to expand in Mexico appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T15:50:00+00:00",
+  "ultima_senal": "2026-12-01T15:50:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:mendel": {
+  "key": "n:mendel",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Mendel secures credit line from BBVA Spark",
+    "url": "https://latamlist.com/mendel-secures-credit-line-from-bbva-spark/",
+    "fecha": "2026-12-01T14:30:00+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Mendel",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Mendel, a Latin American fintech that helps companies manage corporate expenses, secured a credit line from BBVA Spark.… The post Mendel secures credit line from BBVA Spark appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T14:30:00+00:00",
+  "ultima_senal": "2026-12-01T14:30:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:okrasolar": {
+  "key": "n:okrasolar",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Okra Solar Secures $7 Million BII Debt Facility to Expand Mesh-Grid Connections Across Rural Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNU9rb2w3NU0yY2FKa3YxellwUkU1d0hSZEM2VkdVQTlDdjdVUmJ1LTBvclZBZHB3VU9GdzdUbjJncXFjR0Fsa2dEU01UY1NlYnRzRWYtazhkdXhDd3Jtc1U5aUE4dmdQUXE4Z1hBM2ZPV3JWTXk2cjdJWTlYa1JpV093RzJESmcxOTRIRFJIbEhHLXhmRXZYZ2RsODJ4SFVORUpuOXN4cjV1eGppLWVKZVJGQUVCaHYxM082UFZtdWNzZGdjb2wzQg?oc=5",
+    "fecha": "2026-11-27T17:24:50+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Okra Solar",
+  "etapa": "serie-a",
+  "monto_usd": 7000000.0,
+  "tecnologia": true,
+  "resumen": "Okra Solar Secures $7 Million BII Debt Facility to Expand Mesh-Grid Connections Across Rural Nigeria Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T17:24:50+00:00",
+  "ultima_senal": "2026-11-27T17:24:50+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:caelusspace": {
+  "key": "n:caelusspace",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
+    "fecha": "2026-12-02T09:07:52+00:00",
+    "medio": "AI Insider"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Caelus Space levanta US$3M para prever fallas con IA",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmNsa0xsMUpqUGpOX3V2X2Q4eWVSTkR0UGRoTlVaZW1iUldLY2RKUzdraUJRWmRqb195djFyeDVvODQ2NHZ3OFhKdGhOODAybWExclVFWkdCOHN0bjlVZnp3SjBDWnB4dmpIdEk5WTE1emZHOW4yMjN3VHdjUUVwc1dnbGQtbmF4Snc?oc=5",
+    "fecha": "2026-12-01T23:51:26+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Caelus Space",
+  "etapa": "seed",
+  "monto_usd": 3000000.0,
+  "tecnologia": true,
+  "resumen": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T23:51:26+00:00",
+  "ultima_senal": "2026-12-02T09:07:52+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:coldsolutionsrwanda": {
+  "key": "n:coldsolutionsrwanda",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Cold Solutions Rwanda Secures Up to $18 Million for Kigali Cold-Chain Expansion",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHlWdk54YVFGczlSYW43MURyZ24wQ0RGQm9VV1pGUjhUbXNpUFRmVkwwNEVCUzV2NnhvSklWc2w2TnFDNVlQeFUwcmsyNWpxQldqak1Sc3A5bDc2dEpwSnNPX1RndFhVUjlhdHg2NmFHXzFreURjeTdLX3ZvT2hoN0JhdC15elRZa243WXFIMENZOUVGT2xsN0doNnRZdnlfdExhdGVFN1JzZnI3?oc=5",
+    "fecha": "2026-11-27T08:12:11+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Cold Solutions Rwanda",
+  "etapa": "serie-b+",
+  "monto_usd": 18000000.0,
+  "tecnologia": true,
+  "resumen": "Cold Solutions Rwanda Secures Up to $18 Million for Kigali Cold-Chain Expansion Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T08:12:11+00:00",
+  "ultima_senal": "2026-11-27T08:12:11+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:hardshell": {
+  "key": "n:hardshell",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Hardshell Raises $5 Million in Seed Funding for Enterprise AI Data Security",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFBFTWFjTjNWYTIza2VxNjNVanZyQXIzZk40ZnFJZWNmM04xbGszTEozYUd3R09mLVRFVnl3RzY5YXJTRGE4Znpkb19tS1ZpUFVWOXRtVnh4LU1yN2dsYUk1VWh1djk4cXM3N0V1RGljVTQ3bzh3RWdsRHl3ME50QldaRHVwYTZsWUladlk1Q3dvNGhEUzZxSUZibHhyVXEyRXZJWlpXcVV1cTBwLU9pX0xwVQ?oc=5",
+    "fecha": "2026-11-30T15:01:21+00:00",
+    "medio": "citybiz"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Hardshell",
+  "etapa": "seed",
+  "monto_usd": 5000000.0,
+  "tecnologia": true,
+  "resumen": "Hardshell Raises $5 Million in Seed Funding for Enterprise AI Data Security citybiz",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T15:01:21+00:00",
+  "ultima_senal": "2026-11-30T15:01:21+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:openaino": {
+  "key": "n:openaino",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "OpenAI no cierra ronda de US$20.000M por su valoración",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXVSTlljU2NZWlFBZUxEb1BaLVRmMm9ha1BUUkRWZ1Itd3ZTYTRUeFd3R1VJT2ZMcmFsTU9aTVpadThJaHZ1VEtwSjhocmZ0OTN2anRIazdCTWxMZjJlYncxVjVnWmJMYUg0ODlRNDRPd19aclJXMDRmZGp1RVZOdHpTeW9BcTlLNzJldQ?oc=5",
+    "fecha": "2026-12-01T18:06:35+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "OpenAI no",
+  "etapa": "serie-b+",
+  "monto_usd": 20000000.0,
+  "resumen": "OpenAI no cierra ronda de US$20.000M por su valoración El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T18:06:35+00:00",
+  "ultima_senal": "2026-12-01T18:06:35+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:enactintelligence": {
+  "key": "n:enactintelligence",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Enact Intelligence Raises $30 Million for Robotic Touch",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTRFY1U0NG5ueHZXd081ZDhpNmtEVkRmUTRxbWp0Yy1iQU9zbDBBVUZKSGdlVDZaTW9KaW1fUjN5OXBhSW5sNG5IVDBvOXJzb2ZoZDNneDFzYklKWG5oRXNJelZ4YnBJWDNzaVY5b0dQeGZfRENtZDdLQ3c4ZTREdENIbHIxV2pIWTdodkVYRDZndw?oc=5",
+    "fecha": "2026-11-30T14:23:14+00:00",
+    "medio": "Brief IA"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Enact Intelligence",
+  "etapa": "serie-b+",
+  "monto_usd": 30000000.0,
+  "tecnologia": true,
+  "resumen": "Enact Intelligence Raises $30 Million for Robotic Touch Brief IA",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T14:23:14+00:00",
+  "ultima_senal": "2026-11-30T14:23:14+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:czechstartupranketta": {
+  "key": "n:czechstartupranketta",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Czech startup Ranketta raises €1M, buys rival Pheme",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNF9sQU5jeC1TLVZ6WTF6ZUxnQWJQbU9ZRDVKT0t6WXhwT0l3WF9JM2lfM1RYeW5IX0Z2Q3BwdEdsdzl2RThELUppc1hCNVhfV0xwVlQ3azZEZk9yME8xSlFwNHBsNGZmT0tSNmdtNl95S2h1cmJQVjdwSWJvNzNubEROTnhhUjc4ZE5V?oc=5",
+    "fecha": "2026-11-21T00:52:59+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Czech startup Ranketta",
+  "etapa": "desconocida",
+  "resumen": "Czech startup Ranketta raises €1M, buys rival Pheme Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-21T00:52:59+00:00",
+  "ultima_senal": "2026-11-21T00:52:59+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:sunriserobotics": {
+  "key": "n:sunriserobotics",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Sunrise Robotics Raises $40 Million in Series A",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM29EdkFfdUszZzc4bDQwX2c5MC1seXhiMmlTU21nTElZaU9lUm1yMGpfcXBrUWdlYVY0bWtScXlDd3pSZTVJR1FaeWhjbjNXWkpvTndPUnhLRHlwZHNNNktTeWJkenNfZVFvZHExTDRfYmNqbVhSS0tMZDViTHdJdjF1ZVRFVlBiVmc?oc=5",
+    "fecha": "2026-12-01T11:34:54+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Sunrise Robotics",
+  "etapa": "serie-a",
+  "monto_usd": 40000000.0,
+  "tecnologia": true,
+  "resumen": "Sunrise Robotics Raises $40 Million in Series A Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T11:34:54+00:00",
+  "ultima_senal": "2026-12-01T11:34:54+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:raison": {
+  "key": "n:raison",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Raison Raises €2 Million to Expand AI Adoption",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
+    "fecha": "2026-12-02T08:34:49+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Raison",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Raison Raises €2 Million to Expand AI Adoption Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T08:34:49+00:00",
+  "ultima_senal": "2026-12-02T08:34:49+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:anratechnologies": {
+  "key": "n:anratechnologies",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "ANRA Technologies Closes Growth Equity Round",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2U1LUprbkZkNWVZTnZzQXVnbTVrVFJ6UEgxaXdxSGo3TElVYXlFTHE2N2hxZGlIYzFtS3NIRGhjTDU5SW96RV9HU3RKQktMcEJhaFBqNDk4YmZYQkhRUE9SSnZaaVdnLWVRczE5QW4wYXFQamZlcy1oNHBua0gwbnh3WEhuYzhaS3ZkZFhuVEE?oc=5",
+    "fecha": "2026-12-01T19:19:48+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ANRA Technologies",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "ANRA Technologies Closes Growth Equity Round Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T19:19:48+00:00",
+  "ultima_senal": "2026-12-01T19:19:48+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:planeta": {
+  "key": "n:planeta",
+  "primera_vista": "2026-12-02T10:52:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Planet A Raises $215 Million for Second Fund",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmamktaVAtbWdITlMzM2JRWldSQVhuX2tySmQ4aG82blNDVm8yMGZ4aW5VWmdDS3QzYjltR1JuOURIb0laZjUyMk1Dalk1RDZXUXB0UUtPWHBoVUljaVZlbl9FR0luajBWcXdqclltV3FfQWRwTkMwLUpBbw?oc=5",
+    "fecha": "2026-12-02T07:39:16+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Planet A",
+  "etapa": "serie-b+",
+  "monto_usd": 215000000.0,
+  "resumen": "Planet A Raises $215 Million for Second Fund Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T07:39:16+00:00",
+  "ultima_senal": "2026-12-02T07:39:16+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  }
 }

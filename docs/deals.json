@@ -1430,6 +1430,65 @@
    "motor": "reglas"
   },
   {
+   "key": "n:ninjahubs",
+   "empresa": "Ninja Hubs",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 200000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 88,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-27T21:16:45+00:00",
+   "fecha_evidencia": "2026-11-27T01:58:34+00:00",
+   "ultima_senal": "2026-12-01T15:20:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQemVTTmJYUGFlWmpwdl9VUXVDUm13cS1aaTFKOW13TVhRWFhuamoyb3E4R2c2eVpaTFNka3J3TUhBeVBmVFF2cExZVEhKSlJFbG9xUU1tTmlDek1GZ3k2YmZGLURCVUdtUUpBcmtMOHJEZzA5T05DYVktazVtWEQ0UUVvazlIZ0dXVXBjM3Uzb09oWUVaYXVNWjZCSDREcHI2d3dDVjRBOXZqQUprUXJqZ3JmQ2ZTSVpOenNqb1RaQTRnU2RMV21rc3VMekxpa3BGRlZfV05lNTdQckllbjlEd1pCemdIMExyeU9wbk90OHRWeHYwRXU4TFlEbTdQNWpRX2gtOXRzMllkX28z?oc=5",
+     "fecha": "2026-11-27T01:58:34+00:00",
+     "medio": "Tierramarillano"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Startup chilena Ninja Hubs levanta US$200 mil y apuesta por ampliar su operación logística en México",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRGYXp4djZ0UkszTThXRU1nTmliLVA0LVpXVWpEcTI2Q29YaHM5Q2ZYa1A5aVFjMTJocHFxLXhIWGhBSXVEN3l0ZVhtVkFRWXhnTmMtQ1JLOWpScmluVTRTR0JqR2hyeGVXSWprbjNHV0pPeld1TTBrLWJaRXZFS0d1Z1lrNl9oTjA0bDhMbTF1dkM3RWNOWlBB?oc=5",
+     "fecha": "2026-11-30T08:30:00+00:00",
+     "medio": "DUPLOS.CL"
+    },
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Ninja Hubs raises $200K to expand its logistics software",
+     "url": "https://latamlist.com/ninja-hubs-raises-200k-to-expand-its-logistics-software/",
+     "fecha": "2026-12-01T15:20:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:pokerclubhub.com",
    "empresa": "PokerClubHub",
    "sitio_web": "https://www.pokerclubhub.com",
@@ -1918,100 +1977,6 @@
    "motor": "llm"
   },
   {
-   "key": "d:baudata.cl",
-   "empresa": "Baudata",
-   "sitio_web": "http://www.baudata.cl",
-   "pais": "Chile",
-   "ciudad": "Santiago",
-   "sector": "PropTech / Construction Tech",
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 7.0,
-   "resumen": "Plataforma de prospección comercial que identifica y georeferencia proyectos de construcción en Chile, con planes de expansión a América Latina.",
-   "razon": "Líder en su nicho con expansión a LATAM; modelo B2B claro en sector construcción; contratando activamente ingenieros de datos sugiere tracción y crecimiento.",
-   "mensaje": "Hola equipo de Baudata, vimos que están ampliando el equipo de datos y expandiendo a LATAM. En Latin Leap nos interesa apoyar deep tech en construcción. ¿Les vendría bien conversar sobre opciones de financiamiento para acelerar esa expansión regional?",
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 14.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-18T13:27:10+00:00",
-   "fecha_evidencia": "2026-11-17T19:22:45+00:00",
-   "ultima_senal": "2026-11-17T19:22:45+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Baudata está contratando: Ingeniero/a de Datos",
-     "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-datos-baudata-lima-santiago",
-     "fecha": "2026-11-17T19:22:45+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "llm"
-  },
-  {
-   "key": "d:neuralworks.cl",
-   "empresa": "NeuralWorks",
-   "sitio_web": "http://www.neuralworks.cl",
-   "pais": "Chile",
-   "ciudad": "Santiago",
-   "sector": "AI / Data Science",
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 7.0,
-   "resumen": "Empresa especializada en soluciones de IA y ciencia de datos, buscando talentos en investigación aplicada.",
-   "razon": "Foco en IA y machine learning aplicado; contratando Applied Scientists sugiere tracción técnica y crecimiento; sector de alto potencial y tesis clara.",
-   "mensaje": "Hola NeuralWorks, notamos que están expandiendo el equipo de científicos. Nos impresiona el enfoque en IA aplicada. En Latin Leap financiamos deep tech y IA en LATAM; nos encantaría conocer vuestro roadmap y ver si hay oportunidades de colaborar.",
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 14.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-18T13:27:10+00:00",
-   "fecha_evidencia": "2026-11-17T18:18:59+00:00",
-   "ultima_senal": "2026-11-17T18:18:59+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "NeuralWorks está contratando: Applied Scientist, Data Scientist",
-     "url": "https://www.getonbrd.com/jobs/data-scientist-neuralworks-santiago-69ce",
-     "fecha": "2026-11-17T18:18:59+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "NeuralWorks está contratando: Applied Scientist",
-     "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0",
-     "fecha": "2026-11-17T18:18:59+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "llm"
-  },
-  {
    "key": "n:kunstigaero",
    "empresa": "Kunstig Aero",
    "sitio_web": null,
@@ -2098,6 +2063,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:stilo",
+   "empresa": "Stilo",
+   "sitio_web": null,
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 765000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chilean startup Stilo raised $765K led by Fen Ventures, with participation from Platanus Ventures and angel investors. Founded… The post Stilo raises $765K to expand in Mexico appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 86,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T15:50:00+00:00",
+   "ultima_senal": "2026-12-01T15:50:00+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Stilo raises $765K to expand in Mexico",
+     "url": "https://latamlist.com/stilo-raises-765k-to-expand-in-mexico/",
+     "fecha": "2026-12-01T15:50:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:yom.ai",
    "empresa": "YOM",
    "sitio_web": "https://yom.ai/",
@@ -2178,6 +2186,100 @@
      "titulo": "TIMINING está contratando: Data Operational Engineer",
      "url": "https://www.getonbrd.com/jobs/data-operational-engineer-timining-santiago-e34d",
      "fecha": "2026-10-14T15:27:31+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "d:baudata.cl",
+   "empresa": "Baudata",
+   "sitio_web": "http://www.baudata.cl",
+   "pais": "Chile",
+   "ciudad": "Santiago",
+   "sector": "PropTech / Construction Tech",
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 7.0,
+   "resumen": "Plataforma de prospección comercial que identifica y georeferencia proyectos de construcción en Chile, con planes de expansión a América Latina.",
+   "razon": "Líder en su nicho con expansión a LATAM; modelo B2B claro en sector construcción; contratando activamente ingenieros de datos sugiere tracción y crecimiento.",
+   "mensaje": "Hola equipo de Baudata, vimos que están ampliando el equipo de datos y expandiendo a LATAM. En Latin Leap nos interesa apoyar deep tech en construcción. ¿Les vendría bien conversar sobre opciones de financiamiento para acelerar esa expansión regional?",
+   "score": 85,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 14.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-18T13:27:10+00:00",
+   "fecha_evidencia": "2026-11-17T19:22:45+00:00",
+   "ultima_senal": "2026-11-17T19:22:45+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Baudata está contratando: Ingeniero/a de Datos",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-datos-baudata-lima-santiago",
+     "fecha": "2026-11-17T19:22:45+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "d:neuralworks.cl",
+   "empresa": "NeuralWorks",
+   "sitio_web": "http://www.neuralworks.cl",
+   "pais": "Chile",
+   "ciudad": "Santiago",
+   "sector": "AI / Data Science",
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 7.0,
+   "resumen": "Empresa especializada en soluciones de IA y ciencia de datos, buscando talentos en investigación aplicada.",
+   "razon": "Foco en IA y machine learning aplicado; contratando Applied Scientists sugiere tracción técnica y crecimiento; sector de alto potencial y tesis clara.",
+   "mensaje": "Hola NeuralWorks, notamos que están expandiendo el equipo de científicos. Nos impresiona el enfoque en IA aplicada. En Latin Leap financiamos deep tech y IA en LATAM; nos encantaría conocer vuestro roadmap y ver si hay oportunidades de colaborar.",
+   "score": 85,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 14.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-18T13:27:10+00:00",
+   "fecha_evidencia": "2026-11-17T18:18:59+00:00",
+   "ultima_senal": "2026-11-17T18:18:59+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "NeuralWorks está contratando: Applied Scientist, Data Scientist",
+     "url": "https://www.getonbrd.com/jobs/data-scientist-neuralworks-santiago-69ce",
+     "fecha": "2026-11-17T18:18:59+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "NeuralWorks está contratando: Applied Scientist",
+     "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0",
+     "fecha": "2026-11-17T18:18:59+00:00",
      "medio": null
     }
    ],
@@ -2294,49 +2396,6 @@
    "motor": "llm"
   },
   {
-   "key": "d:kudert.com",
-   "empresa": "Kudert",
-   "sitio_web": "https://kudert.com/",
-   "pais": "Ecuador",
-   "ciudad": null,
-   "sector": "EdTech / HR Tech",
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 6.0,
-   "resumen": "Plataforma de desarrollo de habilidades blandas para empresas en América Latina.",
-   "razon": "Plataforma de softskills con enfoque en LATAM; contratación activa de Product Engineer indica tracción; mercado de HR/formación corporativa es sólido pero requiere más validación.",
-   "mensaje": "Hola Kudert, vimos que están contratando Product Engineers y construyendo en el espacio de softskills. Nos atrae vuestro enfoque regional. ¿Tienen un momento para platicar sobre el tracción actual y necesidades de capital para escalar en LATAM?",
-   "score": 84,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 12.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-18T13:27:10+00:00",
-   "fecha_evidencia": "2026-11-18T01:58:48+00:00",
-   "ultima_senal": "2026-11-18T01:58:48+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Kudert está contratando: Senior Product Engineer",
-     "url": "https://www.getonbrd.com/jobs/senior-product-engineer-kudert-remote",
-     "fecha": "2026-11-18T01:58:48+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "llm"
-  },
-  {
    "key": "d:iboostsocial.com.mx",
    "empresa": "iBoost Social",
    "sitio_web": "http://iboostsocial.com.mx/",
@@ -2376,6 +2435,49 @@
      "titulo": "iBoost Social está contratando: Desarrollador Semi Senior · Automatizaciones e Integraciones",
      "url": "https://www.getonbrd.com/jobs/desarrollador-semi-senior-automatizaciones-e-integraciones-iboost-social-remote",
      "fecha": "2026-10-20T19:23:49+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "d:kudert.com",
+   "empresa": "Kudert",
+   "sitio_web": "https://kudert.com/",
+   "pais": "Ecuador",
+   "ciudad": null,
+   "sector": "EdTech / HR Tech",
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 6.0,
+   "resumen": "Plataforma de desarrollo de habilidades blandas para empresas en América Latina.",
+   "razon": "Plataforma de softskills con enfoque en LATAM; contratación activa de Product Engineer indica tracción; mercado de HR/formación corporativa es sólido pero requiere más validación.",
+   "mensaje": "Hola Kudert, vimos que están contratando Product Engineers y construyendo en el espacio de softskills. Nos atrae vuestro enfoque regional. ¿Tienen un momento para platicar sobre el tracción actual y necesidades de capital para escalar en LATAM?",
+   "score": 83,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 12.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-18T13:27:10+00:00",
+   "fecha_evidencia": "2026-11-18T01:58:48+00:00",
+   "ultima_senal": "2026-11-18T01:58:48+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Kudert está contratando: Senior Product Engineer",
+     "url": "https://www.getonbrd.com/jobs/senior-product-engineer-kudert-remote",
+     "fecha": "2026-11-18T01:58:48+00:00",
      "medio": null
     }
    ],
@@ -2638,57 +2740,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "n:ninjahubs",
-   "empresa": "Ninja Hubs",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 200000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 78,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-27T21:16:45+00:00",
-   "fecha_evidencia": "2026-11-27T01:58:34+00:00",
-   "ultima_senal": "2026-11-30T08:30:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQemVTTmJYUGFlWmpwdl9VUXVDUm13cS1aaTFKOW13TVhRWFhuamoyb3E4R2c2eVpaTFNka3J3TUhBeVBmVFF2cExZVEhKSlJFbG9xUU1tTmlDek1GZ3k2YmZGLURCVUdtUUpBcmtMOHJEZzA5T05DYVktazVtWEQ0UUVvazlIZ0dXVXBjM3Uzb09oWUVaYXVNWjZCSDREcHI2d3dDVjRBOXZqQUprUXJqZ3JmQ2ZTSVpOenNqb1RaQTRnU2RMV21rc3VMekxpa3BGRlZfV05lNTdQckllbjlEd1pCemdIMExyeU9wbk90OHRWeHYwRXU4TFlEbTdQNWpRX2gtOXRzMllkX28z?oc=5",
-     "fecha": "2026-11-27T01:58:34+00:00",
-     "medio": "Tierramarillano"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Startup chilena Ninja Hubs levanta US$200 mil y apuesta por ampliar su operación logística en México",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRGYXp4djZ0UkszTThXRU1nTmliLVA0LVpXVWpEcTI2Q29YaHM5Q2ZYa1A5aVFjMTJocHFxLXhIWGhBSXVEN3l0ZVhtVkFRWXhnTmMtQ1JLOWpScmluVTRTR0JqR2hyeGVXSWprbjNHV0pPeld1TTBrLWJaRXZFS0d1Z1lrNl9oTjA0bDhMbTF1dkM3RWNOWlBB?oc=5",
-     "fecha": "2026-11-30T08:30:00+00:00",
-     "medio": "DUPLOS.CL"
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "n:palomma",
@@ -3255,7 +3306,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-   "ultima_senal": "2026-11-27T19:49:23+00:00",
+   "ultima_senal": "2026-12-01T16:28:26+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -3279,6 +3330,14 @@
      "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET)",
      "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
      "fecha": "2026-11-27T19:49:23+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer",
+     "url": "https://www.getonbrd.com/jobs/senior-data-engineer-niuro-remote-d443",
+     "fecha": "2026-12-01T16:28:26+00:00",
      "medio": null
     }
    ],
@@ -3338,65 +3397,6 @@
      "titulo": "Imagemaker está contratando: Ingeniero DevOps Cl",
      "url": "https://www.getonbrd.com/jobs/ingeniero-devops-cl-imagemaker-santiago",
      "fecha": "2026-11-24T22:22:37+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:bicevida.cl",
-   "empresa": "BICE VIDA",
-   "sitio_web": "http://www.bicevida.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
-   "ultima_senal": "2026-11-17T15:54:57+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Developer Java, Developer Front-end, Ingeniero de Datos Middle, Ingeniero de Datos Senior",
-     "url": "https://www.getonbrd.com/jobs/ingeniero-de-datos-senior-bice-vida-santiago-cde7",
-     "fecha": "2026-10-15T21:07:12+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Developer Full-Stack, Ingeniero de Datos Middle, Ingeniero de Datos Senior, Product Designer",
-     "url": "https://www.getonbrd.com/jobs/product-designer-bice-vida-santiago-137c",
-     "fecha": "2026-11-03T19:13:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Analista Senior de Riesgos Técnicos, Product Designer Beliv",
-     "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
-     "fecha": "2026-11-17T15:54:57+00:00",
      "medio": null
     }
    ],
@@ -4014,7 +4014,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-06T13:15:53+00:00",
    "fecha_evidencia": "2026-11-05T18:41:38+00:00",
-   "ultima_senal": "2026-11-25T14:01:04+00:00",
+   "ultima_senal": "2026-12-01T18:38:11+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -4030,6 +4030,14 @@
      "titulo": "3IT está contratando: Desarrollador Full-Stack Senior Java + AngularJS, Desarrollador Front-end (Remplazo 1 Mes)",
      "url": "https://www.getonbrd.com/jobs/desarrollador-frontend-remplazo-1-mes-3it-santiago",
      "fecha": "2026-11-25T14:01:04+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "3IT está contratando: Desarrollador Full-Stack Senior Java + AngularJS, Ingeniero QA Funcional",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-qa-funcional-3it-santiago",
+     "fecha": "2026-12-01T18:38:11+00:00",
      "medio": null
     }
    ],
@@ -4259,49 +4267,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "d:grupolagos.cl",
-   "empresa": "Grupo Lagos",
-   "sitio_web": "https://grupolagos.cl/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Nuestro propósito es servir a la familia chilena para mejorar su calidad de vida, generándole ahorro Siempre, elevando su bienestar con productos de calidad a través de una experiencia de compra cálida y memorable.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-17T13:21:41+00:00",
-   "fecha_evidencia": "2026-11-17T12:45:31+00:00",
-   "ultima_senal": "2026-11-17T12:45:31+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Lagos está contratando: Software Engineer (6 Meses)",
-     "url": "https://www.getonbrd.com/jobs/software-engineer-grupo-lagos-santiago-543b",
-     "fecha": "2026-11-17T12:45:31+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "d:tcit.cl",
@@ -5276,6 +5241,65 @@
      "titulo": "Chipax está contratando: Senior Product Engineer",
      "url": "https://www.getonbrd.com/jobs/senior-product-engineer-chipax-remote",
      "fecha": "2026-10-14T15:59:48+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:bicevida.cl",
+   "empresa": "BICE VIDA",
+   "sitio_web": "http://www.bicevida.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
+   "ultima_senal": "2026-11-17T15:54:57+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Developer Java, Developer Front-end, Ingeniero de Datos Middle, Ingeniero de Datos Senior",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-de-datos-senior-bice-vida-santiago-cde7",
+     "fecha": "2026-10-15T21:07:12+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Developer Full-Stack, Ingeniero de Datos Middle, Ingeniero de Datos Senior, Product Designer",
+     "url": "https://www.getonbrd.com/jobs/product-designer-bice-vida-santiago-137c",
+     "fecha": "2026-11-03T19:13:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Analista Senior de Riesgos Técnicos, Product Designer Beliv",
+     "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
+     "fecha": "2026-11-17T15:54:57+00:00",
      "medio": null
     }
    ],
@@ -6423,47 +6447,47 @@
    "motor": "llm"
   },
   {
-   "key": "n:mulga",
-   "empresa": "Mulga",
-   "sitio_web": null,
-   "pais": null,
+   "key": "d:grupolagos.cl",
+   "empresa": "Grupo Lagos",
+   "sitio_web": "https://grupolagos.cl/",
+   "pais": "Chile",
    "ciudad": null,
-   "sector": "cloud infrastructure",
-   "etapa": "pre-seed",
-   "monto_usd": 1770000.0,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Mulga desarrolla una plataforma de cloud compatible con AWS y cerró $1.77M en pre-seed.",
-   "razon": "Pre-seed en infraestructura cloud (AWS-compatible), mercado relevante, pero sin evidencia clara de traction, inversionistas o base en LATAM hispanohablante. Información limitada.",
-   "mensaje": "Hola equipo Mulga, vimos que levantaron $1.77M para su plataforma cloud. Desde Latin Leap estamos interesados en infratech en LATAM. ¿Podrían contarnos más sobre vuestra tracción y si tienen operaciones en la región?",
+   "resumen": "Nuestro propósito es servir a la familia chilena para mejorar su calidad de vida, generándole ahorro Siempre, elevando su bienestar con productos de calidad a través de una experiencia de compra cálida y memorable.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
    "score": 68,
    "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
+    "geografia": 25.0,
+    "etapa": 12.5,
     "tecnologia": 15.0,
-    "senal": 10.5,
+    "senal": 6.0,
     "calidad": 10.0
    },
    "prioridad": "B",
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-11-18T13:27:10+00:00",
-   "fecha_evidencia": "2026-11-17T18:22:55+00:00",
-   "ultima_senal": "2026-11-17T18:22:55+00:00",
+   "primera_vista": "2026-11-17T13:21:41+00:00",
+   "fecha_evidencia": "2026-11-17T12:45:31+00:00",
+   "ultima_senal": "2026-11-17T12:45:31+00:00",
    "senales": [
     {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Mulga Raises $1.77 Million in Pre-Seed Funding to Develop AWS-Compatible Cloud Platform",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMG5qMHN0UlJIaW9QV1ljVGRmaF8wM0FJTlhZNWwwMzVEOFRURTZENFBiTU1rcERaSHZGbTNBQ0hTNTBOUUNDRnlXSHFMWHpRUEE3YnV3MmVXYTFZdmd1TTFPUmJicVZVVnVMd00zNFI2Tk1hQy1MRFk5XzltdE5QaGVjbmlfUUN2N2FRM3haUEMxT2pXQnNwSTF4MDBsMXE4V1J1M1E1bHp3WHhwNFRHbU42Q0ZiMzV4STl2QWxnS1VmV0k?oc=5",
-     "fecha": "2026-11-17T18:22:55+00:00",
-     "medio": "citybiz"
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Lagos está contratando: Software Engineer (6 Meses)",
+     "url": "https://www.getonbrd.com/jobs/software-engineer-grupo-lagos-santiago-543b",
+     "fecha": "2026-11-17T12:45:31+00:00",
+     "medio": null
     }
    ],
-   "motor": "llm"
+   "motor": "reglas"
   },
   {
    "key": "n:neuralsat",
@@ -7159,6 +7183,100 @@
    "motor": "reglas"
   },
   {
+   "key": "n:caelusspace",
+   "empresa": "Caelus Space",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 3000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T23:51:26+00:00",
+   "ultima_senal": "2026-12-02T09:07:52+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
+     "fecha": "2026-12-02T09:07:52+00:00",
+     "medio": "AI Insider"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Caelus Space levanta US$3M para prever fallas con IA",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmNsa0xsMUpqUGpOX3V2X2Q4eWVSTkR0UGRoTlVaZW1iUldLY2RKUzdraUJRWmRqb195djFyeDVvODQ2NHZ3OFhKdGhOODAybWExclVFWkdCOHN0bjlVZnp3SjBDWnB4dmpIdEk5WTE1emZHOW4yMjN3VHdjUUVwc1dnbGQtbmF4Snc?oc=5",
+     "fecha": "2026-12-01T23:51:26+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:hardshell",
+   "empresa": "Hardshell",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 5000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Hardshell Raises $5 Million in Seed Funding for Enterprise AI Data Security citybiz",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-11-30T15:01:21+00:00",
+   "ultima_senal": "2026-11-30T15:01:21+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Hardshell Raises $5 Million in Seed Funding for Enterprise AI Data Security",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFBFTWFjTjNWYTIza2VxNjNVanZyQXIzZk40ZnFJZWNmM04xbGszTEozYUd3R09mLVRFVnl3RzY5YXJTRGE4Znpkb19tS1ZpUFVWOXRtVnh4LU1yN2dsYUk1VWh1djk4cXM3N0V1RGljVTQ3bzh3RWdsRHl3ME50QldaRHVwYTZsWUladlk1Q3dvNGhEUzZxSUZibHhyVXEyRXZJWlpXcVV1cTBwLU9pX0xwVQ?oc=5",
+     "fecha": "2026-11-30T15:01:21+00:00",
+     "medio": "citybiz"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:neofleetcapital",
    "empresa": "NeoFleet Capital",
    "sitio_web": null,
@@ -7519,44 +7637,44 @@
    "motor": "reglas"
   },
   {
-   "key": "n:boundary",
-   "empresa": "Boundary Labs",
+   "key": "n:mulga",
+   "empresa": "Mulga",
    "sitio_web": null,
    "pais": null,
    "ciudad": null,
-   "sector": "fintech/blockchain",
-   "etapa": "seed",
-   "monto_usd": 2000000.0,
+   "sector": "cloud infrastructure",
+   "etapa": "pre-seed",
+   "monto_usd": 1770000.0,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
-   "calidad": 4.0,
-   "resumen": "Boundary Labs es una startup de fintech que desarrolla un stablecoin institucional (USBD) y levantó USD 2M en ronda seed.",
-   "razon": "Ronda seed de USD 2M en fintech de blockchain. Sin información de equipo, tracción o ubicación precisa en América Latina hispanohablante. Mención vagua sin confirmar operaciones en región.",
-   "mensaje": "Hola equipo de Boundary Labs, vimos que levantaron USD 2M para lanzar su stablecoin institucional USBD. Nos interesa conocer más de su visión para América Latina hispanohablante y cómo sus soluciones abordan la adopción de criptoacti vos institucionales en la región. ¿Podemos agendar una conversación?",
+   "calidad": 5.0,
+   "resumen": "Mulga desarrolla una plataforma de cloud compatible con AWS y cerró $1.77M en pre-seed.",
+   "razon": "Pre-seed en infraestructura cloud (AWS-compatible), mercado relevante, pero sin evidencia clara de traction, inversionistas o base en LATAM hispanohablante. Información limitada.",
+   "mensaje": "Hola equipo Mulga, vimos que levantaron $1.77M para su plataforma cloud. Desde Latin Leap estamos interesados en infratech en LATAM. ¿Podrían contarnos más sobre vuestra tracción y si tienen operaciones en la región?",
    "score": 66,
    "desglose": {
     "geografia": 7.5,
     "etapa": 25.0,
     "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 8.0
+    "senal": 9.0,
+    "calidad": 10.0
    },
    "prioridad": "B",
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-11-17T13:21:41+00:00",
-   "fecha_evidencia": "2026-11-17T05:39:12+00:00",
-   "ultima_senal": "2026-11-17T05:39:12+00:00",
+   "primera_vista": "2026-11-18T13:27:10+00:00",
+   "fecha_evidencia": "2026-11-17T18:22:55+00:00",
+   "ultima_senal": "2026-11-17T18:22:55+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Boundary Labs Raises $2M To Launch Institutional Stablecoin USBD",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlFnM1ZRZmYyUlRSY3M5Q2dmRjJaSVExMHVJaGtUZmtCdE9EWHd4THB4c2gydVV1SGVDb0lrYmxBcUtTU2NMb1VIN0NaMlQyMWRwM3Z1aVViUG5KUzBCRGNqNnYydWFpTzlHVkV3am1RdERxdnF5UnQ0MDRjX1lwTldHSVBrc09jMnRXdDY5UWt2NXpxeTFaX0pwWFhTaDU2?oc=5",
-     "fecha": "2026-11-17T05:39:12+00:00",
-     "medio": "CoinMarketCap"
+     "titulo": "Mulga Raises $1.77 Million in Pre-Seed Funding to Develop AWS-Compatible Cloud Platform",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMG5qMHN0UlJIaW9QV1ljVGRmaF8wM0FJTlhZNWwwMzVEOFRURTZENFBiTU1rcERaSHZGbTNBQ0hTNTBOUUNDRnlXSHFMWHpRUEE3YnV3MmVXYTFZdmd1TTFPUmJicVZVVnVMd00zNFI2Tk1hQy1MRFk5XzltdE5QaGVjbmlfUUN2N2FRM3haUEMxT2pXQnNwSTF4MDBsMXE4V1J1M1E1bHp3WHhwNFRHbU42Q0ZiMzV4STl2QWxnS1VmV0k?oc=5",
+     "fecha": "2026-11-17T18:22:55+00:00",
+     "medio": "citybiz"
     }
    ],
    "motor": "llm"
@@ -7672,44 +7790,44 @@
    "motor": "llm"
   },
   {
-   "key": "n:spines",
-   "empresa": "Spines",
+   "key": "n:boundary",
+   "empresa": "Boundary Labs",
    "sitio_web": null,
-   "pais": "Colombia",
+   "pais": null,
    "ciudad": null,
-   "sector": "EdTech / Publishing",
-   "etapa": "serie-a",
-   "monto_usd": 64000000.0,
+   "sector": "fintech/blockchain",
+   "etapa": "seed",
+   "monto_usd": 2000000.0,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
-   "calidad": 3.0,
-   "resumen": "Spines es una plataforma de autoedición de libros potenciada por IA que permite a autores publicar sus obras de forma independiente.",
-   "razon": "Ronda muy grande (USD 64M) sugiere startup en etapa post-seed, fuera del ticket típico de Latin Leap pre-seed/seed. Sin embargo, el timing y sector indican madurez avanzada.",
-   "mensaje": "Hola equipo de Spines, vimos que acaban de cerrar una ronda significativa en autoedición con IA. Aunque parecen en una etapa más avanzada, nos encantaría conectar para entender su visión en LATAM y explorar posibles sinergias con el ecosistema. ¡Felicidades por el hito!",
+   "calidad": 4.0,
+   "resumen": "Boundary Labs es una startup de fintech que desarrolla un stablecoin institucional (USBD) y levantó USD 2M en ronda seed.",
+   "razon": "Ronda seed de USD 2M en fintech de blockchain. Sin información de equipo, tracción o ubicación precisa en América Latina hispanohablante. Mención vagua sin confirmar operaciones en región.",
+   "mensaje": "Hola equipo de Boundary Labs, vimos que levantaron USD 2M para lanzar su stablecoin institucional USBD. Nos interesa conocer más de su visión para América Latina hispanohablante y cómo sus soluciones abordan la adopción de criptoacti vos institucionales en la región. ¿Podemos agendar una conversación?",
    "score": 64,
    "desglose": {
-    "geografia": 25.0,
-    "etapa": 7.5,
+    "geografia": 7.5,
+    "etapa": 25.0,
     "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 6.0
+    "senal": 9.0,
+    "calidad": 8.0
    },
    "prioridad": "B",
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-11-19T13:29:41+00:00",
-   "fecha_evidencia": "2026-11-18T06:21:32+00:00",
-   "ultima_senal": "2026-11-18T06:21:32+00:00",
+   "primera_vista": "2026-11-17T13:21:41+00:00",
+   "fecha_evidencia": "2026-11-17T05:39:12+00:00",
+   "ultima_senal": "2026-11-17T05:39:12+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Spines levanta US$64M para autoedición de libros con IA",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnNsWllCLXpHOGFqX0FDejZzdm4wWDlpZUVQVXNmblFiSndDSGh2SXk3UVp6VjEzUEtzRU44dnMwV25NbDR6Q2xLYVdBaXNfeGhmZDlKTExEMTFYSFRRWDFqUEt4NVh3dnBWa1liM0JnSEZ3LWVEVE50dmRqUTllV25tWXdBeEJYMlctNGx3?oc=5",
-     "fecha": "2026-11-18T06:21:32+00:00",
-     "medio": "El Ecosistema Startup"
+     "titulo": "Boundary Labs Raises $2M To Launch Institutional Stablecoin USBD",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlFnM1ZRZmYyUlRSY3M5Q2dmRjJaSVExMHVJaGtUZmtCdE9EWHd4THB4c2gydVV1SGVDb0lrYmxBcUtTU2NMb1VIN0NaMlQyMWRwM3Z1aVViUG5KUzBCRGNqNnYydWFpTzlHVkV3am1RdERxdnF5UnQ0MDRjX1lwTldHSVBrc09jMnRXdDY5UWt2NXpxeTFaX0pwWFhTaDU2?oc=5",
+     "fecha": "2026-11-17T05:39:12+00:00",
+     "medio": "CoinMarketCap"
     }
    ],
    "motor": "llm"
@@ -8022,6 +8140,49 @@
     }
    ],
    "motor": "reglas"
+  },
+  {
+   "key": "n:spines",
+   "empresa": "Spines",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": "EdTech / Publishing",
+   "etapa": "serie-a",
+   "monto_usd": 64000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 3.0,
+   "resumen": "Spines es una plataforma de autoedición de libros potenciada por IA que permite a autores publicar sus obras de forma independiente.",
+   "razon": "Ronda muy grande (USD 64M) sugiere startup en etapa post-seed, fuera del ticket típico de Latin Leap pre-seed/seed. Sin embargo, el timing y sector indican madurez avanzada.",
+   "mensaje": "Hola equipo de Spines, vimos que acaban de cerrar una ronda significativa en autoedición con IA. Aunque parecen en una etapa más avanzada, nos encantaría conectar para entender su visión en LATAM y explorar posibles sinergias con el ecosistema. ¡Felicidades por el hito!",
+   "score": 62,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 6.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-19T13:29:41+00:00",
+   "fecha_evidencia": "2026-11-18T06:21:32+00:00",
+   "ultima_senal": "2026-11-18T06:21:32+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Spines levanta US$64M para autoedición de libros con IA",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnNsWllCLXpHOGFqX0FDejZzdm4wWDlpZUVQVXNmblFiSndDSGh2SXk3UVp6VjEzUEtzRU44dnMwV25NbDR6Q2xLYVdBaXNfeGhmZDlKTExEMTFYSFRRWDFqUEt4NVh3dnBWa1liM0JnSEZ3LWVEVE50dmRqUTllV25tWXdBeEJYMlctNGx3?oc=5",
+     "fecha": "2026-11-18T06:21:32+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "llm"
   },
   {
    "key": "d:bnpparibascardif.cl",
@@ -8698,7 +8859,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-26T21:32:10+00:00",
    "fecha_evidencia": "2026-11-26T15:43:11+00:00",
-   "ultima_senal": "2026-11-26T15:43:11+00:00",
+   "ultima_senal": "2026-12-01T16:54:45+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -8707,6 +8868,14 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
      "fecha": "2026-11-26T15:43:11+00:00",
      "medio": "Wisevoter"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "IKKB raises $3M in seed round",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYXZTOEluYnQxUC12VzdVRFpwc2YwUXZjWGNHU0NDVFBvRGQ4ZmprajNxdE95LUFUOUJtamFFMXRrNE12ZVFqejhhYlFOWFc3bmVsRTZ4OFhTV0t2ZWxZM9IBZkFVX3lxTE9KS28xSndmdmphTFVNbEdTT0FQNUVxUmhkRGU5Y3BQeXNpdlBHRm40dU9La0pEa2o2S0s2LUtURURvNU9mUW9ReXlRZ1FkOGxvQm1XOTNTTG02M2lhaHFYQ0hwMjB2Zw?oc=5",
+     "fecha": "2026-12-01T16:54:45+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -9544,49 +9713,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:serenawilliams",
-   "empresa": "Serena Williams",
-   "sitio_web": null,
-   "pais": "Ecuador",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 200000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Serena Williams levanta US$ 200 millones para startup de tenis e IA Panorama Ecuador",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-24T22:26:28+00:00",
-   "fecha_evidencia": "2026-11-17T14:35:32+00:00",
-   "ultima_senal": "2026-11-17T14:35:32+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Serena Williams levanta US$ 200 millones para startup de tenis e IA",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaV9RQzJGbHo0X0llcm0xdHNNOWRwOHNLWXB3dzVxUy1ZRk5XX1kwOUt5T2hoQ1NYZ1ljSWhJZjhqZk9DSTVnbUxQTXVveWxyZGN5cHJ4cE5oZXoyaGVZVmZ1VWtxazVNa0tFUWlJdkQzMFRNYjR2bUYzQUpjNlEtc1BDS1ZyWmM5MS1ycUZRU3ZKeW9MWTcweldSNGExXzdNUGk5ckFTSi1rSGhwZ2IxOEc0RG9mQXk0cklZTFp0VUxhN2Y0?oc=5",
-     "fecha": "2026-11-17T14:35:32+00:00",
-     "medio": "Panorama Ecuador"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:scanntech",
    "empresa": "Scanntech",
    "sitio_web": null,
@@ -10012,6 +10138,49 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRjJfXzFzcmRER2FMOXdFdm9nYzJqeGVpWmVPZEJmSVFvSklXN1FQNkEyUHBrRXJycW1NYlJFcXN6RUdIWk9TQXZDT0dzeUIwQl9WQmgxUkgxaXZxRHAtbi1vWncxeVRLMnhTdGl0b1lYWU0?oc=5",
      "fecha": "2026-11-05T19:30:58+00:00",
      "medio": "Avi-Go"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:serenawilliams",
+   "empresa": "Serena Williams",
+   "sitio_web": null,
+   "pais": "Ecuador",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 200000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Serena Williams levanta US$ 200 millones para startup de tenis e IA Panorama Ecuador",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-24T22:26:28+00:00",
+   "fecha_evidencia": "2026-11-17T14:35:32+00:00",
+   "ultima_senal": "2026-11-17T14:35:32+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Serena Williams levanta US$ 200 millones para startup de tenis e IA",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaV9RQzJGbHo0X0llcm0xdHNNOWRwOHNLWXB3dzVxUy1ZRk5XX1kwOUt5T2hoQ1NYZ1ljSWhJZjhqZk9DSTVnbUxQTXVveWxyZGN5cHJ4cE5oZXoyaGVZVmZ1VWtxazVNa0tFUWlJdkQzMFRNYjR2bUYzQUpjNlEtc1BDS1ZyWmM5MS1ycUZRU3ZKeW9MWTcweldSNGExXzdNUGk5ckFTSi1rSGhwZ2IxOEc0RG9mQXk0cklZTFp0VUxhN2Y0?oc=5",
+     "fecha": "2026-11-17T14:35:32+00:00",
+     "medio": "Panorama Ecuador"
     }
    ],
    "motor": "reglas"
@@ -10677,6 +10846,186 @@
    "motor": "reglas"
   },
   {
+   "key": "n:mendel",
+   "empresa": "Mendel",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Mendel, a Latin American fintech that helps companies manage corporate expenses, secured a credit line from BBVA Spark.… The post Mendel secures credit line from BBVA Spark appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T14:30:00+00:00",
+   "ultima_senal": "2026-12-01T14:30:00+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Mendel secures credit line from BBVA Spark",
+     "url": "https://latamlist.com/mendel-secures-credit-line-from-bbva-spark/",
+     "fecha": "2026-12-01T14:30:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:raison",
+   "empresa": "Raison",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Raison Raises €2 Million to Expand AI Adoption Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-02T08:34:49+00:00",
+   "ultima_senal": "2026-12-02T08:34:49+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Raison Raises €2 Million to Expand AI Adoption",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
+     "fecha": "2026-12-02T08:34:49+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:anratechnologies",
+   "empresa": "ANRA Technologies",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "ANRA Technologies Closes Growth Equity Round Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T19:19:48+00:00",
+   "ultima_senal": "2026-12-01T19:19:48+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "ANRA Technologies Closes Growth Equity Round",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2U1LUprbkZkNWVZTnZzQXVnbTVrVFJ6UEgxaXdxSGo3TElVYXlFTHE2N2hxZGlIYzFtS3NIRGhjTDU5SW96RV9HU3RKQktMcEJhaFBqNDk4YmZYQkhRUE9SSnZaaVdnLWVRczE5QW4wYXFQamZlcy1oNHBua0gwbnh3WEhuYzhaS3ZkZFhuVEE?oc=5",
+     "fecha": "2026-12-01T19:19:48+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:madica",
+   "empresa": "Madica",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Madica raises $6m to back early-stage African startups overlooked by traditional investors Technext24.com",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-28T13:06:20+00:00",
+   "fecha_evidencia": "2026-10-27T13:00:00+00:00",
+   "ultima_senal": "2026-11-27T08:27:44+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Madica raises $6m to back early-stage African startups overlooked by traditional investors",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dTlUTXZYQVp5azVnTFRtMTEzUXpRczFpdU1YbUZEd3g4WUQzclRmNndNSkdmYkU5d2VVcmpjR3plZ293LUthUXNSenlpeXhEMElKMEU1NDM1SHhhcndKX2NDenk0MUZEZ2JZd1k1R3hsWDNLNDktd3BVZGRMX0E?oc=5",
+     "fecha": "2026-10-27T13:00:00+00:00",
+     "medio": "Technext24.com"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Madica Secures $6 Million from Flourish Ventures to Back 30 More African Startups",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXZSaFJsaHJrTnJ6VE1BSUwwMmFrUmNqX2E1bjByMVI2WGJQZ21mMDhaSlRsNGlnbWFkX3N5WUE0Tml6c1kxX05RWXBMRzBVczVuOEszd242a080b3M5Zno0RUY2a0NIN3c1Q1pJa29wNTZfY0wwaU9DYVVjc2xrdno5OGdaX3pGbElxSVI1WXVBUHVINVVUb2RTMjludmRnQVpOQ0FkMHQ4dWx2RkNj?oc=5",
+     "fecha": "2026-11-27T08:27:44+00:00",
+     "medio": "Tech In Africa"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:southkoreasmashupventures",
    "empresa": "South Korea's Mashup Ventures",
    "sitio_web": null,
@@ -10986,6 +11335,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:okrasolar",
+   "empresa": "Okra Solar",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 7000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Okra Solar Secures $7 Million BII Debt Facility to Expand Mesh-Grid Connections Across Rural Nigeria Tech In Africa",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-11-27T17:24:50+00:00",
+   "ultima_senal": "2026-11-27T17:24:50+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Okra Solar Secures $7 Million BII Debt Facility to Expand Mesh-Grid Connections Across Rural Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNU9rb2w3NU0yY2FKa3YxellwUkU1d0hSZEM2VkdVQTlDdjdVUmJ1LTBvclZBZHB3VU9GdzdUbjJncXFjR0Fsa2dEU01UY1NlYnRzRWYtazhkdXhDd3Jtc1U5aUE4dmdQUXE4Z1hBM2ZPV3JWTXk2cjdJWTlYa1JpV093RzJESmcxOTRIRFJIbEhHLXhmRXZYZ2RsODJ4SFVORUpuOXN4cjV1eGppLWVKZVJGQUVCaHYxM082UFZtdWNzZGdjb2wzQg?oc=5",
+     "fecha": "2026-11-27T17:24:50+00:00",
+     "medio": "Tech In Africa"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:sunriserobotics",
+   "empresa": "Sunrise Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 40000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Sunrise Robotics Raises $40 Million in Series A Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T11:34:54+00:00",
+   "ultima_senal": "2026-12-01T11:34:54+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Sunrise Robotics Raises $40 Million in Series A",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM29EdkFfdUszZzc4bDQwX2c5MC1seXhiMmlTU21nTElZaU9lUm1yMGpfcXBrUWdlYVY0bWtScXlDd3pSZTVJR1FaeWhjbjNXWkpvTndPUnhLRHlwZHNNNktTeWJkenNfZVFvZHExTDRfYmNqbVhSS0tMZDViTHdJdjF1ZVRFVlBiVmc?oc=5",
+     "fecha": "2026-12-01T11:34:54+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:flai",
    "empresa": "Flai",
    "sitio_web": null,
@@ -11153,49 +11588,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT293cENUMmxuS3BKdVU1TmI1SmlCWklZVVFVc1E0N0l2WFhKN0lVQ28zUGllSHFtWnZtWFRGN29tQVJyYXduMEZnMndSMlF3TjFjazc5Z1VUNWF6XzNZRzZvSGJNY19CX2F2VEdhNDFPYVBKNUY4emI3VlozU2diTjVBWXNqQ2k5VXlWQUt1Qkp5UjJIUzhxMWJPVTFDMy1wZHNlWDFvWTczZkNQYUZGYVhtNVE1UUpOY1lXZVNnaFotNDZKN2lnaG9DY1luazcyVlZuLTBXTF9JS2NZUEd6dHpB0gHiAUFVX3lxTE1Pb3dwQ1QybG5LcEp1VTVOYjVKaUJaSVlVUVVzUTQ3SXZYWEo3SVVDbzNQaWVIcW1adm1YVEY3b21BUnJhd24wRmcyd1IyUXdOMWNrNzlnVVQ1YXpfM1lHNm9IYk1jX0JfYXZUR2E0MU9hUEo1Rjh6YjdWWjNTZ2JONUFZc2pDaTlVeVZBS3VCSnlSMkhTOHExYk9VMUMzLXBkc2VYMW9ZNzNmQ1BhRkZhWG01UTVRSk5jWVdlU2doWi00Nko3aWdob0NjWW5rNzJWVm4tMFdMX0lLY1lQR3p0ekE?oc=5",
      "fecha": "2026-10-26T13:41:12+00:00",
      "medio": "Indian Startup News"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:madica",
-   "empresa": "Madica",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 6000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Madica raises $6m to back early-stage African startups overlooked by traditional investors Technext24.com",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 49,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 9.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-28T13:06:20+00:00",
-   "fecha_evidencia": "2026-10-27T13:00:00+00:00",
-   "ultima_senal": "2026-10-27T13:00:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Madica raises $6m to back early-stage African startups overlooked by traditional investors",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dTlUTXZYQVp5azVnTFRtMTEzUXpRczFpdU1YbUZEd3g4WUQzclRmNndNSkdmYkU5d2VVcmpjR3plZ293LUthUXNSenlpeXhEMElKMEU1NDM1SHhhcndKX2NDenk0MUZEZ2JZd1k1R3hsWDNLNDktd3BVZGRMX0E?oc=5",
-     "fecha": "2026-10-27T13:00:00+00:00",
-     "medio": "Technext24.com"
     }
    ],
    "motor": "reglas"
@@ -11813,6 +12205,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:czechstartupranketta",
+   "empresa": "Czech startup Ranketta",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Czech startup Ranketta raises €1M, buys rival Pheme Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-11-21T00:52:59+00:00",
+   "ultima_senal": "2026-11-21T00:52:59+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Czech startup Ranketta raises €1M, buys rival Pheme",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNF9sQU5jeC1TLVZ6WTF6ZUxnQWJQbU9ZRDVKT0t6WXhwT0l3WF9JM2lfM1RYeW5IX0Z2Q3BwdEdsdzl2RThELUppc1hCNVhfV0xwVlQ3azZEZk9yME8xSlFwNHBsNGZmT0tSNmdtNl95S2h1cmJQVjdwSWJvNzNubEROTnhhUjc4ZE5V?oc=5",
+     "fecha": "2026-11-21T00:52:59+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:xlue",
    "empresa": "Xlue",
    "sitio_web": null,
@@ -12337,49 +12772,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:remanence",
-   "empresa": "Remanence",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 30000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models Ventureburn",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-01T02:03:13+00:00",
-   "fecha_evidencia": "2026-11-17T08:00:00+00:00",
-   "ultima_senal": "2026-11-17T08:00:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDhVcXpNUHBJSl9zMFctZlhmQjB2RU9UQmNNY2ZLWUVVejA1T21KVVR3cmFfNVB6ODkyNDlEWXcxSWdfb0VjaVhTMjk3Y3hOR0VLUXJFb3RraS12eGhFUzJVdjMyMzFTWVFWZGxDWjUwbkNXM05Tdk80RTJ3TW84b3h4VVp0am90NHfSAYoBQVVfeXFMT2w4VXF6TVBwSUpfczBXLWZYZkIwdkVPVEJjTWNmS1lFVXowNU9tSlVUd3JhXzVQejg5MjQ5RFl3MUlnX29FY2lYUzI5N2N4TkdFS1FyRW90a2ktdnhoRVMyVXYzMjMxU1lRVmRsQ1o1MG5DVzNOU3ZPNEUyd01vOG94eFVadGpvdDR3?oc=5",
-     "fecha": "2026-11-17T08:00:00+00:00",
-     "medio": "Ventureburn"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:rivalsecurity",
    "empresa": "Rival Security",
    "sitio_web": null,
@@ -12418,6 +12810,92 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjRMZU5SNnBlZklnbWZ6QzRpaXFTekxOcnBmVDJnSEZsakFCTFEyU09TSGR4M2VPODhZMWpzNGhtenY0TnVfQTV3eVdqY3poNE5IRWFncEwyN1JELXdfTThkV0RxeFZFU2hGSHVRM1N0Q1NGUER6empORUdsQnNBTFVJR3Z6eEtMV0ItVl9UNHBmYUxL?oc=5",
      "fecha": "2026-11-30T20:54:52+00:00",
      "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:coldsolutionsrwanda",
+   "empresa": "Cold Solutions Rwanda",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 18000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Cold Solutions Rwanda Secures Up to $18 Million for Kigali Cold-Chain Expansion Tech In Africa",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-11-27T08:12:11+00:00",
+   "ultima_senal": "2026-11-27T08:12:11+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Cold Solutions Rwanda Secures Up to $18 Million for Kigali Cold-Chain Expansion",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHlWdk54YVFGczlSYW43MURyZ24wQ0RGQm9VV1pGUjhUbXNpUFRmVkwwNEVCUzV2NnhvSklWc2w2TnFDNVlQeFUwcmsyNWpxQldqak1Sc3A5bDc2dEpwSnNPX1RndFhVUjlhdHg2NmFHXzFreURjeTdLX3ZvT2hoN0JhdC15elRZa243WXFIMENZOUVGT2xsN0doNnRZdnlfdExhdGVFN1JzZnI3?oc=5",
+     "fecha": "2026-11-27T08:12:11+00:00",
+     "medio": "Tech In Africa"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:enactintelligence",
+   "empresa": "Enact Intelligence",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 30000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Enact Intelligence Raises $30 Million for Robotic Touch Brief IA",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-11-30T14:23:14+00:00",
+   "ultima_senal": "2026-11-30T14:23:14+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Enact Intelligence Raises $30 Million for Robotic Touch",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTRFY1U0NG5ueHZXd081ZDhpNmtEVkRmUTRxbWp0Yy1iQU9zbDBBVUZKSGdlVDZaTW9KaW1fUjN5OXBhSW5sNG5IVDBvOXJzb2ZoZDNneDFzYklKWG5oRXNJelZ4YnBJWDNzaVY5b0dQeGZfRENtZDdLQ3c4ZTREdENIbHIxV2pIWTdodkVYRDZndw?oc=5",
+     "fecha": "2026-11-30T14:23:14+00:00",
+     "medio": "Brief IA"
     }
    ],
    "motor": "reglas"
@@ -13068,6 +13546,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:remanence",
+   "empresa": "Remanence",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 30000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models Ventureburn",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-01T02:03:13+00:00",
+   "fecha_evidencia": "2026-11-17T08:00:00+00:00",
+   "ultima_senal": "2026-11-17T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Remanence Raises $30 Million To Help Companies Train and Own Their AI Models",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDhVcXpNUHBJSl9zMFctZlhmQjB2RU9UQmNNY2ZLWUVVejA1T21KVVR3cmFfNVB6ODkyNDlEWXcxSWdfb0VjaVhTMjk3Y3hOR0VLUXJFb3RraS12eGhFUzJVdjMyMzFTWVFWZGxDWjUwbkNXM05Tdk80RTJ3TW84b3h4VVp0am90NHfSAYoBQVVfeXFMT2w4VXF6TVBwSUpfczBXLWZYZkIwdkVPVEJjTWNmS1lFVXowNU9tSlVUd3JhXzVQejg5MjQ5RFl3MUlnX29FY2lYUzI5N2N4TkdFS1FyRW90a2ktdnhoRVMyVXYzMjMxU1lRVmRsQ1o1MG5DVzNOU3ZPNEUyd01vOG94eFVadGpvdDR3?oc=5",
+     "fecha": "2026-11-17T08:00:00+00:00",
+     "medio": "Ventureburn"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:fello",
    "empresa": "Fello",
    "sitio_web": null,
@@ -13334,49 +13855,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:generalflash",
-   "empresa": "General Flash",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 128000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "General Flash raises $128 million to scale US critical metals production Mining.com",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 36,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-27T21:16:45+00:00",
-   "fecha_evidencia": "2026-11-17T23:16:40+00:00",
-   "ultima_senal": "2026-11-17T23:16:40+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "General Flash raises $128 million to scale US critical metals production",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFFNXg1TEcxdG9Ec2sxeDFEX3ZfUGtEZGVocEVtclJlcVhVQ1R5MV9IRUhQZ0VHbFJaWk9sRDVfV2JjQ0pNNFhVZC1fR2xnZ3dPbzBJMFBhYXE2MDVudDFvQXh5MlhhamFSVHQwOVgyMVN0WkM2Sl9XY1p1Y1RfTFJfNFVHVU5sbGFRYmJKdDE2RElzZXRyVUQ2SQ?oc=5",
-     "fecha": "2026-11-17T23:16:40+00:00",
-     "medio": "Mining.com"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:eightaussiestartupsthat",
    "empresa": "Eight Aussie startups that",
    "sitio_web": null,
@@ -13415,6 +13893,92 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXQ1ZkpwRDlxX05zZElmejdyVzN6MnczbHpTTlFBQUF4WmFOZXBlenpuTXR0U1FDMjNYRjFKOGlTUkh5QmZva00tNkRwV1JucURoV09ZSEtlcmdrTmhzYzUzNmxhN2pfTVBrSW1xUXFWcHN6aDV6ZzBPVkh2MEFISzZuQnJNQ1F3WG8tVmtNc09MMWZNa0VpamZsLWc2ZENMOGwwdkFB?oc=5",
      "fecha": "2026-11-27T00:53:05+00:00",
      "medio": "SmartCompany"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:openaino",
+   "empresa": "OpenAI no",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 20000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "OpenAI no cierra ronda de US$20.000M por su valoración El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T18:06:35+00:00",
+   "ultima_senal": "2026-12-01T18:06:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "OpenAI no cierra ronda de US$20.000M por su valoración",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXVSTlljU2NZWlFBZUxEb1BaLVRmMm9ha1BUUkRWZ1Itd3ZTYTRUeFd3R1VJT2ZMcmFsTU9aTVpadThJaHZ1VEtwSjhocmZ0OTN2anRIazdCTWxMZjJlYncxVjVnWmJMYUg0ODlRNDRPd19aclJXMDRmZGp1RVZOdHpTeW9BcTlLNzJldQ?oc=5",
+     "fecha": "2026-12-01T18:06:35+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:planeta",
+   "empresa": "Planet A",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 215000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Planet A Raises $215 Million for Second Fund Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-02T07:39:16+00:00",
+   "ultima_senal": "2026-12-02T07:39:16+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Planet A Raises $215 Million for Second Fund",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmamktaVAtbWdITlMzM2JRWldSQVhuX2tySmQ4aG82blNDVm8yMGZ4aW5VWmdDS3QzYjltR1JuOURIb0laZjUyMk1Dalk1RDZXUXB0UUtPWHBoVUljaVZlbl9FR0luajBWcXdqclltV3FfQWRwTkMwLUpBbw?oc=5",
+     "fecha": "2026-12-02T07:39:16+00:00",
+     "medio": "Wisevoter"
     }
    ],
    "motor": "reglas"
@@ -13547,18 +14111,61 @@
     }
    ],
    "motor": "reglas"
+  },
+  {
+   "key": "n:generalflash",
+   "empresa": "General Flash",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 128000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "General Flash raises $128 million to scale US critical metals production Mining.com",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 34,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-27T21:16:45+00:00",
+   "fecha_evidencia": "2026-11-17T23:16:40+00:00",
+   "ultima_senal": "2026-11-17T23:16:40+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "General Flash raises $128 million to scale US critical metals production",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFFNXg1TEcxdG9Ec2sxeDFEX3ZfUGtEZGVocEVtclJlcVhVQ1R5MV9IRUhQZ0VHbFJaWk9sRDVfV2JjQ0pNNFhVZC1fR2xnZ3dPbzBJMFBhYXE2MDVudDFvQXh5MlhhamFSVHQwOVgyMVN0WkM2Sl9XY1p1Y1RfTFJfNFVHVU5sbGFRYmJKdDE2RElzZXRyVUQ2SQ?oc=5",
+     "fecha": "2026-11-17T23:16:40+00:00",
+     "medio": "Mining.com"
+    }
+   ],
+   "motor": "reglas"
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-01T02:03:13+00:00",
+  "actualizado": "2026-12-02T10:52:06+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
   "calificados_30d": 87,
-  "prioridad_a_30d": 19,
+  "prioridad_a_30d": 17,
   "incremento_vs_baseline": 1.45,
   "cumplimiento_meta": 14.5,
-  "total_deals": 284,
-  "total_calificados": 180,
+  "total_deals": 297,
+  "total_calificados": 183,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-05-25": 1,
@@ -13572,22 +14179,22 @@
    "2026-11-09": 15,
    "2026-11-16": 20,
    "2026-11-23": 34,
-   "2026-11-30": 3
+   "2026-11-30": 6
   },
   "por_fuente": {
-   "Google News": 92,
+   "Google News": 94,
    "Get on Board": 76,
+   "LatamList": 10,
    "Startups Latam": 10,
-   "LatamList": 8,
    "Y Combinator": 6,
    "Techla Media": 1,
    "Contxto": 1
   },
   "por_pais": {
    "Chile": 76,
-   "?": 50,
+   "?": 52,
+   "México": 16,
    "Argentina": 15,
-   "México": 15,
    "Colombia": 10,
    "Uruguay": 4,
    "Perú": 2,
@@ -13599,84 +14206,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-01T12:56:52+00:00",
-    "fin": "2026-11-01T12:58:05+00:00",
-    "senales_crudas": 314,
-    "descartadas_prefiltro": 136,
-    "procesadas": 15,
-    "deals_nuevos": 7,
-    "calificados_nuevos": 4,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 16,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 213,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 50,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-02T13:18:05+00:00",
     "fin": "2026-11-02T13:19:18+00:00",
@@ -15935,6 +16464,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 44,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-02T10:51:27+00:00",
+    "fin": "2026-12-02T10:52:06+00:00",
+    "senales_crudas": 267,
+    "descartadas_prefiltro": 113,
+    "procesadas": 36,
+    "deals_nuevos": 13,
+    "calificados_nuevos": 3,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 12,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 174,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 4,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 43,
       "error": null
      }
     ]
