@@ -1,85 +1,6 @@
 {
  "deals": [
   {
-   "key": "n:celes",
-   "empresa": "Celes",
-   "sitio_web": null,
-   "pais": "México",
-   "ciudad": "Barranquilla",
-   "sector": "Retail / AI",
-   "etapa": "seed",
-   "monto_usd": 5000000.0,
-   "inversionistas": [
-    "SP Ventures (Brasil), Fulcrum Global Capital (EE.UU.), 30N Ventures (México), Taram Capital (Chile)"
-   ],
-   "fundadores": [
-    "Luis Ricardo Almanza (CEO), Luis Ballestas (COO), David"
-   ],
-   "tecnologia": true,
-   "calidad": 8.0,
-   "resumen": "Celes ofrece soluciones de IA para gestión inteligente de inventarios en retail.",
-   "razon": "IA de inventarios para retail con ronda seed de USD 5M en México. Sector B2B con múltiples casos de uso, mercado grande y necesidad clara. Tracción implícita en captura de ronda.",
-   "mensaje": "Hola equipo de Celes, nos impresionó ver que levantaron USD 5M para IA en inventarios retail. Es un problema crítico en México y toda la región. Nos encantaría conocer vuestro roadmap y equipo para explorar cómo podemos apoyar vuestro crecimiento en LATAM.",
-   "score": 94,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 16.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-28T13:06:20+00:00",
-   "fecha_evidencia": "2026-10-27T16:06:32+00:00",
-   "ultima_senal": "2026-11-18T15:03:39+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Celes, la startup de retail de Barranquilla, levanta US$5M",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGQ4ZE00NWtSdU1HcUZBT2dSMHA2eFRXekhOSkE3TFhEY19NTi1lb1lnalVVaXg0ajM5LVc3cUo4U0FEUnFSNzZfLWhUc3BYeU1aenM2SGJhNWlWbmwwMDNmcVBOWjhrRXhQRnU2YW8wWDRfUGNCSXVZVTNjTENzUmtiSkFqOG0tUzcwZkpuZw?oc=5",
-     "fecha": "2026-10-27T16:06:32+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Celes, retailtech de Barranquilla, levanta US$5M",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmNycjAwNDhQVDJKUWdXZXE3endBUzBJV29OQmdyVVBhSFBtVnEyZHJlZ2tjV0NDVE9nX2twN0lEdEhxbTkzQ2VyRW0tc25MWGR3eXRVd01nZ2hTTGMyTFVMUi1kYkZDVDJsUjUyc2NZMi1FUW92RmdrZEMyVXR0S2Jn?oc=5",
-     "fecha": "2026-10-28T15:28:32+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Startups Latam",
-     "tipo": "noticia",
-     "titulo": "Startup Celes levanta US$5 millones liderada por SP Ventures para escalar en empresas retail por América Latina",
-     "url": "https://startupslatam.com/startup-celes-levanta-us5-millones-liderada-por-sp-ventures-para-escalar-en-empresas-retail-por-america-latina/",
-     "fecha": "2026-10-29T15:07:10+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Celes levanta 5 millones de dólares para automatizar el abasto en México",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZWZ3ZF9LWnVoR2hqWllmczJsRlJsOTRBX1hSeFlJd1VRUm1KOUdvSzBMR0FNVzRQYU50RzF2MkE1R3NqdHAxOC01akJ2ck91S2VFcldfZVhMYXB1TlQ3RTFFWGgtZVRRVUI1QWxSQmZQQVZIbjhaem5CRHJzUQ?oc=5",
-     "fecha": "2026-11-11T22:30:00+00:00",
-     "medio": "Fast Company México"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Celes, IA de inventarios para retail, levanta US$5M",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGZvVnhVTHMyQXpmelVMa2hEZkw3THFvT3ZrTkhRZzY4Vkl1eENocWpPTlBEOEhGbTZtSW9TV0JpcU1GeEV1Z29xcHRfeE5XLXI0RGpQUEdZOE84WGxRME9aSlNERjlWU0pHN2E2YmVlQnFqM0NmRVJmQXA5c1FUQ1kyZHlSQQ?oc=5",
-     "fecha": "2026-11-18T15:03:39+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "llm"
-  },
-  {
    "key": "n:vuun",
    "empresa": "Vuun",
    "sitio_web": null,
@@ -491,6 +412,85 @@
    "motor": "llm"
   },
   {
+   "key": "n:celes",
+   "empresa": "Celes",
+   "sitio_web": null,
+   "pais": "México",
+   "ciudad": "Barranquilla",
+   "sector": "Retail / AI",
+   "etapa": "seed",
+   "monto_usd": 5000000.0,
+   "inversionistas": [
+    "SP Ventures (Brasil), Fulcrum Global Capital (EE.UU.), 30N Ventures (México), Taram Capital (Chile)"
+   ],
+   "fundadores": [
+    "Luis Ricardo Almanza (CEO), Luis Ballestas (COO), David"
+   ],
+   "tecnologia": true,
+   "calidad": 8.0,
+   "resumen": "Celes ofrece soluciones de IA para gestión inteligente de inventarios en retail.",
+   "razon": "IA de inventarios para retail con ronda seed de USD 5M en México. Sector B2B con múltiples casos de uso, mercado grande y necesidad clara. Tracción implícita en captura de ronda.",
+   "mensaje": "Hola equipo de Celes, nos impresionó ver que levantaron USD 5M para IA en inventarios retail. Es un problema crítico en México y toda la región. Nos encantaría conocer vuestro roadmap y equipo para explorar cómo podemos apoyar vuestro crecimiento en LATAM.",
+   "score": 93,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 12.0,
+    "calidad": 16.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-28T13:06:20+00:00",
+   "fecha_evidencia": "2026-10-27T16:06:32+00:00",
+   "ultima_senal": "2026-11-18T15:03:39+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Celes, la startup de retail de Barranquilla, levanta US$5M",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGQ4ZE00NWtSdU1HcUZBT2dSMHA2eFRXekhOSkE3TFhEY19NTi1lb1lnalVVaXg0ajM5LVc3cUo4U0FEUnFSNzZfLWhUc3BYeU1aenM2SGJhNWlWbmwwMDNmcVBOWjhrRXhQRnU2YW8wWDRfUGNCSXVZVTNjTENzUmtiSkFqOG0tUzcwZkpuZw?oc=5",
+     "fecha": "2026-10-27T16:06:32+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Celes, retailtech de Barranquilla, levanta US$5M",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmNycjAwNDhQVDJKUWdXZXE3endBUzBJV29OQmdyVVBhSFBtVnEyZHJlZ2tjV0NDVE9nX2twN0lEdEhxbTkzQ2VyRW0tc25MWGR3eXRVd01nZ2hTTGMyTFVMUi1kYkZDVDJsUjUyc2NZMi1FUW92RmdrZEMyVXR0S2Jn?oc=5",
+     "fecha": "2026-10-28T15:28:32+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Startups Latam",
+     "tipo": "noticia",
+     "titulo": "Startup Celes levanta US$5 millones liderada por SP Ventures para escalar en empresas retail por América Latina",
+     "url": "https://startupslatam.com/startup-celes-levanta-us5-millones-liderada-por-sp-ventures-para-escalar-en-empresas-retail-por-america-latina/",
+     "fecha": "2026-10-29T15:07:10+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Celes levanta 5 millones de dólares para automatizar el abasto en México",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZWZ3ZF9LWnVoR2hqWllmczJsRlJsOTRBX1hSeFlJd1VRUm1KOUdvSzBMR0FNVzRQYU50RzF2MkE1R3NqdHAxOC01akJ2ck91S2VFcldfZVhMYXB1TlQ3RTFFWGgtZVRRVUI1QWxSQmZQQVZIbjhaem5CRHJzUQ?oc=5",
+     "fecha": "2026-11-11T22:30:00+00:00",
+     "medio": "Fast Company México"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Celes, IA de inventarios para retail, levanta US$5M",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGZvVnhVTHMyQXpmelVMa2hEZkw3THFvT3ZrTkhRZzY4Vkl1eENocWpPTlBEOEhGbTZtSW9TV0JpcU1GeEV1Z29xcHRfeE5XLXI0RGpQUEdZOE84WGxRME9aSlNERjlWU0pHN2E2YmVlQnFqM0NmRVJmQXA5c1FUQ1kyZHlSQQ?oc=5",
+     "fecha": "2026-11-18T15:03:39+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "llm"
+  },
+  {
    "key": "d:examedi.cl",
    "empresa": "Examedi",
    "sitio_web": "https://examedi.cl",
@@ -754,51 +754,6 @@
      "titulo": "Wilco levanta €2,5M contra la fuga de pacientes en clínicas",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3RPRUhBTWh5Vkh2Y3VHY0xrZDk0Ukk0X2t0SWFIMkpqcFpWQ3lwZ1N3UGpCdDJXTEdNdy1fY3cxWU5lMGU3SmRMQXQ0TmYxdHVwSnNYdXRJby1HNWdLZFJSY0hsUDFxSHc0MGVoYTUzZWdBOVlWOHl2YVVFUHlxZWV6UVVPLXZQVDZXNWNfVUJ4eE0?oc=5",
      "fecha": "2026-11-26T00:03:25+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "llm"
-  },
-  {
-   "key": "n:devengo",
-   "empresa": "Devengo",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": "FinTech",
-   "etapa": "seed",
-   "monto_usd": 5500000.0,
-   "inversionistas": [
-    "Mutua Ventures"
-   ],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 7.0,
-   "resumen": "Devengo es una plataforma de finanzas digitales que cierra su serie de inversión seed en Chile.",
-   "razon": "FinTech chilena con ronda seed de USD 5.5M respaldada por Mutua Ventures. Sector fintech en Chile es maduro y competitivo, pero tracción con inversor reconocido es positiva.",
-   "mensaje": "Hola equipo de Devengo, felicidades por cerrar los 5M€ con Mutua Ventures. El fintech chileno es un espacio dinámico y vemos potencial en vuestro modelo. Nos gustaría conversar sobre vuestro plan regional y oportunidades de colaboración.",
-   "score": 90,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 14.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-19T13:29:41+00:00",
-   "fecha_evidencia": "2026-11-19T09:06:58+00:00",
-   "ultima_senal": "2026-11-19T09:06:58+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Devengo cierra ronda de 5M€ con Mutua Ventures",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm5WdDZNRjBFakR0NTljaTVGOGZLMW9YQmVMd1BseE5yRE43MmY5eTBiSDRGdE9FMl91cnFfa3NQNktpaW9rV0dPa0ZkWWhBOFRCQU9BZ2ZoX3J1eWZRMXRyNk1WMWxCMTBDeTNsaFU5TDJpMmNjQzI1VTBaMnNXTzktVQ?oc=5",
-     "fecha": "2026-11-19T09:06:58+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -1365,6 +1320,51 @@
      "titulo": "Fina, la fintech de pymes venezolanas, levanta US$1M",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTU85U1ZfWmxRSV9FS2NrWnBWTTh2elVQajRMLUJsdjVnY1FXNUVYTUtmZVpvMUg1ZXk4emNKN0poMVBLQU9lczVfZjNXQS1keTBjQUxOUHZsTGpHVFZXSFlqSHVtbWhtN2F1U0hSOWhQejZwUEtPazBMRFg3cy1JbEhqU2NWZU0?oc=5",
      "fecha": "2026-11-02T23:48:31+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "n:devengo",
+   "empresa": "Devengo",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": "FinTech",
+   "etapa": "seed",
+   "monto_usd": 5500000.0,
+   "inversionistas": [
+    "Mutua Ventures"
+   ],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 7.0,
+   "resumen": "Devengo es una plataforma de finanzas digitales que cierra su serie de inversión seed en Chile.",
+   "razon": "FinTech chilena con ronda seed de USD 5.5M respaldada por Mutua Ventures. Sector fintech en Chile es maduro y competitivo, pero tracción con inversor reconocido es positiva.",
+   "mensaje": "Hola equipo de Devengo, felicidades por cerrar los 5M€ con Mutua Ventures. El fintech chileno es un espacio dinámico y vemos potencial en vuestro modelo. Nos gustaría conversar sobre vuestro plan regional y oportunidades de colaboración.",
+   "score": 88,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 14.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-19T13:29:41+00:00",
+   "fecha_evidencia": "2026-11-19T09:06:58+00:00",
+   "ultima_senal": "2026-11-19T09:06:58+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Devengo cierra ronda de 5M€ con Mutua Ventures",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm5WdDZNRjBFakR0NTljaTVGOGZLMW9YQmVMd1BseE5yRE43MmY5eTBiSDRGdE9FMl91cnFfa3NQNktpaW9rV0dPa0ZkWWhBOFRCQU9BZ2ZoX3J1eWZRMXRyNk1WMWxCMTBDeTNsaFU5TDJpMmNjQzI1VTBaMnNXTzktVQ?oc=5",
+     "fecha": "2026-11-19T09:06:58+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -2106,6 +2106,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:conduce",
+   "empresa": "Conduce",
+   "sitio_web": null,
+   "pais": "Venezuela",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Conduce levanta US$1M para digitalizar autos en Venezuela El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 86,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T21:03:28+00:00",
+   "ultima_senal": "2026-12-02T21:03:28+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Conduce levanta US$1M para digitalizar autos en Venezuela",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFZER28wemdOdGt0TGNjOTlPS2ZCcWRaMERYVXg4LVl2NmdRUmJucDNVc2RTQ3gxb19xNGMxVzBwTjU1N1cwM0g2QTlDeW51c2xzZ3JfWjdWQmRZcG1hdC1fSlRpSDI2eEhHSlVOQnhpaDhVVndLS0QyTEh4Rk1ybXlqdEdrUFpBNE5FX0ZLbzg?oc=5",
+     "fecha": "2026-12-02T21:03:28+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:yom.ai",
    "empresa": "YOM",
    "sitio_web": "https://yom.ai/",
@@ -2740,6 +2783,49 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "n:chilespuenteos",
+   "empresa": "Chile's Puente OS",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 200000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 78,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T14:38:21+00:00",
+   "ultima_senal": "2026-12-02T14:38:21+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3p1dnFCZUdtODFpUndlTzJIdVRVTzBqeTN2UGFPOGIxX3Fra2s5RE9KaFhxQlZ4QWptdUdJakQ2VURmelhoXzFtdTJMeUgwUHhoY1QyYTRxalhSOEVHSGlmWHlWUVBXRmhvZ3FzVlg3QmoxUmljLUMteUN3NzVKZFV2Si0yU0VxNnFELVBLYWZ4SzJyU3p3T05pb2liTDBhUVZnTg?oc=5",
+     "fecha": "2026-12-02T14:38:21+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "n:palomma",
@@ -3432,7 +3518,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-22T21:50:01+00:00",
-   "ultima_senal": "2026-11-23T19:18:46+00:00",
+   "ultima_senal": "2026-12-02T12:28:12+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -3456,6 +3542,14 @@
      "titulo": "42Labs está contratando: Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API), Full-Stack Sr (Java, Spring Boot, Angular, Apigee)",
      "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-42labs-santiago",
      "fecha": "2026-11-23T19:18:46+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "42Labs está contratando: Full-Stack Sr (Java, Spring Boot, Angular, Apigee), Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API)",
+     "url": "https://www.getonbrd.com/jobs/technical-lead-python-aws-api-42labs-santiago-vina-del-mar-rancagua",
+     "fecha": "2026-12-02T12:28:12+00:00",
      "medio": null
     }
    ],
@@ -3491,7 +3585,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-   "ultima_senal": "2026-11-30T18:59:24+00:00",
+   "ultima_senal": "2026-12-02T23:06:51+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -3523,6 +3617,14 @@
      "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
      "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
      "fecha": "2026-11-30T18:59:24+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
+     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
+     "fecha": "2026-12-02T23:06:51+00:00",
      "medio": null
     }
    ],
@@ -3752,65 +3854,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "d:xintec.cl",
-   "empresa": "Xintec",
-   "sitio_web": "http://www.xintec.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Expertos en Integración e Innovación Tecnológica. Consultora de tecnología desde 2008, creemos en la innovación, en las relaciones a largo plazo, en las personas y su capacidad de conformar equipos de trabajo para alcanzar grandes objetivos",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-28T13:06:20+00:00",
-   "fecha_evidencia": "2026-10-14T14:43:14+00:00",
-   "ultima_senal": "2026-11-18T14:30:33+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Xintec está contratando: Desarrollador/a Front-end Senior, Desarrollador/a Full-Stack, DevOps Engineer (GCP)",
-     "url": "https://www.getonbrd.com/jobs/devops-engineer-gcp-xintec-santiago",
-     "fecha": "2026-10-14T14:43:14+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Xintec está contratando: Software Engineer Full-Stack, Software Engineer Full-Stack",
-     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
-     "fecha": "2026-11-18T14:30:33+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Xintec está contratando: Software Engineer Full-Stack",
-     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago-13d8",
-     "fecha": "2026-11-18T14:30:33+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "d:muysimple.cl",
@@ -4615,7 +4658,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-27T21:16:45+00:00",
    "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-   "ultima_senal": "2026-11-25T21:05:58+00:00",
+   "ultima_senal": "2026-11-30T12:47:50+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -4623,6 +4666,14 @@
      "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Desarrollador/a Back-end (NestJS / TypeScript), B",
      "url": "https://www.getonbrd.com/jobs/product-designer-ai-first-mercado-usa-ingles-avanzado-witi-santiago-montevideo",
      "fecha": "2026-11-25T21:05:58+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce)",
+     "url": "https://www.getonbrd.com/jobs/ui-designer-ai-first-cross-witi-montevideo-santiago",
+     "fecha": "2026-11-30T12:47:50+00:00",
      "medio": null
     }
    ],
@@ -4752,6 +4803,49 @@
      "titulo": "Alluxi está contratando: Desarrollador Semi Senior Vue y C# (.NET)",
      "url": "https://www.getonbrd.com/jobs/desarrollador-semi-senior-vue-y-c-net-alluxi-remote-d2a3",
      "fecha": "2026-11-30T15:51:10+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:agroprime.com",
+   "empresa": "Agroprime",
+   "sitio_web": "http://www.agroprime.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Lideres en Tecnologías de la Información para la Agricultura",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T18:22:03+00:00",
+   "ultima_senal": "2026-12-02T18:22:03+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agroprime está contratando: Desarrollador/a Full-Stack Semisenior .NET y Angular",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
+     "fecha": "2026-12-02T18:22:03+00:00",
      "medio": null
     }
    ],
@@ -5995,6 +6089,65 @@
      "titulo": "Agilesoft SpA está contratando: QA (Testing Funcional)",
      "url": "https://www.getonbrd.com/jobs/ingeniero-qa-testing-funcional-agilesoft-spa-santiago",
      "fecha": "2026-10-27T17:02:07+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:xintec.cl",
+   "empresa": "Xintec",
+   "sitio_web": "http://www.xintec.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Expertos en Integración e Innovación Tecnológica. Consultora de tecnología desde 2008, creemos en la innovación, en las relaciones a largo plazo, en las personas y su capacidad de conformar equipos de trabajo para alcanzar grandes objetivos",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-28T13:06:20+00:00",
+   "fecha_evidencia": "2026-10-14T14:43:14+00:00",
+   "ultima_senal": "2026-11-18T14:30:33+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Xintec está contratando: Desarrollador/a Front-end Senior, Desarrollador/a Full-Stack, DevOps Engineer (GCP)",
+     "url": "https://www.getonbrd.com/jobs/devops-engineer-gcp-xintec-santiago",
+     "fecha": "2026-10-14T14:43:14+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Xintec está contratando: Software Engineer Full-Stack, Software Engineer Full-Stack",
+     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
+     "fecha": "2026-11-18T14:30:33+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Xintec está contratando: Software Engineer Full-Stack",
+     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago-13d8",
+     "fecha": "2026-11-18T14:30:33+00:00",
      "medio": null
     }
    ],
@@ -7277,6 +7430,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:discoveryloop",
+   "empresa": "Discovery Loop",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1.2,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Discovery Loop Raises $1.2B in Seed Funding to Develop AI for Science and Engineering AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T18:20:00+00:00",
+   "ultima_senal": "2026-12-02T18:20:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Discovery Loop Raises $1.2B in Seed Funding to Develop AI for Science and Engineering",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFpLVUNnTkE2LWRYdFh6VkJsWVFQNV9UR2Vkc1MzQWZNbWlNckhPVVo1U3dWeW0xV0F6ZDg3enNhdU5JemJhQXBJaUVQVDdnTXBiN2pRZEpBOC0ycE9nd1JjYTYzMmlyeXp1cWNGNmNVM1VKZm1fZzhreTNTSU5NMTRJTzRGbTJFUEowS3piQ0J4ZEFyN2xhTkxXRkhqMzRVYzdzX3VLSktIaUU1RjdkdlFHQU1Oc0NDZGFoLThTTQ?oc=5",
+     "fecha": "2026-12-02T18:20:00+00:00",
+     "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:saudiadtechnitx",
+   "empresa": "Saudi adtech Nitx",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 3990000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Saudi adtech Nitx raises $3.99M seed to bundle AI ad tools Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-30T14:02:07+00:00",
+   "ultima_senal": "2026-11-30T14:02:07+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Saudi adtech Nitx raises $3.99M seed to bundle AI ad tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUlRcHBIOWVsLTJGdHduQlhzdFY0OF9ibktjU0taci1YaHlKa3lFMF9RdXV6YnpIN0hoZHI5cGpzSW1JRjFvaEVpd3RrVFkwVjYzSTAwLWtqbXd2OTZEY2wzenN6SFVlMDh4SUVGbl9sLTgwbGkzdFBzTjFvekoydzNqOThHWDFOb2hKOUZ0VGJaZFlVbmc?oc=5",
+     "fecha": "2026-11-30T14:02:07+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:neofleetcapital",
    "empresa": "NeoFleet Capital",
    "sitio_web": null,
@@ -8005,6 +8244,57 @@
    "motor": "reglas"
   },
   {
+   "key": "d:gruposud.com",
+   "empresa": "GRUPO SUD",
+   "sitio_web": "http://www.gruposud.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "GrupoSud es un grupo latinoamericano de agencias especializadas en comunicacion, creatividad, produccion y experiencias de marca, con operaciones en Chile, Colombia, Peru y Mexico.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 62,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-05T18:50:13+00:00",
+   "ultima_senal": "2026-12-02T21:12:05+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "GRUPO SUD está contratando: Líder Técnico Full-Stack (Python + Angular + Azure)",
+     "url": "https://www.getonbrd.com/jobs/lider-tecnico-full-stack-python-angular-azure-grupo-sud-santiago",
+     "fecha": "2026-10-05T18:50:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "GRUPO SUD está contratando: Desarrollador(a) Full-Stack",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
+     "fecha": "2026-12-02T21:12:05+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:kompanion",
    "empresa": "Kompanion",
    "sitio_web": null,
@@ -8443,49 +8733,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:gruposud.com",
-   "empresa": "GRUPO SUD",
-   "sitio_web": "http://www.gruposud.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "GrupoSud es un grupo latinoamericano de agencias especializadas en comunicacion, creatividad, produccion y experiencias de marca, con operaciones en Chile, Colombia, Peru y Mexico.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 61,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-05T18:50:13+00:00",
-   "ultima_senal": "2026-10-05T18:50:13+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "GRUPO SUD está contratando: Líder Técnico Full-Stack (Python + Angular + Azure)",
-     "url": "https://www.getonbrd.com/jobs/lider-tecnico-full-stack-python-angular-azure-grupo-sud-santiago",
-     "fecha": "2026-10-05T18:50:13+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:capitaria.com",
    "empresa": "Capitaria",
    "sitio_web": "https://www.capitaria.com/",
@@ -8875,6 +9122,135 @@
      "titulo": "IKKB raises $3M in seed round",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYXZTOEluYnQxUC12VzdVRFpwc2YwUXZjWGNHU0NDVFBvRGQ4ZmprajNxdE95LUFUOUJtamFFMXRrNE12ZVFqejhhYlFOWFc3bmVsRTZ4OFhTV0t2ZWxZM9IBZkFVX3lxTE9KS28xSndmdmphTFVNbEdTT0FQNUVxUmhkRGU5Y3BQeXNpdlBHRm40dU9La0pEa2o2S0s2LUtURURvNU9mUW9ReXlRZ1FkOGxvQm1XOTNTTG02M2lhaHFYQ0hwMjB2Zw?oc=5",
      "fecha": "2026-12-01T16:54:45+00:00",
+     "medio": "LatamList"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:jeffdean",
+   "empresa": "Jeff Dean",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1200000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Jeff Dean levanta US$1.200M para su startup Discovery Loop El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T22:48:31+00:00",
+   "ultima_senal": "2026-12-02T22:48:31+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Jeff Dean levanta US$1.200M para su startup Discovery Loop",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUQ1V2RTRFZlS1pOTlJTZmMwbUd1MWdGTV81eFZTSlVPWGhBUXhLcWJqY09BMGlMQ3R0bHJKV0FXVlgxdlZJYnFjZHU3a0dybWRvR2Jnbjg5OHNyQzFCN0htdU9PeDdlVG15SEd0ZndhRElqQ2hLRzZ3TURyRV9HVmF3Sk94REdYS3RyWHQ5cTJES2w5?oc=5",
+     "fecha": "2026-12-02T22:48:31+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:rialto",
+   "empresa": "Rialto",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 5000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Rialto Raises $5M Seed, Tether Backs Lemon with $14.5M KuCoin",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-27T08:00:00+00:00",
+   "ultima_senal": "2026-11-27T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Rialto Raises $5M Seed, Tether Backs Lemon with $14.5M",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3FjaFd2V2U3dFh6VDJ2bm5kM1RDNUtwbjRfdmRDZ3p6b0lNNURrVGxnc19VM0UxUnFCN1dHbDBZa0VkY1NBczkyb1dqd3BNTDN5RWlLNDBhTV8zdDdxbmJuYlJGd0ZQeFgxUXJhLWRUWmpEeERQREVDVldIM0E2c3I2U2JEU2FVdlRTeDZ3?oc=5",
+     "fecha": "2026-11-27T08:00:00+00:00",
+     "medio": "KuCoin"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:avra",
+   "empresa": "Avra",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Avra raises $6M seed round led by NXTP LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T05:01:50+00:00",
+   "ultima_senal": "2026-12-02T05:01:50+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Avra raises $6M seed round led by NXTP",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QkdoQktOSFdOT0lDYUZEaEJhd1g5dzQtVnZQOW85X01oQlVCOEFBR2ozQ2JINDdxY3FIWC1oRW12X01ZanRMZ2cxblB4cFpvMTRlME1GcmxFR2lOVHFrMEN5cXhaZFdDdWVJStIBckFVX3lxTE95S0tpOW1LVmJRckM2VlhpUzR5eXpUTDZvN1N1V3Zvb0tLVUl0T1hOOWw2X1JlX0tDRHFwYTVtOFRLN3ZRVVpiMlRqV1Fza2ZfVC1SajBNWWFUX0Itb1g4TEc3UlRvS0ItdzV2cXk0OGxNZw?oc=5",
+     "fecha": "2026-12-02T05:01:50+00:00",
      "medio": "LatamList"
     }
    ],
@@ -10339,49 +10715,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:egyptschipverse",
-   "empresa": "Egypt's Chipverse",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Egypt's Chipverse secures pre-seed funding to double GPU capacity Wamda",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-19T13:29:41+00:00",
-   "fecha_evidencia": "2026-11-19T00:00:31+00:00",
-   "ultima_senal": "2026-11-19T00:00:31+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Egypt's Chipverse secures pre-seed funding to double GPU capacity",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVVBYmtKR0ZEM05LQkRndGRFam55QURWd2ZVMS13ckYtcXQyNXhNcUtSQ2pJQjQ4NzhuVjlkWkRQN0pUS2hHUDY0cU5STjhfTlNocnVCajNaQ3NmS3g2cThSaVBPOUxGWXFsN2szMzBNMzEzb0ZZUVByeEQ4MzJBV0JrNlozZW1jZjdNNi0xb1pKLVd6?oc=5",
-     "fecha": "2026-11-19T00:00:31+00:00",
-     "medio": "Wamda"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:indianstartupsukm",
    "empresa": "Indian startup SUK-M",
    "sitio_web": null,
@@ -10420,6 +10753,49 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjlGbGhrbC1TOWJXZl9TRE45WEQtUVdkVi1fUnNCMHZDZTJXY1FGODlLR1lheUpMeWNOR25OdlVQZHNmWnBhS0J6U0xWbFZJdXZCZ3VWT1lNcFhKY0UyRkQzcnQ0bUZPMWRyVUlNa2tockJWS21FU2pQMGRoMjBMWENkN2haMnR6NmdHSXQzNTN5dDdpbVpwT1NlOEQ1NElRU05GRm5EUmFwd0xXSEtzamM5SllTeDlzRnhMcVE2aXRGM0pHVHYwQTkyN20zSDUwNWfSAdgBQVVfeXFMTzRCMEltR0J4MV9kVXhPOUZkVlZHQTh5RTR3MVJuOGFDamdMRlphTEo1cHpuWVpJYXVvQmdoejd4M2RfajdOS3piNjBEbFUxRHdoOHlNSHVJVHQ3TDA3MHhfdC1oa1BTRnhLR2s5OUpEWVk1SEQ5M2dhZ2JjVk9lYUJMYkVnR2UwejhTMTg1X3V0c1pJX0d2Y09aMUdnU2dtdHhqUFVmRnFMNjVvRmtTWm9DYW1DS1hvcnd4SUYwZmV1a2dJVk5PQS1uX2dvcHZEd216Mm5CTjha?oc=5",
      "fecha": "2026-11-27T10:15:27+00:00",
      "medio": "Indian Chemical News"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:dronenavigationstartup",
+   "empresa": "Drone Navigation Startup",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Drone Navigation Startup Raises €3.2M Seed Round Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 56,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T14:34:59+00:00",
+   "ultima_senal": "2026-12-02T14:34:59+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Drone Navigation Startup Raises €3.2M Seed Round",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHlVc19BTERmQ0NzU29HSVNyUGFZekU2eWZZSTRoQ3BVcFRrZV9vY2VWUjdRQkNHTFNmaTczVEhoVXhhNkM1ZjJ6U2JqX1JseGJLQno5QllqallVaFJZVHhiWDJ1OHF3OVdIY3QtUnZJalRFUEtjNTNnc2lnY0Jjd29tX0dWUDA4?oc=5",
+     "fecha": "2026-12-02T14:34:59+00:00",
+     "medio": "Wisevoter"
     }
    ],
    "motor": "reglas"
@@ -10611,6 +10987,49 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "n:egyptschipverse",
+   "empresa": "Egypt's Chipverse",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Egypt's Chipverse secures pre-seed funding to double GPU capacity Wamda",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-19T13:29:41+00:00",
+   "fecha_evidencia": "2026-11-19T00:00:31+00:00",
+   "ultima_senal": "2026-11-19T00:00:31+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Egypt's Chipverse secures pre-seed funding to double GPU capacity",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVVBYmtKR0ZEM05LQkRndGRFam55QURWd2ZVMS13ckYtcXQyNXhNcUtSQ2pJQjQ4NzhuVjlkWkRQN0pUS2hHUDY0cU5STjhfTlNocnVCajNaQ3NmS3g2cThSaVBPOUxGWXFsN2szMzBNMzEzb0ZZUVByeEQ4MzJBV0JrNlozZW1jZjdNNi0xb1pKLVd6?oc=5",
+     "fecha": "2026-11-19T00:00:31+00:00",
+     "medio": "Wamda"
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "n:axle",
@@ -12033,49 +12452,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:qluster",
-   "empresa": "Qluster",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Qluster Raises €4.7 Million For Photonic Quantum Computer Design Quantum Zeitgeist",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 44,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-21T13:07:24+00:00",
-   "fecha_evidencia": "2026-11-18T23:15:13+00:00",
-   "ultima_senal": "2026-11-18T23:15:13+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Qluster Raises €4.7 Million For Photonic Quantum Computer Design",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQXZKdjlSaXAyRGlhSDFGWjVYMVRpUkY0RHYya1hLNWIta21JTi02Y3NNYy10U0pMbldjNkFyZkFwcS15VVBCdDFWSnVGNUdnVjIwblN3WHl0ZU9XNFVuOXJqS24tSnVnTThEX0VNVUpFYW5sc0EtMlktU1JpZTA?oc=5",
-     "fecha": "2026-11-18T23:15:13+00:00",
-     "medio": "Quantum Zeitgeist"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:impulsastartup",
    "empresa": "Impulsa Startup",
    "sitio_web": null,
@@ -12242,6 +12618,92 @@
      "titulo": "Czech startup Ranketta raises €1M, buys rival Pheme",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNF9sQU5jeC1TLVZ6WTF6ZUxnQWJQbU9ZRDVKT0t6WXhwT0l3WF9JM2lfM1RYeW5IX0Z2Q3BwdEdsdzl2RThELUppc1hCNVhfV0xwVlQ3azZEZk9yME8xSlFwNHBsNGZmT0tSNmdtNl95S2h1cmJQVjdwSWJvNzNubEROTnhhUjc4ZE5V?oc=5",
      "fecha": "2026-11-21T00:52:59+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:portugalsbloop",
+   "empresa": "Portugal's Bloop",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Portugal's Bloop raises €2M crowdfunding ahead of Spain launch Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-20T14:33:38+00:00",
+   "ultima_senal": "2026-11-20T14:33:38+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Portugal's Bloop raises €2M crowdfunding ahead of Spain launch",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2ZGUkE4YjJ0M3hJdlpRMDNTYjRkZF9EdndlSTA0RThseURHYUxUZnVyMmNKbkN2cXhoUmhpM1hkSjUweFRQTEJfNnA0ZHVqSGVYaXMtSkprU2NxRTNQdjQ4OHpSWU56SnhiOWNnMGNwS2g2eWlEMTFGOHlCckQtRlJNaVhTQWUyVFU2NHFjQW5qREsydlNBUWJTcw?oc=5",
+     "fecha": "2026-11-20T14:33:38+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:adflank",
+   "empresa": "adflank",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "adflank raises €100K to automate competitor ad tracking Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-25T10:29:17+00:00",
+   "ultima_senal": "2026-11-25T10:29:17+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "adflank raises €100K to automate competitor ad tracking",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWNNLWthdS1GR3Z4bGs2QUVudGV4dnNfSDVId0lyaHNLWnRfSFF6VEN5Y0JYUGVWUGlCZy03blc0cUFVTXlRNWY1OFJGTkl5ZVB1NU50Mm9iRG1EQ1VTRTlTZ0taUk1yYlZhOFlkZXZacm9CclBKaEE5Y3ZpOTRKLWVQazBHS2k0MkRxZVJ4NVNTQQ?oc=5",
+     "fecha": "2026-11-25T10:29:17+00:00",
      "medio": "Dealroom"
     }
    ],
@@ -12643,92 +13105,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:egyptsconnectmoney",
-   "empresa": "Egypt's Connect Money",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 3500000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Egypt's Connect Money raises $3.5 million pre-Series A Wamda",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-27T21:16:45+00:00",
-   "fecha_evidencia": "2026-11-19T13:14:28+00:00",
-   "ultima_senal": "2026-11-19T13:14:28+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Egypt's Connect Money raises $3.5 million pre-Series A",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFWcXF0bTFtZDNpR3JMSkNPQWtXU2NOZTVMblViUUc5V3Q3b1NDeEpjNU1mUHJzWmRLNDA0aXgtcnZZaVAzY2hGd2pwMDlGODRLR3hjRDFsemthOTBqVDhmVlRSX3F0S3ZFRjdUMEhXYjdKZW03YnZ5S0g4QXdjRnNHbFZQQQ?oc=5",
-     "fecha": "2026-11-19T13:14:28+00:00",
-     "medio": "Wamda"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:promiserobotics",
-   "empresa": "Promise Robotics",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 40000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Promise Robotics levanta CAD $40M para fábricas de casas El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-28T20:01:52+00:00",
-   "fecha_evidencia": "2026-11-19T08:00:00+00:00",
-   "ultima_senal": "2026-11-19T08:00:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Promise Robotics levanta CAD $40M para fábricas de casas",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFEd24wQ2xDUTlqQUduM2FyN3hnbnEydjJZWTJKSE1lYWtwYWd4QjJVeDBBbGtVc2pxMmxrVjg5YjhCYkQ0OU5tclcxei14ZkhBcVRMVi1sakctMTdPRHo1Q0E1QkhmR2MxOUZSeGwwbE1pZTVaeGRrTFFjZUtqd0NDUEpzV2d6VkMwN21Rcw?oc=5",
-     "fecha": "2026-11-19T08:00:00+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:nuvacorestartup",
    "empresa": "Nuvacore startup",
    "sitio_web": null,
@@ -12896,6 +13272,49 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTRFY1U0NG5ueHZXd081ZDhpNmtEVkRmUTRxbWp0Yy1iQU9zbDBBVUZKSGdlVDZaTW9KaW1fUjN5OXBhSW5sNG5IVDBvOXJzb2ZoZDNneDFzYklKWG5oRXNJelZ4YnBJWDNzaVY5b0dQeGZfRENtZDdLQ3c4ZTREdENIbHIxV2pIWTdodkVYRDZndw?oc=5",
      "fecha": "2026-11-30T14:23:14+00:00",
      "medio": "Brief IA"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:saviu",
+   "empresa": "Saviu",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 43600000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Saviu Secures $43.6 Million Fund to Expand Startup Investments Across Francophone Africa Tech In Africa",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-27T18:59:39+00:00",
+   "ultima_senal": "2026-11-27T18:59:39+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Saviu Secures $43.6 Million Fund to Expand Startup Investments Across Francophone Africa",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlZ2Tzd1dUx2TVdjR0w2RW54M0RRcVlZcFQwSk5laGJ2bTNBTXEtVUhoSnRjdjl3bW9NVE1uMjJocW1ZMm9yZ2t2VEtRdVhUdU45OUdSSWdROVdDc2FNR2JyTW1pTThhRm1CbWNWczdxcDNOYWxlQzBZNWZiRDNRWWtUY3VUUFA3UzZCZVBmbnl6TGtSS2xNUHFOaWhEcGFmV3E1WE1ieXFSaTNMLWxBX0ZHd0hIQy1x?oc=5",
+     "fecha": "2026-11-27T18:59:39+00:00",
+     "medio": "Tech In Africa"
     }
    ],
    "motor": "reglas"
@@ -13503,6 +13922,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:qluster",
+   "empresa": "Qluster",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Qluster Raises €4.7 Million For Photonic Quantum Computer Design Quantum Zeitgeist",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-21T13:07:24+00:00",
+   "fecha_evidencia": "2026-11-18T23:15:13+00:00",
+   "ultima_senal": "2026-11-18T23:15:13+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Qluster Raises €4.7 Million For Photonic Quantum Computer Design",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQXZKdjlSaXAyRGlhSDFGWjVYMVRpUkY0RHYya1hLNWIta21JTi02Y3NNYy10U0pMbldjNkFyZkFwcS15VVBCdDFWSnVGNUdnVjIwblN3WHl0ZU9XNFVuOXJqS24tSnVnTThEX0VNVUpFYW5sc0EtMlktU1JpZTA?oc=5",
+     "fecha": "2026-11-18T23:15:13+00:00",
+     "medio": "Quantum Zeitgeist"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:deandrehopkinsbackedvacachips",
    "empresa": "DeAndre Hopkins-Backed Vaca Chips",
    "sitio_web": null,
@@ -13541,6 +14003,92 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LOG51REl6TjZXWHgwUEF4Rm1LN0VIa0Y1RmE5eHgzZDI0Y2hTVXktODExQzNlc3V0bWtXeWFtRHRIaENHWWkwVW9PY0ZwNklzbzVoX0dMZzFNeUo3TXFiMks3OGI2UmFOZmRVTjlCbVJ1UnlWYkE?oc=5",
      "fecha": "2026-11-11T08:00:00+00:00",
      "medio": "Lyndy's Sports Annuals"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:egyptsconnectmoney",
+   "empresa": "Egypt's Connect Money",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 3500000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Egypt's Connect Money raises $3.5 million pre-Series A Wamda",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-27T21:16:45+00:00",
+   "fecha_evidencia": "2026-11-19T13:14:28+00:00",
+   "ultima_senal": "2026-11-19T13:14:28+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Egypt's Connect Money raises $3.5 million pre-Series A",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFWcXF0bTFtZDNpR3JMSkNPQWtXU2NOZTVMblViUUc5V3Q3b1NDeEpjNU1mUHJzWmRLNDA0aXgtcnZZaVAzY2hGd2pwMDlGODRLR3hjRDFsemthOTBqVDhmVlRSX3F0S3ZFRjdUMEhXYjdKZW03YnZ5S0g4QXdjRnNHbFZQQQ?oc=5",
+     "fecha": "2026-11-19T13:14:28+00:00",
+     "medio": "Wamda"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:promiserobotics",
+   "empresa": "Promise Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 40000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Promise Robotics levanta CAD $40M para fábricas de casas El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-28T20:01:52+00:00",
+   "fecha_evidencia": "2026-11-19T08:00:00+00:00",
+   "ultima_senal": "2026-11-19T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Promise Robotics levanta CAD $40M para fábricas de casas",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFEd24wQ2xDUTlqQUduM2FyN3hnbnEydjJZWTJKSE1lYWtwYWd4QjJVeDBBbGtVc2pxMmxrVjg5YjhCYkQ0OU5tclcxei14ZkhBcVRMVi1sakctMTdPRHo1Q0E1QkhmR2MxOUZSeGwwbE1pZTVaeGRrTFFjZUtqd0NDUEpzV2d6VkMwN21Rcw?oc=5",
+     "fecha": "2026-11-19T08:00:00+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -13984,6 +14532,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:chipstartupnuvacore",
+   "empresa": "Chip startup Nuvacore",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 200000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU ET Entrepreneur",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-01T14:14:31+00:00",
+   "ultima_senal": "2026-12-01T14:14:31+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWxUOEpORGVMYTFuYjF1SVVlSlc1V1ZJQU9Ta0NNUTlfR2I2by1fcU5VT0lkRGdRNjVnVzdMbHozZXh1X1RET3NkblJXNzlmLWxXSHZ6VC1wWjJDSGhNdGZIa0g2SGg4dnplRms2T3BvcGM5eE1tT05JeWwzRmxWcDgtNWRnT0pEYmwxM1RWME9ZWnhXd3puOXFmajJPXzIwaHlFR0JCal9XdEg0TGhlZ28xNGdLZlUwMFRZUm9YbDllVFQ5cTNucmNuRHROYjhoSldpRUdXNWlaM0dBWDVoLWpjQU9ZbHA5NG5OLVpvQ3pGdldwZlVUQtIB_gFBVV95cUxPdDZCWFdIM0VuRGJFSXhiQUc3Zi0ycHBLOWlaV0h4UmwtekF3RGVZRE5RX0xMRFlfQXdzOE1uQmtTUmRicTRNcnZyRGJaQ3k2ZmhNTmNYMXZkMmtmeXhYMDFWNERMZFQ0VlRmc0FNQWU0UG56akJfeU8yb2w5NnNIclZqU2ZRQXRiSGhyODFHSGoxcG1uWmxEQVZxcjNQVVdUX1YwemZhck55b1RSUEx5amRSQlpZb3RRTGYtcmVsRGhXMlNBekNselhUc2QxT3JQTy1NRjJPRzZ4UDhuNGxFVm5INDZ4RDl3dHlQQVlYaVpwLXBZT3RhaHhENk9KQQ?oc=5",
+     "fecha": "2026-12-01T14:14:31+00:00",
+     "medio": "ET Entrepreneur"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:icarus",
+   "empresa": "Icarus",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 25000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane” Tectonic Defense",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-11-30T14:34:04+00:00",
+   "ultima_senal": "2026-11-30T14:34:04+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0RwbHE1b3ZwTUVWN1hxeUNJT0o0OEhQRzJHOVdWRUw5Q1RPZmNuUjhzZkVkblBSbW5lUVcxN3d0Ti1lRjFrTTJVN1RndEZ0aFVRRnhReWtxeVZQVGtDZEd1cGwwZFg3RG5ZNmFTMXNlcmRfNXoyTEJPaFZXczBzQXh5TFRzWllVM0N1Z2lnWkJXQQ?oc=5",
+     "fecha": "2026-11-30T14:34:04+00:00",
+     "medio": "Tectonic Defense"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:jeeves",
    "empresa": "Jeeves",
    "sitio_web": null,
@@ -14157,15 +14791,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-02T10:52:06+00:00",
+  "actualizado": "2026-12-03T15:04:06+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 87,
+  "calificados_30d": 91,
   "prioridad_a_30d": 17,
-  "incremento_vs_baseline": 1.45,
-  "cumplimiento_meta": 14.5,
-  "total_deals": 297,
-  "total_calificados": 183,
+  "incremento_vs_baseline": 1.517,
+  "cumplimiento_meta": 15.17,
+  "total_deals": 311,
+  "total_calificados": 191,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-05-25": 1,
@@ -14178,12 +14812,12 @@
    "2026-11-02": 12,
    "2026-11-09": 15,
    "2026-11-16": 20,
-   "2026-11-23": 34,
-   "2026-11-30": 6
+   "2026-11-23": 35,
+   "2026-11-30": 13
   },
   "por_fuente": {
-   "Google News": 94,
-   "Get on Board": 76,
+   "Google News": 101,
+   "Get on Board": 77,
    "LatamList": 10,
    "Startups Latam": 10,
    "Y Combinator": 6,
@@ -14191,99 +14825,21 @@
    "Contxto": 1
   },
   "por_pais": {
-   "Chile": 76,
-   "?": 52,
+   "Chile": 78,
+   "?": 57,
    "México": 16,
    "Argentina": 15,
    "Colombia": 10,
    "Uruguay": 4,
+   "Venezuela": 3,
    "Perú": 2,
    "Guatemala": 2,
-   "Venezuela": 2,
    "Panamá": 1,
    "Costa Rica": 1,
    "Bolivia": 1,
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-02T13:18:05+00:00",
-    "fin": "2026-11-02T13:19:18+00:00",
-    "senales_crudas": 305,
-    "descartadas_prefiltro": 132,
-    "procesadas": 13,
-    "deals_nuevos": 0,
-    "calificados_nuevos": 0,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 15,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 204,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 51,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-03T13:13:06+00:00",
     "fin": "2026-11-03T13:14:28+00:00",
@@ -16542,6 +17098,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 43,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-03T15:03:13+00:00",
+    "fin": "2026-12-03T15:04:06+00:00",
+    "senales_crudas": 290,
+    "descartadas_prefiltro": 126,
+    "procesadas": 40,
+    "deals_nuevos": 14,
+    "calificados_nuevos": 8,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 13,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 195,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 44,
       "error": null
      }
     ]

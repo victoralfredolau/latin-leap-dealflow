@@ -1546,6 +1546,14 @@
     "url": "https://www.getonbrd.com/jobs/lider-tecnico-full-stack-python-angular-azure-grupo-sud-santiago",
     "fecha": "2026-10-05T18:50:13+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "GRUPO SUD está contratando: Desarrollador(a) Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
+    "fecha": "2026-12-02T21:12:05+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1559,15 +1567,15 @@
   "resumen": "GrupoSud es un grupo latinoamericano de agencias especializadas en comunicacion, creatividad, produccion y experiencias de marca, con operaciones en Chile, Colombia, Peru y Mexico.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-05T18:50:13+00:00",
-  "ultima_senal": "2026-10-05T18:50:13+00:00",
+  "ultima_senal": "2026-12-02T21:12:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 61,
+  "score": 62,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1790,6 +1798,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-42labs-santiago",
     "fecha": "2026-11-23T19:18:46+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "42Labs está contratando: Full-Stack Sr (Java, Spring Boot, Angular, Apigee), Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API)",
+    "url": "https://www.getonbrd.com/jobs/technical-lead-python-aws-api-42labs-santiago-vina-del-mar-rancagua",
+    "fecha": "2026-12-02T12:28:12+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1804,7 +1820,7 @@
   "resumen": "En 42Labs, no solo desarrollamos tecnología, construimos soluciones donde lo técnico y lo humano van de la mano, aprendemos, colaboramos y celebramos",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:50:01+00:00",
-  "ultima_senal": "2026-11-23T19:18:46+00:00",
+  "ultima_senal": "2026-12-02T12:28:12+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -2024,6 +2040,14 @@
     "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
     "fecha": "2026-11-30T18:59:24+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
+    "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
+    "fecha": "2026-12-02T23:06:51+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2038,7 +2062,7 @@
   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-  "ultima_senal": "2026-11-30T18:59:24+00:00",
+  "ultima_senal": "2026-12-02T23:06:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -4862,12 +4886,12 @@
   "ultima_senal": "2026-11-18T14:30:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -5519,12 +5543,12 @@
   "ultima_senal": "2026-11-18T15:03:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 94,
+  "score": 93,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 16.0
   },
   "prioridad": "A",
@@ -9196,12 +9220,12 @@
   "ultima_senal": "2026-11-19T00:00:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -9239,12 +9263,12 @@
   "ultima_senal": "2026-11-19T09:06:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 90,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -9378,12 +9402,12 @@
   "ultima_senal": "2026-11-18T23:15:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11581,6 +11605,14 @@
     "url": "https://www.getonbrd.com/jobs/product-designer-ai-first-mercado-usa-ingles-avanzado-witi-santiago-montevideo",
     "fecha": "2026-11-25T21:05:58+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce)",
+    "url": "https://www.getonbrd.com/jobs/ui-designer-ai-first-cross-witi-montevideo-santiago",
+    "fecha": "2026-11-30T12:47:50+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11595,7 +11627,7 @@
   "resumen": "WiTi, Tecnología para innovar.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-  "ultima_senal": "2026-11-25T21:05:58+00:00",
+  "ultima_senal": "2026-11-30T12:47:50+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -11990,12 +12022,12 @@
   "ultima_senal": "2026-11-19T13:14:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12140,12 +12172,12 @@
   "ultima_senal": "2026-11-19T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12948,5 +12980,528 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "d:agroprime.com": {
+  "key": "d:agroprime.com",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Agroprime está contratando: Desarrollador/a Full-Stack Semisenior .NET y Angular",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
+    "fecha": "2026-12-02T18:22:03+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Agroprime",
+  "sitio_web": "http://www.agroprime.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Lideres en Tecnologías de la Información para la Agricultura",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T18:22:03+00:00",
+  "ultima_senal": "2026-12-02T18:22:03+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:chipstartupnuvacore": {
+  "key": "n:chipstartupnuvacore",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWxUOEpORGVMYTFuYjF1SVVlSlc1V1ZJQU9Ta0NNUTlfR2I2by1fcU5VT0lkRGdRNjVnVzdMbHozZXh1X1RET3NkblJXNzlmLWxXSHZ6VC1wWjJDSGhNdGZIa0g2SGg4dnplRms2T3BvcGM5eE1tT05JeWwzRmxWcDgtNWRnT0pEYmwxM1RWME9ZWnhXd3puOXFmajJPXzIwaHlFR0JCal9XdEg0TGhlZ28xNGdLZlUwMFRZUm9YbDllVFQ5cTNucmNuRHROYjhoSldpRUdXNWlaM0dBWDVoLWpjQU9ZbHA5NG5OLVpvQ3pGdldwZlVUQtIB_gFBVV95cUxPdDZCWFdIM0VuRGJFSXhiQUc3Zi0ycHBLOWlaV0h4UmwtekF3RGVZRE5RX0xMRFlfQXdzOE1uQmtTUmRicTRNcnZyRGJaQ3k2ZmhNTmNYMXZkMmtmeXhYMDFWNERMZFQ0VlRmc0FNQWU0UG56akJfeU8yb2w5NnNIclZqU2ZRQXRiSGhyODFHSGoxcG1uWmxEQVZxcjNQVVdUX1YwemZhck55b1RSUEx5amRSQlpZb3RRTGYtcmVsRGhXMlNBekNselhUc2QxT3JQTy1NRjJPRzZ4UDhuNGxFVm5INDZ4RDl3dHlQQVlYaVpwLXBZT3RhaHhENk9KQQ?oc=5",
+    "fecha": "2026-12-01T14:14:31+00:00",
+    "medio": "ET Entrepreneur"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Chip startup Nuvacore",
+  "etapa": "serie-b+",
+  "monto_usd": 200000000.0,
+  "resumen": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU ET Entrepreneur",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T14:14:31+00:00",
+  "ultima_senal": "2026-12-01T14:14:31+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:saviu": {
+  "key": "n:saviu",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saviu Secures $43.6 Million Fund to Expand Startup Investments Across Francophone Africa",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlZ2Tzd1dUx2TVdjR0w2RW54M0RRcVlZcFQwSk5laGJ2bTNBTXEtVUhoSnRjdjl3bW9NVE1uMjJocW1ZMm9yZ2t2VEtRdVhUdU45OUdSSWdROVdDc2FNR2JyTW1pTThhRm1CbWNWczdxcDNOYWxlQzBZNWZiRDNRWWtUY3VUUFA3UzZCZVBmbnl6TGtSS2xNUHFOaWhEcGFmV3E1WE1ieXFSaTNMLWxBX0ZHd0hIQy1x?oc=5",
+    "fecha": "2026-11-27T18:59:39+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Saviu",
+  "etapa": "serie-b+",
+  "monto_usd": 43600000.0,
+  "tecnologia": true,
+  "resumen": "Saviu Secures $43.6 Million Fund to Expand Startup Investments Across Francophone Africa Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T18:59:39+00:00",
+  "ultima_senal": "2026-11-27T18:59:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:discoveryloop": {
+  "key": "n:discoveryloop",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Discovery Loop Raises $1.2B in Seed Funding to Develop AI for Science and Engineering",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFpLVUNnTkE2LWRYdFh6VkJsWVFQNV9UR2Vkc1MzQWZNbWlNckhPVVo1U3dWeW0xV0F6ZDg3enNhdU5JemJhQXBJaUVQVDdnTXBiN2pRZEpBOC0ycE9nd1JjYTYzMmlyeXp1cWNGNmNVM1VKZm1fZzhreTNTSU5NMTRJTzRGbTJFUEowS3piQ0J4ZEFyN2xhTkxXRkhqMzRVYzdzX3VLSktIaUU1RjdkdlFHQU1Oc0NDZGFoLThTTQ?oc=5",
+    "fecha": "2026-12-02T18:20:00+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Discovery Loop",
+  "etapa": "seed",
+  "monto_usd": 1.2,
+  "tecnologia": true,
+  "resumen": "Discovery Loop Raises $1.2B in Seed Funding to Develop AI for Science and Engineering AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T18:20:00+00:00",
+  "ultima_senal": "2026-12-02T18:20:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:jeffdean": {
+  "key": "n:jeffdean",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Jeff Dean levanta US$1.200M para su startup Discovery Loop",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUQ1V2RTRFZlS1pOTlJTZmMwbUd1MWdGTV81eFZTSlVPWGhBUXhLcWJqY09BMGlMQ3R0bHJKV0FXVlgxdlZJYnFjZHU3a0dybWRvR2Jnbjg5OHNyQzFCN0htdU9PeDdlVG15SEd0ZndhRElqQ2hLRzZ3TURyRV9HVmF3Sk94REdYS3RyWHQ5cTJES2w5?oc=5",
+    "fecha": "2026-12-02T22:48:31+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Jeff Dean",
+  "etapa": "seed",
+  "monto_usd": 1200000.0,
+  "resumen": "Jeff Dean levanta US$1.200M para su startup Discovery Loop El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T22:48:31+00:00",
+  "ultima_senal": "2026-12-02T22:48:31+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:conduce": {
+  "key": "n:conduce",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Conduce levanta US$1M para digitalizar autos en Venezuela",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFZER28wemdOdGt0TGNjOTlPS2ZCcWRaMERYVXg4LVl2NmdRUmJucDNVc2RTQ3gxb19xNGMxVzBwTjU1N1cwM0g2QTlDeW51c2xzZ3JfWjdWQmRZcG1hdC1fSlRpSDI2eEhHSlVOQnhpaDhVVndLS0QyTEh4Rk1ybXlqdEdrUFpBNE5FX0ZLbzg?oc=5",
+    "fecha": "2026-12-02T21:03:28+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Conduce",
+  "pais": "Venezuela",
+  "etapa": "seed",
+  "monto_usd": 1000000.0,
+  "tecnologia": true,
+  "resumen": "Conduce levanta US$1M para digitalizar autos en Venezuela El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T21:03:28+00:00",
+  "ultima_senal": "2026-12-02T21:03:28+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:chilespuenteos": {
+  "key": "n:chilespuenteos",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3p1dnFCZUdtODFpUndlTzJIdVRVTzBqeTN2UGFPOGIxX3Fra2s5RE9KaFhxQlZ4QWptdUdJakQ2VURmelhoXzFtdTJMeUgwUHhoY1QyYTRxalhSOEVHSGlmWHlWUVBXRmhvZ3FzVlg3QmoxUmljLUMteUN3NzVKZFV2Si0yU0VxNnFELVBLYWZ4SzJyU3p3T05pb2liTDBhUVZnTg?oc=5",
+    "fecha": "2026-12-02T14:38:21+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Chile's Puente OS",
+  "pais": "Chile",
+  "etapa": "pre-seed",
+  "monto_usd": 200000.0,
+  "resumen": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T14:38:21+00:00",
+  "ultima_senal": "2026-12-02T14:38:21+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 78,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:icarus": {
+  "key": "n:icarus",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0RwbHE1b3ZwTUVWN1hxeUNJT0o0OEhQRzJHOVdWRUw5Q1RPZmNuUjhzZkVkblBSbW5lUVcxN3d0Ti1lRjFrTTJVN1RndEZ0aFVRRnhReWtxeVZQVGtDZEd1cGwwZFg3RG5ZNmFTMXNlcmRfNXoyTEJPaFZXczBzQXh5TFRzWllVM0N1Z2lnWkJXQQ?oc=5",
+    "fecha": "2026-11-30T14:34:04+00:00",
+    "medio": "Tectonic Defense"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Icarus",
+  "etapa": "serie-b+",
+  "monto_usd": 25000000.0,
+  "resumen": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane” Tectonic Defense",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T14:34:04+00:00",
+  "ultima_senal": "2026-11-30T14:34:04+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:portugalsbloop": {
+  "key": "n:portugalsbloop",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Portugal's Bloop raises €2M crowdfunding ahead of Spain launch",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2ZGUkE4YjJ0M3hJdlpRMDNTYjRkZF9EdndlSTA0RThseURHYUxUZnVyMmNKbkN2cXhoUmhpM1hkSjUweFRQTEJfNnA0ZHVqSGVYaXMtSkprU2NxRTNQdjQ4OHpSWU56SnhiOWNnMGNwS2g2eWlEMTFGOHlCckQtRlJNaVhTQWUyVFU2NHFjQW5qREsydlNBUWJTcw?oc=5",
+    "fecha": "2026-11-20T14:33:38+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Portugal's Bloop",
+  "etapa": "desconocida",
+  "resumen": "Portugal's Bloop raises €2M crowdfunding ahead of Spain launch Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-20T14:33:38+00:00",
+  "ultima_senal": "2026-11-20T14:33:38+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:saudiadtechnitx": {
+  "key": "n:saudiadtechnitx",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saudi adtech Nitx raises $3.99M seed to bundle AI ad tools",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUlRcHBIOWVsLTJGdHduQlhzdFY0OF9ibktjU0taci1YaHlKa3lFMF9RdXV6YnpIN0hoZHI5cGpzSW1JRjFvaEVpd3RrVFkwVjYzSTAwLWtqbXd2OTZEY2wzenN6SFVlMDh4SUVGbl9sLTgwbGkzdFBzTjFvekoydzNqOThHWDFOb2hKOUZ0VGJaZFlVbmc?oc=5",
+    "fecha": "2026-11-30T14:02:07+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Saudi adtech Nitx",
+  "etapa": "seed",
+  "monto_usd": 3990000.0,
+  "tecnologia": true,
+  "resumen": "Saudi adtech Nitx raises $3.99M seed to bundle AI ad tools Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T14:02:07+00:00",
+  "ultima_senal": "2026-11-30T14:02:07+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:adflank": {
+  "key": "n:adflank",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "adflank raises €100K to automate competitor ad tracking",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWNNLWthdS1GR3Z4bGs2QUVudGV4dnNfSDVId0lyaHNLWnRfSFF6VEN5Y0JYUGVWUGlCZy03blc0cUFVTXlRNWY1OFJGTkl5ZVB1NU50Mm9iRG1EQ1VTRTlTZ0taUk1yYlZhOFlkZXZacm9CclBKaEE5Y3ZpOTRKLWVQazBHS2k0MkRxZVJ4NVNTQQ?oc=5",
+    "fecha": "2026-11-25T10:29:17+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "adflank",
+  "etapa": "desconocida",
+  "resumen": "adflank raises €100K to automate competitor ad tracking Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-25T10:29:17+00:00",
+  "ultima_senal": "2026-11-25T10:29:17+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:rialto": {
+  "key": "n:rialto",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Rialto Raises $5M Seed, Tether Backs Lemon with $14.5M",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3FjaFd2V2U3dFh6VDJ2bm5kM1RDNUtwbjRfdmRDZ3p6b0lNNURrVGxnc19VM0UxUnFCN1dHbDBZa0VkY1NBczkyb1dqd3BNTDN5RWlLNDBhTV8zdDdxbmJuYlJGd0ZQeFgxUXJhLWRUWmpEeERQREVDVldIM0E2c3I2U2JEU2FVdlRTeDZ3?oc=5",
+    "fecha": "2026-11-27T08:00:00+00:00",
+    "medio": "KuCoin"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Rialto",
+  "etapa": "seed",
+  "monto_usd": 5000000.0,
+  "resumen": "Rialto Raises $5M Seed, Tether Backs Lemon with $14.5M KuCoin",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-27T08:00:00+00:00",
+  "ultima_senal": "2026-11-27T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:dronenavigationstartup": {
+  "key": "n:dronenavigationstartup",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Drone Navigation Startup Raises €3.2M Seed Round",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHlVc19BTERmQ0NzU29HSVNyUGFZekU2eWZZSTRoQ3BVcFRrZV9vY2VWUjdRQkNHTFNmaTczVEhoVXhhNkM1ZjJ6U2JqX1JseGJLQno5QllqallVaFJZVHhiWDJ1OHF3OVdIY3QtUnZJalRFUEtjNTNnc2lnY0Jjd29tX0dWUDA4?oc=5",
+    "fecha": "2026-12-02T14:34:59+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Drone Navigation Startup",
+  "etapa": "seed",
+  "resumen": "Drone Navigation Startup Raises €3.2M Seed Round Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T14:34:59+00:00",
+  "ultima_senal": "2026-12-02T14:34:59+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:avra": {
+  "key": "n:avra",
+  "primera_vista": "2026-12-03T15:04:06+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Avra raises $6M seed round led by NXTP",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QkdoQktOSFdOT0lDYUZEaEJhd1g5dzQtVnZQOW85X01oQlVCOEFBR2ozQ2JINDdxY3FIWC1oRW12X01ZanRMZ2cxblB4cFpvMTRlME1GcmxFR2lOVHFrMEN5cXhaZFdDdWVJStIBckFVX3lxTE95S0tpOW1LVmJRckM2VlhpUzR5eXpUTDZvN1N1V3Zvb0tLVUl0T1hOOWw2X1JlX0tDRHFwYTVtOFRLN3ZRVVpiMlRqV1Fza2ZfVC1SajBNWWFUX0Itb1g4TEc3UlRvS0ItdzV2cXk0OGxNZw?oc=5",
+    "fecha": "2026-12-02T05:01:50+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Avra",
+  "etapa": "seed",
+  "monto_usd": 6000000.0,
+  "resumen": "Avra raises $6M seed round led by NXTP LatamList",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T05:01:50+00:00",
+  "ultima_senal": "2026-12-02T05:01:50+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
  }
 }
