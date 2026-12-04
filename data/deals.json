@@ -907,6 +907,14 @@
     "url": "https://www.getonbrd.com/jobs/sre-engineer-site-reliability-engineer-factor-it-bogota",
     "fecha": "2026-11-27T21:07:25+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Líder Técnico Senior (Tech Lead), Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Tech Lead Senior – Riesgo GCP, Desarrollador Back-end",
+    "url": "https://www.getonbrd.com/jobs/dba-oracle-middle-factor-it-bogota",
+    "fecha": "2026-12-03T21:21:53+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -921,7 +929,7 @@
   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-  "ultima_senal": "2026-11-27T21:07:25+00:00",
+  "ultima_senal": "2026-12-03T21:21:53+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1756,12 +1764,12 @@
   "ultima_senal": "2026-11-19T19:44:23+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 12.0
   },
   "prioridad": "B",
@@ -6794,6 +6802,14 @@
     "url": "https://www.getonbrd.com/jobs/database-administrator-junior-prontopaga-santiago",
     "fecha": "2026-11-12T21:10:30+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ProntoPaga está contratando: Automation Engineer (Híbrido 3x2, Las Condes)",
+    "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
+    "fecha": "2026-11-13T21:18:06+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -6811,7 +6827,7 @@
   "mensaje": "Hola equipo de ProntoPaga,\n\nNos alegra ver la contratación activa de ingenierías sénior en tu plataforma de pagos regionales. La velocidad de recaudación y dispersión es un problema real en el mercado hispanohablante. Nos gustaría conocer más sobre el tracción actual y planes de expansión.\n\n¿Podrían agendar una llamada?\n\nSaludos,\nLatin Leap",
   "razon": "Plataforma fintech regional con propuesta clara de valor (pagos rápidos), contratación activa de ingenieros sénior y junior indica tracción operativa y crecimiento, pero sin información sobre inversión o tracción cuantificada.",
   "fecha_evidencia": "2026-11-03T15:44:13+00:00",
-  "ultima_senal": "2026-11-12T21:10:30+00:00",
+  "ultima_senal": "2026-11-13T21:18:06+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 72,
@@ -6960,34 +6976,51 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR196Uk15RHI2bWpUa1NPaXR0R05peEpHcm44dVczOGlpVEZBLW42cF96WnNVRXNETkVSeE52MXB5WksycF9wZzZkWmtLVEJJTEpyTUgteXZfVFpRR3hrUUszX3NOa2Y0VnRtZm5CcEhNOEZYMWZ1ZzZ1dW1YZHhBZkN1QTh2aS1JSmhoRGZ3?oc=5",
     "fecha": "2026-11-04T07:21:46+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Startups Latam",
+    "tipo": "noticia",
+    "titulo": "Trii cierra una Serie A de US$9 millones liderada por L4 y completa US$17 millones en fondeo total para expandirse en América Latina",
+    "url": "https://startupslatam.com/trii-cierra-una-serie-a-de-us9-millones-liderada-por-l4-y-completa-us17-millones-en-fondeo-total-para-expandirse-en-america-latina/",
+    "fecha": "2026-12-04T12:46:55+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "trii raises $9M Series A to expand across Latin America",
+    "url": "https://latamlist.com/trii-raises-9m-series-a-to-expand-across-latin-america/",
+    "fecha": "2026-12-03T19:12:45+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 6.0,
   "motor": "llm",
-  "empresa": "Trii",
-  "pais": "Chile",
+  "empresa": "trii",
+  "pais": "Colombia",
   "sector": "Fintech",
-  "etapa": "desconocida",
+  "etapa": "serie-a",
   "tecnologia": true,
   "resumen": "Trii es una fintech de inversión que prepara incorporación de IA y criptomonedas. Operativa en Chile.",
   "mensaje": "Hola equipo de Trii, vimos que están desarrollando soluciones innovadoras en inversión con IA y cripto en Chile. En Latin Leap nos interesa apoyar fintech diferenciados en la región. ¿Estarían abiertos a conectar y conocer más de su visión?",
   "razon": "Fintech en geografía Latin Leap (Chile) con diferenciación en IA y cripto. Sin información de ronda, pero producto innovador en sector de inversión.",
   "fecha_evidencia": "2026-11-04T07:21:46+00:00",
-  "ultima_senal": "2026-11-04T07:21:46+00:00",
+  "ultima_senal": "2026-12-04T12:46:55+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 69,
+  "score": 73,
   "desglose": {
    "geografia": 25.0,
-   "etapa": 12.5,
+   "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 4.5,
+   "senal": 13.5,
    "calidad": 12.0
   },
   "prioridad": "B",
-  "en_tesis": true
+  "en_tesis": true,
+  "monto_usd": 9000000.0
  },
  "d:3it.cl": {
   "key": "d:3it.cl",
@@ -8586,12 +8619,12 @@
   "ultima_senal": "2026-11-20T07:15:50+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 94,
+  "score": 93,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 16.0
   },
   "prioridad": "A",
@@ -9319,12 +9352,12 @@
   "ultima_senal": "2026-11-20T02:48:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 85,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -9954,12 +9987,12 @@
   "ultima_senal": "2026-11-19T17:26:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -9992,12 +10025,12 @@
   "ultima_senal": "2026-11-20T08:34:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -10066,12 +10099,12 @@
   "ultima_senal": "2026-11-20T08:50:21+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10809,12 +10842,12 @@
   "ultima_senal": "2026-11-20T09:22:07+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11041,12 +11074,12 @@
   "ultima_senal": "2026-11-20T01:42:08+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11566,6 +11599,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-a-senior-de-redes-e-infraestructura-ti-ps-grupo-hunting-santiago",
     "fecha": "2026-11-27T18:47:14+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "PS GRUPO HUNTING está contratando: Ingeniero/a de Automatización",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-senior-de-automatizacion-ps-grupo-hunting-santiago-82ae",
+    "fecha": "2026-11-30T15:24:16+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11580,7 +11621,7 @@
   "resumen": "PS GRUPO HUNTING se encuentra en búsqueda activa de profesionales TI para incorporar talentos de todos los senioritys en los equipos de nuestros clientes.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-27T18:47:14+00:00",
-  "ultima_senal": "2026-11-27T18:47:14+00:00",
+  "ultima_senal": "2026-11-30T15:24:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -12618,6 +12659,14 @@
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmNsa0xsMUpqUGpOX3V2X2Q4eWVSTkR0UGRoTlVaZW1iUldLY2RKUzdraUJRWmRqb195djFyeDVvODQ2NHZ3OFhKdGhOODAybWExclVFWkdCOHN0bjlVZnp3SjBDWnB4dmpIdEk5WTE1emZHOW4yMjN3VHdjUUVwc1dnbGQtbmF4Snc?oc=5",
     "fecha": "2026-12-01T23:51:26+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Caelus Space raises $3 million",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16N0VBUGpUQkZRbjJmSFJYUG42cmJ2bXNVcFo0cFNTc0RiRUdLUV9GVjMxVHVSaU9qb2JkWVFuVlk4RHZBY3FrNjRsQlpmbXBVdzJ4Qm9GTFlTTU9vVXUtZ1Bn?oc=5",
+    "fecha": "2026-12-03T16:50:44+00:00",
+    "medio": "Coverager"
    }
   ],
   "inversionistas": [],
@@ -12631,7 +12680,7 @@
   "resumen": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI AI Insider",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-01T23:51:26+00:00",
-  "ultima_senal": "2026-12-02T09:07:52+00:00",
+  "ultima_senal": "2026-12-03T16:50:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -13106,6 +13155,14 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFpLVUNnTkE2LWRYdFh6VkJsWVFQNV9UR2Vkc1MzQWZNbWlNckhPVVo1U3dWeW0xV0F6ZDg3enNhdU5JemJhQXBJaUVQVDdnTXBiN2pRZEpBOC0ycE9nd1JjYTYzMmlyeXp1cWNGNmNVM1VKZm1fZzhreTNTSU5NMTRJTzRGbTJFUEowS3piQ0J4ZEFyN2xhTkxXRkhqMzRVYzdzX3VLSktIaUU1RjdkdlFHQU1Oc0NDZGFoLThTTQ?oc=5",
     "fecha": "2026-12-02T18:20:00+00:00",
     "medio": "AI Insider"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Discovery Loop levanta US$1.200M para IA científica",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmo0VmxxTlQ0WU54dEQ4M2lLY2FHMDZnSGpkY0x2SzdYdDVaazhsSXMyZlpGMVhpX2VGS1dWcV82OGNGa0EwXzBqX09ZNjZvYnFMLW9pb2tfNW1XWWVnWl9yYkhNVjhaMlBqQUgzanFBSjl6QWRFREh4eXZNQ09WblNhN191cVR0?oc=5",
+    "fecha": "2026-12-04T11:03:40+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -13114,12 +13171,12 @@
   "motor": "reglas",
   "empresa": "Discovery Loop",
   "etapa": "seed",
-  "monto_usd": 1.2,
+  "monto_usd": 1200000.0,
   "tecnologia": true,
   "resumen": "Discovery Loop Raises $1.2B in Seed Funding to Develop AI for Science and Engineering AI Insider",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-02T18:20:00+00:00",
-  "ultima_senal": "2026-12-02T18:20:00+00:00",
+  "ultima_senal": "2026-12-04T11:03:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -13309,12 +13366,12 @@
   "ultima_senal": "2026-11-20T14:33:38+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -13498,6 +13555,478 @@
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:abenis.cl": {
+  "key": "d:abenis.cl",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ABENIS está contratando: Líder Técnico",
+    "url": "https://www.getonbrd.com/jobs/lider-tecnico-abenis-santiago",
+    "fecha": "2026-12-04T15:10:27+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ABENIS",
+  "sitio_web": "https://www.abenis.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "+13 años de trayectoria brindando asesoría, servicios y productos especializados en Tecnologías de la Información a empresas privadas y gubernamentales.\r\nSomos especialistas en capturar el talento más sobresaliente del mundo TI .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T15:10:27+00:00",
+  "ultima_senal": "2026-12-04T15:10:27+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:merapar.com": {
+  "key": "d:merapar.com",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Merapar está contratando: Software/Cloud Engineer Datadog Lead",
+    "url": "https://www.getonbrd.com/jobs/software-cloud-engineer-datadog-lead-merapar-santiago",
+    "fecha": "2026-12-04T00:56:26+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Merapar",
+  "sitio_web": "https://www.merapar.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Merapar is a modern European based software consulting company with a lot of expertise in cloud and video and IoT platforms.  We tend to use the latest technologies in our projects and encourage our employees to keep learning ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T00:56:26+00:00",
+  "ultima_senal": "2026-12-04T00:56:26+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:justoken": {
+  "key": "n:justoken",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "JusToken raises $10M in Series A round",
+    "url": "https://latamlist.com/justoken-raises-10m-in-series-a-round/",
+    "fecha": "2026-12-03T18:14:54+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fintech argentina Justoken levanta US$10M para expandir su infraestructura de tokenización de commodities en América Latina",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONGp6UFZCWDN1cUxqRnE1TE84bFY0TnNfRGpQakxsZ1FyNF9SZEN2RGczRmVMY1dqQy1RcVpINmJsVG5HQUdLLVB4MUtDYnk5VWhIWUUtTGt4eGxtNjQ0VXI5ckNFd0V5cjRwYjJXR2lNczB4UEJHeGtCdXNXMUljUk43anItcEh6clBiVV9ER3lVYmdXcnVkZWgtaDVqbmNYTlZ6LXdfVHlsR2VfZWxiVThYNW10enhQRlM2WjBJOWpHWTZ0YmxsV2hWbHI0YlpMY0h2eXY0Ul9fZTlZdFlIbnE3U1B2djJMTzNaZnp0S3VCZw?oc=5",
+    "fecha": "2026-12-02T17:19:30+00:00",
+    "medio": "Latam Fintech Hub"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Justoken",
+  "pais": "Argentina",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "tecnologia": true,
+  "resumen": "Argentine blockchain startup JusToken raised $10M in a Series A round led by Bunge Ventures, Borderless Capital, Visa,… The post JusToken raises $10M in Series A round appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-02T17:19:30+00:00",
+  "ultima_senal": "2026-12-03T18:14:54+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 71,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 13.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:onde": {
+  "key": "n:onde",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Onde raises seed round from 500 Global",
+    "url": "https://latamlist.com/onde-raises-seed-round-from-500-global/",
+    "fecha": "2026-12-03T18:25:39+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Onde raises seed round from 500 Global",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpTUxOTGpHTEFCOFpXV2tpT0luZjJPNGNFQWxob01EYjRrUmdwMDVMbG9CN0lPWDBmS0Etd0hMUEc5Y1FxN04wVElyZVIzZHhBTVg3UmNxeXhMOHFZeWhtVDktSXo5bnVNVnhyR19YaEoyaEXSAXNBVV95cUxQaU1MTkxqR0xBQjhaV1draU9JbmYyTzRjRUFsaG9NRGI0a1JncDA1TGxvQjdJT1gwZktBLXdITFBHOWNRcTdOMFRJcmVSM2R4QU1YN1JjcXl4TDhxWXlobVQ5LUl6OW51TVZ4ckdfWGhKMmhF?oc=5",
+    "fecha": "2026-12-03T18:25:39+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Onde",
+  "pais": "Colombia",
+  "etapa": "seed",
+  "tecnologia": true,
+  "resumen": "Colombian startup Onde raised an undisclosed amount in a seed round from from 500 Global and angel investors… The post Onde raises seed round from 500 Global appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-03T18:25:39+00:00",
+  "ultima_senal": "2026-12-03T18:25:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 84,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 9.0,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:kernel": {
+  "key": "n:kernel",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5",
+    "fecha": "2026-12-04T08:23:31+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "KERNEL",
+  "etapa": "serie-b+",
+  "monto_usd": 60000000.0,
+  "tecnologia": true,
+  "resumen": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T08:23:31+00:00",
+  "ultima_senal": "2026-12-04T08:23:31+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:healthfriend": {
+  "key": "n:healthfriend",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "HealthFriend raises pre-seed funding round to make preventive healthcare more accessible to Africans",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV01OVHhHS2JnZmVJMXlXVDJycFFoaEhzdHdxZC1UcjBVM0dYcmFsNUV6RGttZ0VVV09PX0dYVTh0b2YyU3R6UzVyaDZ6MlpEdG1PZjlBRzZmT3dpUEpRc3VTc2lUZ2JEM3dxaUFaN0RFc3d3Q1U0MkpCZXQtZ0d5RzhDc3E3LU12NmhUdjhUdlRWWXluZTRjYlpVdUVJYV9xQlVGbmNhNGdWZEdVcWJIN1ZvMldzZ1oySFByUWlpTFBERkxvZmJ1RWh3andJcDg?oc=5",
+    "fecha": "2026-12-04T10:49:15+00:00",
+    "medio": "TechCabal"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "HealthFriend",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "HealthFriend raises pre-seed funding round to make preventive healthcare more accessible to Africans TechCabal",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T10:49:15+00:00",
+  "ultima_senal": "2026-12-04T10:49:15+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:flymedia": {
+  "key": "n:flymedia",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fly Media raises $10 million seed round to expand AI animation business into the U.S.",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3V0VOcU5WZ2lab0QtdkFYZDFSUXBSd08yeXhrSERxRWVkbFM1cXRzdFFmaGFVY0M4R3hQUk9MbC1YbXJLTnhlbjBadHZRbjNDTVZfdUJtVk9DUTlXeEZFZkkwRUo1NU1HRXRfZTNIQVJDeVRfWWFyOWsydk1kTzBWTlZlMGtiQTlSamRITXdSa2JEQ3U4RA?oc=5",
+    "fecha": "2026-12-03T16:56:45+00:00",
+    "medio": "Traders Union"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Fly Media",
+  "etapa": "seed",
+  "monto_usd": 10000000.0,
+  "tecnologia": true,
+  "resumen": "Fly Media raises $10 million seed round to expand AI animation business into the U.S. Traders Union",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-03T16:56:45+00:00",
+  "ultima_senal": "2026-12-03T16:56:45+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:valternative": {
+  "key": "n:valternative",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Valternative raises $42m to deploy 6,000 electric vehicles in South Africa",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BbmRwZ1NGS1RKb04tTG4zbU9fYncxbUlsT202cmV6N3lXdGRSX29VVWM1LUh2cDRUZUxXLWVXemF2UGFrZTNGNk5qMHhIT3pJUTNvSDhLU21Uci1Ed3RwZkhqM0gwQQ?oc=5",
+    "fecha": "2026-12-04T07:00:00+00:00",
+    "medio": "Techpoint Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Valternative",
+  "etapa": "serie-b+",
+  "monto_usd": 42000000.0,
+  "tecnologia": true,
+  "resumen": "Valternative raises $42m to deploy 6,000 electric vehicles in South Africa Techpoint Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T07:00:00+00:00",
+  "ultima_senal": "2026-12-04T07:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:11companies": {
+  "key": "n:11companies",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEtnU0Jidmd0N3lYOVJQUWdYS1NrdWZOT01yOEN2Yjk3QnF5QVdsdUEtNlRZdDVKWVJIcjYtb2IwbTFUVWNMZE00cm02T3dNaUVLbGhhX0ZSUDlOMUdzTG0wem95a1NpbFNQdURFbjFLb01rWG5sV21FMEJ1ZGhZYjRnUEZWcldxTkRFLVBhM1J6ZGk1TUduaktQVQ?oc=5",
+    "fecha": "2026-12-03T12:00:32+00:00",
+    "medio": "Crunchbase News"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "11 Companies",
+  "etapa": "seed",
+  "monto_usd": 50.0,
+  "resumen": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding Crunchbase News",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-03T12:00:32+00:00",
+  "ultima_senal": "2026-12-03T12:00:32+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:astrobase": {
+  "key": "n:astrobase",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Astrobase Raises $75M to Develop Reusable Rockets for Orbital Launch",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQdIBb0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQQ?oc=5",
+    "fecha": "2026-11-30T17:51:18+00:00",
+    "medio": "Ventureburn"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Astrobase",
+  "etapa": "serie-b+",
+  "monto_usd": 75000000.0,
+  "resumen": "Astrobase Raises $75M to Develop Reusable Rockets for Orbital Launch Ventureburn",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-11-30T17:51:18+00:00",
+  "ultima_senal": "2026-11-30T17:51:18+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:ora": {
+  "key": "n:ora",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Ora levanta US$75M para adaptar la web a agentes de IA",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUotdDAtSUhmSXNSRC1BRDRmeER1QVh2aUE0eGRUR0FialNuTExGUmJaXzc2YlNtMmhzTVlkTkNhdWRhN2FYbkFHb2ptR183Unc1R3Rjai1qMmNuRFNqWEh6RjF0S3l6bDU0YzNiWFpZdmhHLTVpeTd4cGp1YVJIYl9SZ3AtcXNhWEZ2MA?oc=5",
+    "fecha": "2026-12-04T01:51:39+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Ora",
+  "etapa": "serie-b+",
+  "monto_usd": 75000000.0,
+  "tecnologia": true,
+  "resumen": "Ora levanta US$75M para adaptar la web a agentes de IA El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T01:51:39+00:00",
+  "ultima_senal": "2026-12-04T01:51:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:khal": {
+  "key": "n:khal",
+  "primera_vista": "2026-12-04T20:50:39+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Khal raises $1.8M seed round to expand AI agents for call centers",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDVVeDAwNHBLSEZIUHFIRzFwMkhfR19XXzRwajhlRFVKQ2NZcS1NLVFkcnV2eTZhei1PTHVTZnFYamx4bU5uVUNwREZtSncweFFRblR1aXZsRWZUM1ZJY2VQM0dLdlFUSGxhNzVvcFFsMVAzV0ZNS2ZTSDNPUXZWU0NmYzlFZWdlRTFHTnRzTETSAZYBQVVfeXFMTmZBQ0RZVG5maHlPcUpYaHFXZ2tIZmgxWXFSUTNRMUlQb1FxTndZbXRxMXZVMzVhVzV5OUR2NjBuVWVQczluZUJXN0tqalZsOGpqOWp0LVh2M3ZOVUF1N1FYYmxRZ0lfSERHNkNiazVFRzJoQkR6MkVYLXRFTXRQa18tZmxzMUZEbkpteURtVnBCTXhfUkx3?oc=5",
+    "fecha": "2026-12-03T17:28:48+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Khal",
+  "etapa": "seed",
+  "monto_usd": 1800000.0,
+  "tecnologia": true,
+  "resumen": "Khal raises $1.8M seed round to expand AI agents for call centers LatamList",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-03T17:28:48+00:00",
+  "ultima_senal": "2026-12-03T17:28:48+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },
