@@ -9746,12 +9746,12 @@
   "ultima_senal": "2026-11-21T11:21:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12870,12 +12870,12 @@
   "ultima_senal": "2026-11-21T00:52:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -13658,13 +13658,21 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONGp6UFZCWDN1cUxqRnE1TE84bFY0TnNfRGpQakxsZ1FyNF9SZEN2RGczRmVMY1dqQy1RcVpINmJsVG5HQUdLLVB4MUtDYnk5VWhIWUUtTGt4eGxtNjQ0VXI5ckNFd0V5cjRwYjJXR2lNczB4UEJHeGtCdXNXMUljUk43anItcEh6clBiVV9ER3lVYmdXcnVkZWgtaDVqbmNYTlZ6LXdfVHlsR2VfZWxiVThYNW10enhQRlM2WjBJOWpHWTZ0YmxsV2hWbHI0YlpMY0h2eXY0Ul9fZTlZdFlIbnE3U1B2djJMTzNaZnp0S3VCZw?oc=5",
     "fecha": "2026-12-02T17:19:30+00:00",
     "medio": "Latam Fintech Hub"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "JusToken Raises $10 Million as Crypto Startups Secure Fresh Funding",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PUGVqbkplLUdLdTZzbnFHOVFYVWxBRU5IRjVUeVZJOVB4bU9WQkZJN2ZLeEFmeWlVd1ZCRUxBVFZKTXdiQkZTcVJKSF9FQ1Y4SXRLR3dZMjg?oc=5",
+    "fecha": "2026-12-05T07:24:56+00:00",
+    "medio": "www.tokenpost.com"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "Justoken",
+  "empresa": "JusToken",
   "pais": "Argentina",
   "etapa": "serie-a",
   "monto_usd": 10000000.0,
@@ -13672,7 +13680,7 @@
   "resumen": "Argentine blockchain startup JusToken raised $10M in a Series A round led by Bunge Ventures, Borderless Capital, Visa,… The post JusToken raises $10M in Series A round appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-02T17:19:30+00:00",
-  "ultima_senal": "2026-12-03T18:14:54+00:00",
+  "ultima_senal": "2026-12-05T07:24:56+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 71,
@@ -14031,6 +14039,158 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:petual": {
+  "key": "n:petual",
+  "primera_vista": "2026-12-05T20:29:11+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup Petual raises $25 million for its AI tools that aim to lighten the burden of Sarbanes-Oxley compliance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGhFTTdCc3pIQkVqMjlnQzlTenN0Y2NrSFNROEFfbjBlaGNtQ3hHUUtIR2E3M2ttbE41cndlMm1yUm1lOXhRZHk3ZVFYdGZwdTVCNmtDalUxSkRVSy1ldTZxLXpiRURERFhHZy0yOU1tMmhKaHhyMkV0NU5kbFhKNzduM2dXQUVfM1prdUowYjZtaXZxWEZ1eXlwZXVWcFR0?oc=5",
+    "fecha": "2026-12-01T14:30:00+00:00",
+    "medio": "Fortune"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Petual",
+  "etapa": "serie-b+",
+  "monto_usd": 25000000.0,
+  "tecnologia": true,
+  "resumen": "Startup Petual raises $25 million for its AI tools that aim to lighten the burden of Sarbanes-Oxley compliance Fortune",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T14:30:00+00:00",
+  "ultima_senal": "2026-12-01T14:30:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:blunetic": {
+  "key": "n:blunetic",
+  "primera_vista": "2026-12-05T20:29:11+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Blunetic Raises £585k from Haatch to Give Every UK Small Business its Own AI Team",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcEFGbkpRYTlQOUhqei0xdTBpc3lsbzhTTldKRXVia0NFRG1QNmpuUE5JR0wtVFp5NU5VeVo2WjVnMnpiQmNsU3FhNXE5c2xRLWt0SEpVSHBHM2VYSWxXemcxTm5POUEwMUpGaE5halNvUnJFbmV5YmkxSjBzZ3h5OFA2YlM2c3JMOTJKTXRWbjNEaXJiaXVLczZPdWg4V2c?oc=5",
+    "fecha": "2026-12-04T16:45:00+00:00",
+    "medio": "Yahoo Finance"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Blunetic",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Blunetic Raises £585k from Haatch to Give Every UK Small Business its Own AI Team Yahoo Finance",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T16:45:00+00:00",
+  "ultima_senal": "2026-12-04T16:45:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:biotech": {
+  "key": "n:biotech",
+  "primera_vista": "2026-12-05T20:29:11+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Biotech levanta US$45.000M en 2026, máximo en 4 años",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHRrM3JjWlZ6dUxzN2NiTm42Z2M2VzZQd2VMWGk1anNYbU4ycVNjQ2hYOHpXYTNMbzRXM0pMR3BuRDU0OXdfNTVVaXpLZno0dEN1OWtBRHNCXzhKb0JwZTlfVElRSHd4UEZOM3RDN25BekJiNGtGZmNCV3JmMEo2V1FaQm5LRzV4?oc=5",
+    "fecha": "2026-12-04T22:39:40+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Biotech",
+  "etapa": "serie-b+",
+  "monto_usd": 45000000.0,
+  "tecnologia": true,
+  "resumen": "Biotech levanta US$45.000M en 2026, máximo en 4 años El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T22:39:40+00:00",
+  "ultima_senal": "2026-12-04T22:39:40+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:batera": {
+  "key": "n:batera",
+  "primera_vista": "2026-12-05T20:29:11+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Batera raises $1.1M seed to scale AI-run battery storage in Chile",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5",
+    "fecha": "2026-12-05T17:55:55+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Batera",
+  "pais": "Chile",
+  "etapa": "seed",
+  "monto_usd": 1100000.0,
+  "tecnologia": true,
+  "resumen": "Batera raises $1.1M seed to scale AI-run battery storage in Chile Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-05T17:55:55+00:00",
+  "ultima_senal": "2026-12-05T17:55:55+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
   "en_tesis": true
  }
 }
