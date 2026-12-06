@@ -1,109 +1,6 @@
 {
  "deals": [
   {
-   "key": "n:vuun",
-   "empresa": "Vuun",
-   "sitio_web": null,
-   "pais": "Colombia",
-   "ciudad": null,
-   "sector": "PropTech",
-   "etapa": "pre-seed",
-   "monto_usd": 525000.0,
-   "inversionistas": [
-    "500 Global",
-    "500 Global, Reach",
-    "500 Global, Reach, ADN"
-   ],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 8.0,
-   "resumen": "PropTech colombiana que acaba de levantar USD 525.000 en ronda pre-seed para escalar su solución digital inmobiliaria.",
-   "razon": "Ronda pre-seed concreta ($525k USD) en proptech, sector con demanda clara en LATAM; ya levantó capital muestra viabilidad.",
-   "mensaje": "Excelente noticia sobre la ronda pre-seed de Vuun. Desde Latin Leap estamos muy interesados en proptech en Colombia. Nos encantaría conectar con ustedes para conocer el traction que han logrado y explorar cómo podemos acompañar el siguiente tramo de crecimiento.",
-   "score": 94,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 16.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-15T13:03:01+00:00",
-   "fecha_evidencia": "2026-11-14T21:21:50+00:00",
-   "ultima_senal": "2026-11-22T05:51:25+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSURLaFlBcG5GazJmdk44LUZFNk5hdFplaUl6a1hVQmtpb3RMUXJnUXg0cjVNVXJvSkxEemhqSFd0NjR6SmxYNkdEMUo1SG01RnhzOVFKWU9TZFNkbTJmNHB6dkQxYnQyMnBXa2ozMkZsWlE4aTkyZm9MRVdmXzBmVE1YR2Z0Y2tfV1E?oc=5",
-     "fecha": "2026-11-14T21:21:50+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Startups Latam",
-     "tipo": "noticia",
-     "titulo": "Vuun cierra ronda pre-seed de US$525.000 con 500 Global, Reach y ADN para expandirse a México y Perú",
-     "url": "https://startupslatam.com/vuun-cierra-ronda-pre-seed-de-us525-000-con-500-global-reach-y-adn-para-expandirse-a-mexico-y-peru/",
-     "fecha": "2026-11-16T15:40:33+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Vuun raises $525K pre-seed round led by 500 Global",
-     "url": "https://latamlist.com/vuun-raises-525k-pre-seed-round-led-by-500-global/",
-     "fecha": "2026-11-17T18:51:35+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun raises $525K pre-seed round led by 500 Global",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94T2I1RjMyUlAtWkpGVHBwS3B6SVdBUUN2NEZQZ3JvTHZTelQwVzJualRsekd6cDQwQWlBdVV0Mk5sdHMxQXJ5Wlk5ZWxCOXZmZFdDNTlUaEx3bHVNOTg2U3BzQVlVVDRzWXNmN2kzLVVOaWFzVkQtd1NubkfSAYIBQVVfeXFMUFJ3ZUU1Ny1wWWtRbUw0V3BrQUkzb1dONUI4MmdNMl8tS3ZDdmIzWnljQkRHNmJsR0p0V004VjBHanhhaGdfeURreGtFZ0Mzc2tVcjNqdWxkOW5yNmdEdUZab0JDV2FMd3F1S24xdzBFSzBqMFZrRm5IbjhqUzJaNjlaUQ?oc=5",
-     "fecha": "2026-11-17T18:55:08+00:00",
-     "medio": "LatamList"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun, startup fundada por un paisa, levanta US$525.000 para expandirse en México y Perú",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZE50VUh6V2tyaFBQVEE5RG5xalZuc2hlY1NpNU05TEhSLVFSUVlJdFhSaUEyLWx2ZEp6S3FWQ3FScTl6MUxZblkxUDJXbjZoZ0hjSjQ5TFEyWjFSRldnS3BXN2E4NnBMQ1hPRHh2ckZkLXpnVE02VVVzY1lFWjFmNnM0M0FNQU0zbU42QkNVdkR4LTNJajhveE1EM3hKVlVZMkZVQ2dNTkttVi1jaXlZRA?oc=5",
-     "fecha": "2026-11-21T00:01:04+00:00",
-     "medio": "El Colombiano"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun, proptech colombiana, levanta US$525.000 y va a México",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWi0zdzRFYTFHdmM3OG03Smc2cFUxbEh5ak05TGtBMU5KVlpKUzZTZ3Y5anY2eGZRcTMtZEszMUpZNFR5UWZmUzV2XzR6RmpmcmtSeC1SdkdpWkdOSk5QU2ZJLXVtR0F2b3Z5TjZfSzlKT0tjNHl5QmlBX2V5OUVtNFdhbmhTTnRYSlFGbzJwc2s?oc=5",
-     "fecha": "2026-11-21T03:03:33+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun, proptech colombiana, levanta US$525.000 en pre-seed",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXZUU01YRkZlTnZJTl8wYUFnNHZuM25kLXJuWUw0Wi1NNURubGlOQ2VYZHNnRkdYV2M5T2k3cXZ0aG1GRng4MGdHcWM1Zk5uVmg4eE9RUDlnUnJnX1RlMlJEdU5SOWRZano1Z3pUUzhCbnE5MTNrOUF6MGR2V1k5QlNzSmdqYzQyU05oZjFB?oc=5",
-     "fecha": "2026-11-22T05:51:25+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0xEM0tabXB3bjFnWkpPWDZQeWhaWGdLdW9uTlotOVY1QlFURDR5YmhmY1JjNnphdnZkcjBVRFFXVV83NGZWdGZvR2NPTXFVSFNaWnhPaHRka1c4UkdiUXp3UzVTRmllcGViLTVlR2MwbkpLazMtZ2tqcmdRN3NJMWFBZkF5OGczTTFYcQ?oc=5",
-     "fecha": "2026-11-21T01:18:27+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "llm"
-  },
-  {
    "key": "n:peso",
    "empresa": "Peso",
    "sitio_web": null,
@@ -406,6 +303,109 @@
      "titulo": "Celes, IA de inventarios para retail, levanta US$5M",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGZvVnhVTHMyQXpmelVMa2hEZkw3THFvT3ZrTkhRZzY4Vkl1eENocWpPTlBEOEhGbTZtSW9TV0JpcU1GeEV1Z29xcHRfeE5XLXI0RGpQUEdZOE84WGxRME9aSlNERjlWU0pHN2E2YmVlQnFqM0NmRVJmQXA5c1FUQ1kyZHlSQQ?oc=5",
      "fecha": "2026-11-18T15:03:39+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "n:vuun",
+   "empresa": "Vuun",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": "PropTech",
+   "etapa": "pre-seed",
+   "monto_usd": 525000.0,
+   "inversionistas": [
+    "500 Global",
+    "500 Global, Reach",
+    "500 Global, Reach, ADN"
+   ],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 8.0,
+   "resumen": "PropTech colombiana que acaba de levantar USD 525.000 en ronda pre-seed para escalar su solución digital inmobiliaria.",
+   "razon": "Ronda pre-seed concreta ($525k USD) en proptech, sector con demanda clara en LATAM; ya levantó capital muestra viabilidad.",
+   "mensaje": "Excelente noticia sobre la ronda pre-seed de Vuun. Desde Latin Leap estamos muy interesados en proptech en Colombia. Nos encantaría conectar con ustedes para conocer el traction que han logrado y explorar cómo podemos acompañar el siguiente tramo de crecimiento.",
+   "score": 93,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 12.0,
+    "calidad": 16.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-15T13:03:01+00:00",
+   "fecha_evidencia": "2026-11-14T21:21:50+00:00",
+   "ultima_senal": "2026-11-22T05:51:25+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSURLaFlBcG5GazJmdk44LUZFNk5hdFplaUl6a1hVQmtpb3RMUXJnUXg0cjVNVXJvSkxEemhqSFd0NjR6SmxYNkdEMUo1SG01RnhzOVFKWU9TZFNkbTJmNHB6dkQxYnQyMnBXa2ozMkZsWlE4aTkyZm9MRVdmXzBmVE1YR2Z0Y2tfV1E?oc=5",
+     "fecha": "2026-11-14T21:21:50+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Startups Latam",
+     "tipo": "noticia",
+     "titulo": "Vuun cierra ronda pre-seed de US$525.000 con 500 Global, Reach y ADN para expandirse a México y Perú",
+     "url": "https://startupslatam.com/vuun-cierra-ronda-pre-seed-de-us525-000-con-500-global-reach-y-adn-para-expandirse-a-mexico-y-peru/",
+     "fecha": "2026-11-16T15:40:33+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Vuun raises $525K pre-seed round led by 500 Global",
+     "url": "https://latamlist.com/vuun-raises-525k-pre-seed-round-led-by-500-global/",
+     "fecha": "2026-11-17T18:51:35+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun raises $525K pre-seed round led by 500 Global",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94T2I1RjMyUlAtWkpGVHBwS3B6SVdBUUN2NEZQZ3JvTHZTelQwVzJualRsekd6cDQwQWlBdVV0Mk5sdHMxQXJ5Wlk5ZWxCOXZmZFdDNTlUaEx3bHVNOTg2U3BzQVlVVDRzWXNmN2kzLVVOaWFzVkQtd1NubkfSAYIBQVVfeXFMUFJ3ZUU1Ny1wWWtRbUw0V3BrQUkzb1dONUI4MmdNMl8tS3ZDdmIzWnljQkRHNmJsR0p0V004VjBHanhhaGdfeURreGtFZ0Mzc2tVcjNqdWxkOW5yNmdEdUZab0JDV2FMd3F1S24xdzBFSzBqMFZrRm5IbjhqUzJaNjlaUQ?oc=5",
+     "fecha": "2026-11-17T18:55:08+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, startup fundada por un paisa, levanta US$525.000 para expandirse en México y Perú",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZE50VUh6V2tyaFBQVEE5RG5xalZuc2hlY1NpNU05TEhSLVFSUVlJdFhSaUEyLWx2ZEp6S3FWQ3FScTl6MUxZblkxUDJXbjZoZ0hjSjQ5TFEyWjFSRldnS3BXN2E4NnBMQ1hPRHh2ckZkLXpnVE02VVVzY1lFWjFmNnM0M0FNQU0zbU42QkNVdkR4LTNJajhveE1EM3hKVlVZMkZVQ2dNTkttVi1jaXlZRA?oc=5",
+     "fecha": "2026-11-21T00:01:04+00:00",
+     "medio": "El Colombiano"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 y va a México",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWi0zdzRFYTFHdmM3OG03Smc2cFUxbEh5ak05TGtBMU5KVlpKUzZTZ3Y5anY2eGZRcTMtZEszMUpZNFR5UWZmUzV2XzR6RmpmcmtSeC1SdkdpWkdOSk5QU2ZJLXVtR0F2b3Z5TjZfSzlKT0tjNHl5QmlBX2V5OUVtNFdhbmhTTnRYSlFGbzJwc2s?oc=5",
+     "fecha": "2026-11-21T03:03:33+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 en pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXZUU01YRkZlTnZJTl8wYUFnNHZuM25kLXJuWUw0Wi1NNURubGlOQ2VYZHNnRkdYV2M5T2k3cXZ0aG1GRng4MGdHcWM1Zk5uVmg4eE9RUDlnUnJnX1RlMlJEdU5SOWRZano1Z3pUUzhCbnE5MTNrOUF6MGR2V1k5QlNzSmdqYzQyU05oZjFB?oc=5",
+     "fecha": "2026-11-22T05:51:25+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vuun, proptech colombiana, levanta US$525.000 pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0xEM0tabXB3bjFnWkpPWDZQeWhaWGdLdW9uTlotOVY1QlFURDR5YmhmY1JjNnphdnZkcjBVRFFXVV83NGZWdGZvR2NPTXFVSFNaWnhPaHRka1c4UkdiUXp3UzVTRmllcGViLTVlR2MwbkpLazMtZ2tqcmdRN3NJMWFBZkF5OGczTTFYcQ?oc=5",
+     "fecha": "2026-11-21T01:18:27+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -2511,7 +2511,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-04T20:50:39+00:00",
    "fecha_evidencia": "2026-12-03T18:25:39+00:00",
-   "ultima_senal": "2026-12-03T18:25:39+00:00",
+   "ultima_senal": "2026-12-04T01:13:42+00:00",
    "senales": [
     {
      "fuente": "LatamList",
@@ -2527,6 +2527,14 @@
      "titulo": "Onde raises seed round from 500 Global",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpTUxOTGpHTEFCOFpXV2tpT0luZjJPNGNFQWxob01EYjRrUmdwMDVMbG9CN0lPWDBmS0Etd0hMUEc5Y1FxN04wVElyZVIzZHhBTVg3UmNxeXhMOHFZeWhtVDktSXo5bnVNVnhyR19YaEoyaEXSAXNBVV95cUxQaU1MTkxqR0xBQjhaV1draU9JbmYyTzRjRUFsaG9NRGI0a1JncDA1TGxvQjdJT1gwZktBLXdITFBHOWNRcTdOMFRJcmVSM2R4QU1YN1JjcXl4TDhxWXlobVQ5LUl6OW51TVZ4ckdfWGhKMmhF?oc=5",
      "fecha": "2026-12-03T18:25:39+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Onde raises seed round from 500 Global",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sT2gzTlZlS2VrQjBVU05EWi1sdzRLdHVqcWJvMWZpdnZjYnJMeUxUWDdtTXJpRXlkSzFLNld4bldScFprOV9OLTAxb0swRThvSkRHaEdiT1dyNTBMbW5aTnVmUTR0c09CMFk4czlR0gFzQVVfeXFMUGlNTE5MakdMQUI4WldXa2lPSW5mMk80Y0VBbGhvTURiNGtSZ3AwNUxsb0I3SU9YMGZLQS13SExQRzljUXE3TjBUSXJlUjNkeEFNWDdSY3F5eEw4cVl5aG1UOS1JejludU1WeHJHX1hoSjJoRQ?oc=5",
+     "fecha": "2026-12-04T01:13:42+00:00",
      "medio": "LatamList"
     }
    ],
@@ -5168,6 +5176,49 @@
      "titulo": "Merapar está contratando: Software/Cloud Engineer Datadog Lead",
      "url": "https://www.getonbrd.com/jobs/software-cloud-engineer-datadog-lead-merapar-santiago",
      "fecha": "2026-12-04T00:56:26+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:tailormind.io",
+   "empresa": "Tailormind",
+   "sitio_web": "https://tailormind.io",
+   "pais": "Perú",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Startup peruana de productos con IA. Los agentes escriben el código; tú decides qué se construye, revisas y despliegas. Remoto solo Perú, proceso de 2 semanas.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-06T20:31:09+00:00",
+   "fecha_evidencia": "2026-12-04T02:53:15+00:00",
+   "ultima_senal": "2026-12-04T02:53:15+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Tailormind está contratando: Desarrollador Full-Stack Senior",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-tailormind-remote",
+     "fecha": "2026-12-04T02:53:15+00:00",
      "medio": null
     }
    ],
@@ -8577,6 +8628,49 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV01OVHhHS2JnZmVJMXlXVDJycFFoaEhzdHdxZC1UcjBVM0dYcmFsNUV6RGttZ0VVV09PX0dYVTh0b2YyU3R6UzVyaDZ6MlpEdG1PZjlBRzZmT3dpUEpRc3VTc2lUZ2JEM3dxaUFaN0RFc3d3Q1U0MkpCZXQtZ0d5RzhDc3E3LU12NmhUdjhUdlRWWXluZTRjYlpVdUVJYV9xQlVGbmNhNGdWZEdVcWJIN1ZvMldzZ1oySFByUWlpTFBERkxvZmJ1RWh3andJcDg?oc=5",
      "fecha": "2026-12-04T10:49:15+00:00",
      "medio": "TechCabal"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:animesoftwarestartuptooniq",
+   "empresa": "Anime software startup TOONIQ",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Anime software startup TOONIQ raises pre-seed from East Ventures Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-06T20:31:09+00:00",
+   "fecha_evidencia": "2026-12-04T03:31:13+00:00",
+   "ultima_senal": "2026-12-04T03:31:13+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Anime software startup TOONIQ raises pre-seed from East Ventures",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGRQSXNnakR1UTMxcnMwWVFhX2c2ZDZmZEdOWnQtTWp4cDJEZ25GNFdFVjJGTmtFajVydDJBNVVtZlVlQmFsWHRNWDBJbDJ2SHQ0YzJHODdsVEl5SVBUcmJoTVN4OHduS0d6VW4tQXE1LWt2c2g4ZzNWX1B4Q1U0R1R1SjBrUVRMaGxzNXFQRVhQZkFMcUJITVYxeFZfd2M?oc=5",
+     "fecha": "2026-12-04T03:31:13+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -13134,49 +13228,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:xlue",
-   "empresa": "Xlue",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 35000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Xlue levanta US$35M para su IA que predice riesgo de cáncer El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-23T13:32:34+00:00",
-   "fecha_evidencia": "2026-11-22T18:33:29+00:00",
-   "ultima_senal": "2026-11-22T18:33:29+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Xlue levanta US$35M para su IA que predice riesgo de cáncer",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdE1vdWpndmZXeXR1dU9Bc3FTUGFLMTE3RUNKYzYzTjFZblkwbEZnXzV4VHdVWVZ4WXBsUkp1dzB5RFhZZ0hmZGlFVXhSTTNXVGpwQVkxN0tZN1h4NkFMWTdnOHVScW5tNERLUFZxUlpXQ3FlMFpTTzZNbHJldHBXZldoSUxRNjdBZjZ6VEp1eUhkY2M?oc=5",
-     "fecha": "2026-11-22T18:33:29+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:britishukrainianstartup",
    "empresa": "British-Ukrainian startup",
    "sitio_web": null,
@@ -14467,6 +14518,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:xlue",
+   "empresa": "Xlue",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 35000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Xlue levanta US$35M para su IA que predice riesgo de cáncer El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-23T13:32:34+00:00",
+   "fecha_evidencia": "2026-11-22T18:33:29+00:00",
+   "ultima_senal": "2026-11-22T18:33:29+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Xlue levanta US$35M para su IA que predice riesgo de cáncer",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdE1vdWpndmZXeXR1dU9Bc3FTUGFLMTE3RUNKYzYzTjFZblkwbEZnXzV4VHdVWVZ4WXBsUkp1dzB5RFhZZ0hmZGlFVXhSTTNXVGpwQVkxN0tZN1h4NkFMWTdnOHVScW5tNERLUFZxUlpXQ3FlMFpTTzZNbHJldHBXZldoSUxRNjdBZjZ6VEp1eUhkY2M?oc=5",
+     "fecha": "2026-11-22T18:33:29+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:genesis",
    "empresa": "Genesis AI",
    "sitio_web": null,
@@ -15559,15 +15653,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-05T20:29:11+00:00",
+  "actualizado": "2026-12-06T20:31:09+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
   "calificados_30d": 94,
   "prioridad_a_30d": 19,
   "incremento_vs_baseline": 1.567,
   "cumplimiento_meta": 15.67,
-  "total_deals": 327,
-  "total_calificados": 200,
+  "total_deals": 329,
+  "total_calificados": 202,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-05-25": 1,
@@ -15581,11 +15675,11 @@
    "2026-11-09": 15,
    "2026-11-16": 20,
    "2026-11-23": 35,
-   "2026-11-30": 22
+   "2026-11-30": 24
   },
   "por_fuente": {
-   "Google News": 108,
-   "Get on Board": 79,
+   "Google News": 109,
+   "Get on Board": 80,
    "LatamList": 13,
    "Startups Latam": 11,
    "Y Combinator": 6,
@@ -15594,13 +15688,13 @@
   },
   "por_pais": {
    "Chile": 80,
-   "?": 61,
+   "?": 62,
    "Argentina": 16,
    "México": 16,
    "Colombia": 12,
    "Uruguay": 4,
+   "Perú": 3,
    "Venezuela": 3,
-   "Perú": 2,
    "Guatemala": 2,
    "Panamá": 1,
    "Costa Rica": 1,
@@ -15608,84 +15702,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-05T13:21:22+00:00",
-    "fin": "2026-11-05T13:22:50+00:00",
-    "senales_crudas": 263,
-    "descartadas_prefiltro": 112,
-    "procesadas": 20,
-    "deals_nuevos": 2,
-    "calificados_nuevos": 2,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 17,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 163,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 1,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 47,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-06T13:14:35+00:00",
     "fin": "2026-11-06T13:15:53+00:00",
@@ -17944,6 +17960,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 42,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-06T20:30:18+00:00",
+    "fin": "2026-12-06T20:31:09+00:00",
+    "senales_crudas": 253,
+    "descartadas_prefiltro": 121,
+    "procesadas": 6,
+    "deals_nuevos": 2,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 11,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 160,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 43,
       "error": null
      }
     ]

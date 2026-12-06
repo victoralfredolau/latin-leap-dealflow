@@ -8428,12 +8428,12 @@
   "ultima_senal": "2026-11-22T05:51:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 94,
+  "score": 93,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 16.0
   },
   "prioridad": "A",
@@ -9654,12 +9654,12 @@
   "ultima_senal": "2026-11-22T18:33:29+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13713,6 +13713,14 @@
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpTUxOTGpHTEFCOFpXV2tpT0luZjJPNGNFQWxob01EYjRrUmdwMDVMbG9CN0lPWDBmS0Etd0hMUEc5Y1FxN04wVElyZVIzZHhBTVg3UmNxeXhMOHFZeWhtVDktSXo5bnVNVnhyR19YaEoyaEXSAXNBVV95cUxQaU1MTkxqR0xBQjhaV1draU9JbmYyTzRjRUFsaG9NRGI0a1JncDA1TGxvQjdJT1gwZktBLXdITFBHOWNRcTdOMFRJcmVSM2R4QU1YN1JjcXl4TDhxWXlobVQ5LUl6OW51TVZ4ckdfWGhKMmhF?oc=5",
     "fecha": "2026-12-03T18:25:39+00:00",
     "medio": "LatamList"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Onde raises seed round from 500 Global",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sT2gzTlZlS2VrQjBVU05EWi1sdzRLdHVqcWJvMWZpdnZjYnJMeUxUWDdtTXJpRXlkSzFLNld4bldScFprOV9OLTAxb0swRThvSkRHaEdiT1dyNTBMbW5aTnVmUTR0c09CMFk4czlR0gFzQVVfeXFMUGlNTE5MakdMQUI4WldXa2lPSW5mMk80Y0VBbGhvTURiNGtSZ3AwNUxsb0I3SU9YMGZLQS13SExQRzljUXE3TjBUSXJlUjNkeEFNWDdSY3F5eEw4cVl5aG1UOS1JejludU1WeHJHX1hoSjJoRQ?oc=5",
+    "fecha": "2026-12-04T01:13:42+00:00",
+    "medio": "LatamList"
    }
   ],
   "inversionistas": [],
@@ -13726,7 +13734,7 @@
   "resumen": "Colombian startup Onde raised an undisclosed amount in a seed round from from 500 Global and angel investors… The post Onde raises seed round from 500 Global appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-03T18:25:39+00:00",
-  "ultima_senal": "2026-12-03T18:25:39+00:00",
+  "ultima_senal": "2026-12-04T01:13:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 84,
@@ -14191,6 +14199,82 @@
    "calidad": 10.0
   },
   "prioridad": "A",
+  "en_tesis": true
+ },
+ "d:tailormind.io": {
+  "key": "d:tailormind.io",
+  "primera_vista": "2026-12-06T20:31:09+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Tailormind está contratando: Desarrollador Full-Stack Senior",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-tailormind-remote",
+    "fecha": "2026-12-04T02:53:15+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Tailormind",
+  "sitio_web": "https://tailormind.io",
+  "pais": "Perú",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Startup peruana de productos con IA. Los agentes escriben el código; tú decides qué se construye, revisas y despliegas. Remoto solo Perú, proceso de 2 semanas.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T02:53:15+00:00",
+  "ultima_senal": "2026-12-04T02:53:15+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:animesoftwarestartuptooniq": {
+  "key": "n:animesoftwarestartuptooniq",
+  "primera_vista": "2026-12-06T20:31:09+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Anime software startup TOONIQ raises pre-seed from East Ventures",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGRQSXNnakR1UTMxcnMwWVFhX2c2ZDZmZEdOWnQtTWp4cDJEZ25GNFdFVjJGTmtFajVydDJBNVVtZlVlQmFsWHRNWDBJbDJ2SHQ0YzJHODdsVEl5SVBUcmJoTVN4OHduS0d6VW4tQXE1LWt2c2g4ZzNWX1B4Q1U0R1R1SjBrUVRMaGxzNXFQRVhQZkFMcUJITVYxeFZfd2M?oc=5",
+    "fecha": "2026-12-04T03:31:13+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Anime software startup TOONIQ",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Anime software startup TOONIQ raises pre-seed from East Ventures Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T03:31:13+00:00",
+  "ultima_senal": "2026-12-04T03:31:13+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }
