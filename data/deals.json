@@ -877,12 +877,12 @@
   "ultima_senal": "2026-11-23T21:06:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 85,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -1814,6 +1814,14 @@
     "url": "https://www.getonbrd.com/jobs/technical-lead-python-aws-api-42labs-santiago-vina-del-mar-rancagua",
     "fecha": "2026-12-02T12:28:12+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "42Labs está contratando: Full-Stack Sr (Java, Spring Boot, Angular, Apigee), Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API), Android Developer (Kotlin)",
+    "url": "https://www.getonbrd.com/jobs/android-developer-kotlin-42labs-santiago",
+    "fecha": "2026-12-07T17:22:17+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1828,7 +1836,7 @@
   "resumen": "En 42Labs, no solo desarrollamos tecnología, construimos soluciones donde lo técnico y lo humano van de la mano, aprendemos, colaboramos y celebramos",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:50:01+00:00",
-  "ultima_senal": "2026-12-02T12:28:12+00:00",
+  "ultima_senal": "2026-12-07T17:22:17+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -2172,6 +2180,14 @@
     "url": "https://www.getonbrd.com/jobs/cloud-networking-sre-softserve-remote",
     "fecha": "2026-10-21T20:07:09+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Softserve está contratando: Technical Lead Big Data Engineer (AWS), Senior Big Data Engineer (AWS + Snowflake)",
+    "url": "https://www.getonbrd.com/jobs/senior-big-data-engineer-aws-snowflake-softserve-remote",
+    "fecha": "2026-12-07T20:35:49+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2186,15 +2202,15 @@
   "resumen": "We are advisors, engineers, and designers solving business challenges with innovative technology solutions.\n\n#StandWithUkraine",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-21T20:07:09+00:00",
-  "ultima_senal": "2026-10-21T20:07:09+00:00",
+  "ultima_senal": "2026-12-07T20:35:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -6992,6 +7008,30 @@
     "url": "https://latamlist.com/trii-raises-9m-series-a-to-expand-across-latin-america/",
     "fecha": "2026-12-03T19:12:45+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Contxto",
+    "tipo": "noticia",
+    "titulo": "trii levanta 9 millones de dólares en una Serie A",
+    "url": "https://contxto.com/es/fintech/trii-levanta-9-millones-de-dolares-en-una-serie-a/",
+    "fecha": "2026-12-04T16:33:45+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "trii levanta US$9M en Serie A con L4 y suma US$17M",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzBWeENnb1FBVzBUTHBHS3dCdjhVVHo4WHlBcnpwQ0NaWDljbGhUYURiVTZqMUgzZjhydjNMTS04UFdlUFE1SEszN1dQbVJVVkQ4Q3d2LUxYNGJMa0FtTkIxVjZGVTNHM0hqZk9PaXhDZE5IaGpRSWlLVWlaakI1QndEYjhSQQ?oc=5",
+    "fecha": "2026-12-07T17:33:24+00:00",
+    "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "trii levanta 9 millones de dólares en una Serie A",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGtleGZMRzM5eXZPVDhzV1ltWnlRX0NDT3JzS0VGd25fRFN5U3JsSlg3WE1TQkJ1NUZzcjJNbEFCUzVrc1B4MDZNS0Z6UDZuOXlRdGo2S2wyb2VZcWpQN2tETWpDTUdJbVVSRUcwclpXSUJITTVGQVZESWplZEpmb1dmYUwzT0NCX3d6Q1hn?oc=5",
+    "fecha": "2026-12-04T08:00:00+00:00",
+    "medio": "contxto.com"
    }
   ],
   "inversionistas": [],
@@ -7007,7 +7047,7 @@
   "mensaje": "Hola equipo de Trii, vimos que están desarrollando soluciones innovadoras en inversión con IA y cripto en Chile. En Latin Leap nos interesa apoyar fintech diferenciados en la región. ¿Estarían abiertos a conectar y conocer más de su visión?",
   "razon": "Fintech en geografía Latin Leap (Chile) con diferenciación en IA y cripto. Sin información de ronda, pero producto innovador en sector de inversión.",
   "fecha_evidencia": "2026-11-04T07:21:46+00:00",
-  "ultima_senal": "2026-12-04T12:46:55+00:00",
+  "ultima_senal": "2026-12-07T17:33:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 73,
@@ -7049,6 +7089,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-qa-funcional-3it-santiago",
     "fecha": "2026-12-01T18:38:11+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "3IT está contratando: Líder Técnico Golang, Full-Stack (Angular 17+ Java + Spring Boot), Desarrollador(a) Full-Stack Senior Java & Angular, Desarrollador Front-end, Ingeniero QA Func",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-mobile-3it-santiago",
+    "fecha": "2026-12-07T14:42:11+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -7063,7 +7111,7 @@
   "resumen": "Empresa especializada en desarrollo de software a medida, hunting, ciberseguridad y outsourcing TI estratégico. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-05T18:41:38+00:00",
-  "ultima_senal": "2026-12-01T18:38:11+00:00",
+  "ultima_senal": "2026-12-07T14:42:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -7542,12 +7590,12 @@
   "ultima_senal": "2026-11-23T13:11:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -8972,12 +9020,12 @@
   "ultima_senal": "2026-11-23T07:16:29+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -9561,12 +9609,12 @@
   "ultima_senal": "2026-11-23T13:21:36+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9785,12 +9833,12 @@
   "ultima_senal": "2026-11-23T16:21:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10613,12 +10661,12 @@
   "ultima_senal": "2026-11-24T01:34:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11021,19 +11069,27 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEZZQXlWRC1OU2ZhWVFuZWRzV2R3SHdMenltUjV4Tzk0NzZhOF9kMTR3LUZQMVRveU5sbTdhWVFRdmxVVThHWUJfa2JRSUpJTUVpdElET2czbDF5a096c25ranBHSTVLVWxocHRlaGFHNkRoN2JPeFJUa2dVYms1TktWSFh2TzRQZVVTUXl2MXlQTC1hamdSVlVDNmxfbi01b0JKdG4wWlYtaGRZbnc?oc=5",
     "fecha": "2026-11-25T11:44:49+00:00",
     "medio": "Galaxy Television"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Nigerian Cybersecurity Startup Aeon Raises Pre-Seed Funding to US$2mn",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRk5qLUota09XM214T3dBM2J0OUZUSnBJZVZ5S0hqUlBwOS1oOV9KQjJ4UTNZajR2Yk1MSGE3cXUxcWYwMV90QWJPRUJHN1A4Q2ZISk15bUk4YnJxT0lnZ0F4VF9DYzl3ZmliWUJmZnRxZnR1bFU4UXNCVTNNa3BzN2k2dkFVNGcyclVBb3lPa01kNVoxMnBwb0RQRHFKS2c?oc=5",
+    "fecha": "2026-12-07T11:32:56+00:00",
+    "medio": "The Kenyan Wallstreet"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "Nigerian cybersecurity startup Aeon",
+  "empresa": "Nigerian Cybersecurity Startup Aeon",
   "etapa": "pre-seed",
-  "monto_usd": 2000000.0,
+  "monto_usd": 2.0,
   "resumen": "Nigerian cybersecurity startup Aeon raises $2m pre-seed funding Galaxy Television",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T11:44:49+00:00",
-  "ultima_senal": "2026-11-25T11:44:49+00:00",
+  "ultima_senal": "2026-12-07T11:32:56+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 60,
@@ -11607,6 +11663,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-a-senior-de-automatizacion-ps-grupo-hunting-santiago-82ae",
     "fecha": "2026-11-30T15:24:16+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "PS GRUPO HUNTING está contratando: Full-Stack Senior | Java y AngularJS Legacy, Ingeniero/a de Desarrollo de Software .NET",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-b699",
+    "fecha": "2026-12-07T18:00:00+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11621,7 +11685,7 @@
   "resumen": "PS GRUPO HUNTING se encuentra en búsqueda activa de profesionales TI para incorporar talentos de todos los senioritys en los equipos de nuestros clientes.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-27T18:47:14+00:00",
-  "ultima_senal": "2026-11-30T15:24:16+00:00",
+  "ultima_senal": "2026-12-07T18:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -11709,6 +11773,14 @@
     "url": "https://latamlist.com/ninja-hubs-raises-200k-to-expand-its-logistics-software/",
     "fecha": "2026-12-01T15:20:00+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Ninja Hubs raises $200,000 to scale logistics software into Mexico",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejhxVkwzbmYzM192ekNnYm9CZDZSRjRyc2FyWV9RS2xWSHpERmxNVEZqUm0weENtZUx6WXVqM2JkZDctUmYxalVsdnUxdWxwRmZFSFg4V043bFU0OWg3WENOSGJTQ0llTk9PcDl4VC1iVW5rWlQ4U3FVOTdhNFNlb3VCN0VXTVZyanpzUFljUkVvX2Z4QlNWenpITDZENVM5?oc=5",
+    "fecha": "2026-12-07T16:59:59+00:00",
+    "medio": "Dealroom"
    }
   ],
   "inversionistas": [],
@@ -11716,13 +11788,13 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Ninja Hubs",
-  "pais": "Chile",
+  "pais": "México",
   "etapa": "seed",
-  "monto_usd": 200000.0,
+  "monto_usd": 200.0,
   "resumen": "Startup chilena Ninja Hubs levanta US$200 mil en ronda liderada por Magical y apuesta por México para cuadruplicar sus ingresos en 2027 Tierramarillano",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-27T01:58:34+00:00",
-  "ultima_senal": "2026-12-01T15:20:00+00:00",
+  "ultima_senal": "2026-12-07T16:59:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 88,
@@ -13201,6 +13273,14 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUQ1V2RTRFZlS1pOTlJTZmMwbUd1MWdGTV81eFZTSlVPWGhBUXhLcWJqY09BMGlMQ3R0bHJKV0FXVlgxdlZJYnFjZHU3a0dybWRvR2Jnbjg5OHNyQzFCN0htdU9PeDdlVG15SEd0ZndhRElqQ2hLRzZ3TURyRV9HVmF3Sk94REdYS3RyWHQ5cTJES2w5?oc=5",
     "fecha": "2026-12-02T22:48:31+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Jeff Dean levanta 1.200 millones de dólares en ronda semilla para Discovery Loop",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUNhN29ZTXBOVEE5aWdOaGk2OTJxUGU0Vk9ObFYyZUxKQkdDWVRGYU54Z1d6MWxEdTFzamtyUzJDai1tWlVxN181NmQxY0xGQ2tmWFp6YmhYd2ZPc2ZlOGNjWEZpLXFnUElqMEk5cHJIV1pjN0FfLXdObmxvR2NkMVRsTmxFZ25OWkdyamY4dzNwaE5DN20tNl84My1IVFdGMTZHNFBHbk0yZGFS?oc=5",
+    "fecha": "2026-12-03T22:09:57+00:00",
+    "medio": "areacucuta.com"
    }
   ],
   "inversionistas": [],
@@ -13213,7 +13293,7 @@
   "resumen": "Jeff Dean levanta US$1.200M para su startup Discovery Loop El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-02T22:48:31+00:00",
-  "ultima_senal": "2026-12-02T22:48:31+00:00",
+  "ultima_senal": "2026-12-03T22:09:57+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 60,
@@ -13666,6 +13746,14 @@
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PUGVqbkplLUdLdTZzbnFHOVFYVWxBRU5IRjVUeVZJOVB4bU9WQkZJN2ZLeEFmeWlVd1ZCRUxBVFZKTXdiQkZTcVJKSF9FQ1Y4SXRLR3dZMjg?oc=5",
     "fecha": "2026-12-05T07:24:56+00:00",
     "medio": "www.tokenpost.com"
+   },
+   {
+    "fuente": "Startups Latam",
+    "tipo": "noticia",
+    "titulo": "JusToken levanta US$10 millones en Serie A con Ripple y Vox Capital para triplicar sus activos tokenizados en América Latina",
+    "url": "https://startupslatam.com/justoken-levanta-us10-millones-en-serie-a-con-ripple-y-vox-capital-para-triplicar-sus-activos-tokenizados-en-america-latina/",
+    "fecha": "2026-12-07T13:31:35+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -13680,7 +13768,7 @@
   "resumen": "Argentine blockchain startup JusToken raised $10M in a Series A round led by Bunge Ventures, Borderless Capital, Visa,… The post JusToken raises $10M in Series A round appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-02T17:19:30+00:00",
-  "ultima_senal": "2026-12-05T07:24:56+00:00",
+  "ultima_senal": "2026-12-07T13:31:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 71,
@@ -14173,6 +14261,14 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5",
     "fecha": "2026-12-05T17:55:55+00:00",
     "medio": "Dealroom"
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Batera raises $1.1M to reduce electricity costs for businesses",
+    "url": "https://latamlist.com/batera-raises-1-1m-to-reduce-electricity-costs-for-businesses/",
+    "fecha": "2026-12-04T17:45:13+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -14186,16 +14282,16 @@
   "tecnologia": true,
   "resumen": "Batera raises $1.1M seed to scale AI-run battery storage in Chile Dealroom",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-  "fecha_evidencia": "2026-12-05T17:55:55+00:00",
+  "fecha_evidencia": "2026-12-04T17:45:13+00:00",
   "ultima_senal": "2026-12-05T17:55:55+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 13.5,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -14275,6 +14371,564 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:iconstruye.com": {
+  "key": "d:iconstruye.com",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ICONSTRUYE está contratando: Product Engineer",
+    "url": "https://www.getonbrd.com/jobs/product-engineer-iconstruye-santiago",
+    "fecha": "2026-12-07T12:55:14+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ICONSTRUYE",
+  "sitio_web": "https://www.iconstruye.com/index.html",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "En ICONSTRUYE transformamos la forma en que la construcción y otras industrias con alta complejidad logística gestionan su abastecimiento. ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T12:55:14+00:00",
+  "ultima_senal": "2026-12-07T12:55:14+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:anaiapp.ai": {
+  "key": "d:anaiapp.ai",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ONE MILLION COPY SAS está contratando: Diseñador/a de Producto UX/UI",
+    "url": "https://www.getonbrd.com/jobs/disenador-a-de-producto-ux-ui-one-million-copy-sas-remote",
+    "fecha": "2026-12-07T20:54:25+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ONE MILLION COPY SAS",
+  "sitio_web": "http://anaiapp.ai",
+  "pais": "Colombia",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "anai es un software de IA especializado en la creación de carruseles, anuncios o contenidos para redes sociales",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T20:54:25+00:00",
+  "ultima_senal": "2026-12-07T20:54:25+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:oxfordbasedelectrogenos": {
+  "key": "n:oxfordbasedelectrogenos",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Oxford-based Electrogenos raises €6.71 million to deploy its first megawatt-class green hydrogen electrolyser",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0l3dGhHTkJGb0JxM1VlYndUeFNraS1ycUg0cDVET3hDU1cta0FJdWVnTWZESnlOdmFpZ2x6emwyRFpqZVNBa3B0ejd1R0tPUnctUUMtRy1neWJIRjFMemMxbWZKYVpIbTlLT2RPcWQteDA5SjhDZFZxc19xR0Ywc0JxN2dQa2hkdWJfUFNDSkZaVHpPY0JDLVo5cnRwdEVHODRlUXJaVlhoWFROVTRHaHBQMFVJd2VMX2xFeWJfZk9Ka1BWRjNHNTRIUmxFNVRoN1lfSnhPRTZLWjZtd1FR?oc=5",
+    "fecha": "2026-12-07T14:11:51+00:00",
+    "medio": "EU-Startups"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Oxford-based Electrogenos",
+  "etapa": "desconocida",
+  "resumen": "Oxford-based Electrogenos raises €6.71 million to deploy its first megawatt-class green hydrogen electrolyser EU-Startups",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T14:11:51+00:00",
+  "ultima_senal": "2026-12-07T14:11:51+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:decapacitacion": {
+  "key": "n:decapacitacion",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startup chilena de capacitación levanta capital con Invexor para crecer en EEUU y llegar a África",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYS1KWTRCck5GTVQ5SFhYMDEtR0hWMjkzeWd6RDNwNXVpZ3BZNFB6NGVBZTA5bENPWlY2WDVMbmhuQWFiX29SOUVhM2xDODN2NG1OQWpBVFFwNGdLSzdPbWtfemtTWnpOc3V0TEdnbHJPYUNzYnFCdUtBNFBWY1NNTG14cUFzdVA3Q2Y4NFBPdUlyLU5jLV9YWmdiMDhHQTZENHpVcEtfcXQxM3hIeHpXRkFjWnJaellZMUhDQk1R?oc=5",
+    "fecha": "2026-12-07T07:00:00+00:00",
+    "medio": "Diario Financiero"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "de capacitación",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "Startup chilena de capacitación levanta capital con Invexor para crecer en EEUU y llegar a África Diario Financiero",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T07:00:00+00:00",
+  "ultima_senal": "2026-12-07T07:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 61,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:mechademy": {
+  "key": "n:mechademy",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Mechademy Raises $9.5M Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOXRuYUZkTGhXN3VfcVBBR24xVFJPbXYtYkF6QU04MDYyN1h4bm9aaWtqT2M1bkdKdkljWW5DQUpMTVlvQUd6bXVfOGpMR1h5Z0NzNGozSl9rbFRVNkQ0QklXR3htcTgyNDF4OFlFWkVRU1pQanZYVVl0QkhjNmIxb05wTXdKTDNoYkh5SWhUZlBRNXdhdVNoQVkwOWhlQm9qZHZiMGtRSEg2TmgzaDFUM2xWS3pEaVdCWTNfRWlaY0FDX2MyQTVtd29Fcm1aNTI3RG5fNm9Jbw?oc=5",
+    "fecha": "2026-12-01T09:15:59+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Mechademy",
+  "etapa": "serie-a",
+  "monto_usd": 9500000.0,
+  "tecnologia": true,
+  "resumen": "Mechademy Raises $9.5M Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-01T09:15:59+00:00",
+  "ultima_senal": "2026-12-01T09:15:59+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:stablecoininfrastructurestartupozav": {
+  "key": "n:stablecoininfrastructurestartupozav",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5id3dRcU1FRmd0bXlDOVRRd01rNUpNVjdDdmJkUThNcjFrZFhBOFdFZnYtZUxneGdVSHVYUkVYYy1jbmtKallSd1NzTWJkZzA1VzhXYVRGaU11NVpCUlUxNEFzQVY1YmtQOFVYVUpn?oc=5",
+    "fecha": "2026-12-04T08:00:00+00:00",
+    "medio": "CryptoRank"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Stablecoin infrastructure startup OZAV",
+  "etapa": "pre-seed",
+  "monto_usd": 18000000.0,
+  "tecnologia": true,
+  "resumen": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups CryptoRank",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T08:00:00+00:00",
+  "ultima_senal": "2026-12-04T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:kora": {
+  "key": "n:kora",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kora levanta 20 millones en una ronda seed de ciberseguridad cuatro meses después de fundarse",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IVHRJQ1Q4TUFJY2F3emU2a2FLRHNXVE5PcERCaUZRbElLbjMtSTlUa3A4Y1JoLWZHMXdOYkRvTks2RUt0aUxvTXh1eklOOVgxQjBHaEI0dEQ3RnVkUV9zb283Z293Rjg2ckJaX1BQVWx1NllyOHlJVTBUSzI?oc=5",
+    "fecha": "2026-12-07T16:22:24+00:00",
+    "medio": "Merca2.es"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kora",
+  "etapa": "seed",
+  "resumen": "Kora levanta 20 millones en una ronda seed de ciberseguridad cuatro meses después de fundarse Merca2.es",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T16:22:24+00:00",
+  "ultima_senal": "2026-12-07T16:22:24+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:blurindiacosmetics": {
+  "key": "n:blurindiacosmetics",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjFKNjZpLWNpaU9RV25tdGFOT21uMzg0a0ZLV2psRUJZWDR0VHJRS05HaURrNUROdnZIRm00OFV0LURzVE5BclRieEVEcWhTdFZ4cUlNTGVXWHBnXzVYOUpVUDQ2T3RKVGt5OU04c2w3OGQwbDY3TnBSSHNCQnBVbl80M19oTWtFNElYSDJnT19xV0FRZHNpdGZfbFlTeFhHRVhmUlNCX2drcTI3NkhkNFZfd3U5dEM2OXljWGNR?oc=5",
+    "fecha": "2026-12-07T08:06:00+00:00",
+    "medio": "Big News Network.com"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Blur India Cosmetics",
+  "etapa": "seed",
+  "resumen": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels Big News Network.com",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T08:06:00+00:00",
+  "ultima_senal": "2026-12-07T08:06:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:arondite": {
+  "key": "n:arondite",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGtyLTBNRUROdkVYYjVTTHJiSlQxUGlBb0RUTGN5cnV5c3hWdlZkOWtfNVA1eGk2UW1fVjNtVUZ4dlRyQkNwalk2TndwTW1aZnB1WGJob0JMWlRxUDRZLWk2bjQ2aGpoUlpZRVoxMG5MU2dqcjUyZm5iSEo0Uzh1cnVYWXc1WklpbDNoWWRTLTZxZE94ZHhaSmRjS0FPZFRLeV94TG5JbERWaURkM3YxWmxTa0ozTWJmVW1kdUhR?oc=5",
+    "fecha": "2026-12-07T14:55:22+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Arondite",
+  "etapa": "serie-a",
+  "monto_usd": 30000000.0,
+  "tecnologia": true,
+  "resumen": "Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T14:55:22+00:00",
+  "ultima_senal": "2026-12-07T14:55:22+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:cognition": {
+  "key": "n:cognition",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Cognition Raises More Than $3B at $78B Valuation to Build Teams of AI Coding Agents",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGJzRVJvZUJtOHBsZzFCMHM0aExTZ3FNdW9BeFlhZ0VHekhwcGM4NGx0NVZqS1IyaUdLTVo1NzZMLUVVSmMyT3BMZWNfbkZiaXk4aDc3RzVrQV9wTTBkU0thT2FXOHdDSDQ3YUhvRGdOc2NaX2N4WTZQcnRKQll5bFAtWGp5LVpPakRhcFpWWDR5dGl0ZzBqeG1NZFJsVnZnNURncDlzWmxKdGRsR2cydmYtb2RaaEZ6Mjkw?oc=5",
+    "fecha": "2026-12-07T07:43:40+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Cognition",
+  "etapa": "seed",
+  "monto_usd": 3.0,
+  "tecnologia": true,
+  "resumen": "Cognition Raises More Than $3B at $78B Valuation to Build Teams of AI Coding Agents AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T07:43:40+00:00",
+  "ultima_senal": "2026-12-07T07:43:40+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:latvianstartup": {
+  "key": "n:latvianstartup",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Latvian AI startup secures €415K pre-seed to expand media sales platform in Europe",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnRoZDI1ZGlXSUVTVTRZU0FndFJQSmh4dnd4dVF5NkpuVV9vZEFTazNaclFCNDNuRW5TY2dtdi1aMWs5dlNJbmRqTGtmNmFqT3hyRXVsV3FGQVNqd2JGc01yUHd4a1UtdjQxS3lvNGs0U0hGMjdRbTNUU20xVjEtM0s3QlhROU1sdklBS1dqX1MxUU5OdHliakNsblhGNGRGSHl0d2o0Nk9QNFBDUzkyRXpFQmZENlRWeVE?oc=5",
+    "fecha": "2026-12-07T11:27:05+00:00",
+    "medio": "IntelliNews"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Latvian AI startup",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Latvian AI startup secures €415K pre-seed to expand media sales platform in Europe IntelliNews",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T11:27:05+00:00",
+  "ultima_senal": "2026-12-07T11:27:05+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:dots": {
+  "key": "n:dots",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHZTN3NpQmdGdjM3QWpsSjhRWEtLTU5qNjRkQWVNUXFRUG14T0FubkY1YnBkNGFwR2ZZUlU1Y2tJamlGRzktelNwYzFkUkpGTm5WSXFGNG1HejdkYUJ0VDlMWW95Mmp2a2gtUTlGRmJ6d2R6aXA3QW5jdzhyR1lSeDhlNjdmeXloOWxhT2FReGNFcXVzQk9NZEM0X211SXhQWXJITlRIVVcyWDF0QzJTQmg1Tk9wZw?oc=5",
+    "fecha": "2026-12-03T10:09:46+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Dots",
+  "etapa": "serie-a",
+  "monto_usd": 7000000.0,
+  "tecnologia": true,
+  "resumen": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-03T10:09:46+00:00",
+  "ultima_senal": "2026-12-03T10:09:46+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:algerianhrtechtalenteo": {
+  "key": "n:algerianhrtechtalenteo",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Algerian HRtech Talenteo secures six-figure seed extension",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVhRdDMtRVZjXzVZaUdqZG5oRklFajRMLWpWQ0ZnQ0xRbThrVFg1Ny0tNHY3am80VTVHMUFQWHZ0bjRJVUYyeWkyNmVzNzNieElybU51eHFfek9oLXN1b2N4VFdoQnVKV0pwR1dFeEVBNU9oTk50ajQ5cFg1QVVuck9pQUFhQW9HX3pUTQ?oc=5",
+    "fecha": "2026-12-07T14:57:37+00:00",
+    "medio": "Wamda"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Algerian HRtech Talenteo",
+  "etapa": "seed",
+  "resumen": "Algerian HRtech Talenteo secures six-figure seed extension Wamda",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T14:57:37+00:00",
+  "ultima_senal": "2026-12-07T14:57:37+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:gaidly": {
+  "key": "n:gaidly",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Gaidly raises pre-seed round led by Gama Fund",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12TU5oNzY2blNVN1VBeXQyYWw2Y1AxOUhYQ051YlRiZk1iT0lNaXh5bjFWSExWV0JyUHBwczhxQ2JuRHZBSGo1WEFLUkNWSW5Pc0NncUl2RU40MGVQVU02TTdJWlJiSGRCUzVKRlRQN3dpa2hMVkQ40gF8QVVfeXFMT0draThBaEVtdlBEaFRpLWNZd0kzbXJEMWxSUlVhSU1jNGdleElsbGM3bzdIVFdGX3cyeXdybU0xRkd1YnpXcGx1cGdYcTdRd3NwdW1qYi1KOWxIUnFQVHdrOFFCdXRfbXZXclF3bjRZZm9YY3JvTHlKbVhPNQ?oc=5",
+    "fecha": "2026-12-04T08:00:00+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Gaidly",
+  "etapa": "pre-seed",
+  "resumen": "Gaidly raises pre-seed round led by Gama Fund LatamList",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T08:00:00+00:00",
+  "ultima_senal": "2026-12-04T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:electrogenos": {
+  "key": "n:electrogenos",
+  "primera_vista": "2026-12-08T01:59:33+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Electrogenos Raises USD 7.3M for Electrolyser",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUUxQ1Nhckl3OGJ1eFBiVHl6dURyaXAycjVpYVo0dnlfV1pkZWg5QWZNTHg3S1dzUEdrVWRuQXROSmdrakIyREV5clVWVS1wcFhQTnYweUFweXpKb3lNTFJxTWRMWXVOUXJIU1lnX3ExZW9UOVFjaFgyUFJ6NDVEMTlKQQ?oc=5",
+    "fecha": "2026-12-07T12:25:00+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Electrogenos",
+  "etapa": "serie-a",
+  "monto_usd": 7300000.0,
+  "resumen": "Electrogenos Raises USD 7.3M for Electrolyser Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T12:25:00+00:00",
+  "ultima_senal": "2026-12-07T12:25:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
   "en_tesis": true
  }
 }
