@@ -1338,12 +1338,12 @@
   "ultima_senal": "2026-11-24T22:22:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2299,12 +2299,12 @@
   "ultima_senal": "2026-11-24T16:28:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9571,12 +9571,12 @@
   "ultima_senal": "2026-11-24T20:10:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 71,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9919,12 +9919,12 @@
   "ultima_senal": "2026-11-24T14:54:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9997,12 +9997,12 @@
   "ultima_senal": "2026-11-24T18:24:54+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -10342,12 +10342,12 @@
   "ultima_senal": "2026-11-24T13:20:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10380,12 +10380,12 @@
   "ultima_senal": "2026-11-24T06:50:15+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -10509,12 +10509,12 @@
   "ultima_senal": "2026-11-24T07:24:43+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10586,12 +10586,12 @@
   "ultima_senal": "2026-11-24T21:26:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10964,12 +10964,12 @@
   "ultima_senal": "2026-11-24T21:08:20+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11001,12 +11001,12 @@
   "ultima_senal": "2026-11-24T10:02:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11513,12 +11513,12 @@
   "ultima_senal": "2026-11-24T15:08:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12022,12 +12022,12 @@
   "ultima_senal": "2026-11-24T16:54:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14148,6 +14148,14 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGhFTTdCc3pIQkVqMjlnQzlTenN0Y2NrSFNROEFfbjBlaGNtQ3hHUUtIR2E3M2ttbE41cndlMm1yUm1lOXhRZHk3ZVFYdGZwdTVCNmtDalUxSkRVSy1ldTZxLXpiRURERFhHZy0yOU1tMmhKaHhyMkV0NU5kbFhKNzduM2dXQUVfM1prdUowYjZtaXZxWEZ1eXlwZXVWcFR0?oc=5",
     "fecha": "2026-12-01T14:30:00+00:00",
     "medio": "Fortune"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Petual Raises $25M Series A Led by ICONIQ",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3J4WmpHYUtqbHd1MzZ2LWpVczJCQWNGV041dm5nV1BUbnY5ZEljaVVyWlQ5ejZxcThTNW5BSmNEMEZZekZTUlItUWp6VDhiYjhUZjM2QkpLSTd3clNYZ0xBbjdSckFXTTg2UUZKdnhQSkk5T0g4NEY0Q3QxWVc4dg?oc=5",
+    "fecha": "2026-12-07T13:52:00+00:00",
+    "medio": "Wisevoter"
    }
   ],
   "inversionistas": [],
@@ -14155,25 +14163,25 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Petual",
-  "etapa": "serie-b+",
+  "etapa": "serie-a",
   "monto_usd": 25000000.0,
   "tecnologia": true,
   "resumen": "Startup Petual raises $25 million for its AI tools that aim to lighten the burden of Sarbanes-Oxley compliance Fortune",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-01T14:30:00+00:00",
-  "ultima_senal": "2026-12-01T14:30:00+00:00",
+  "ultima_senal": "2026-12-07T13:52:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 0.0,
+   "etapa": 7.5,
    "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false
+  "prioridad": "C",
+  "en_tesis": true
  },
  "n:blunetic": {
   "key": "n:blunetic",
@@ -14572,6 +14580,14 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5id3dRcU1FRmd0bXlDOVRRd01rNUpNVjdDdmJkUThNcjFrZFhBOFdFZnYtZUxneGdVSHVYUkVYYy1jbmtKallSd1NzTWJkZzA1VzhXYVRGaU11NVpCUlUxNEFzQVY1YmtQOFVYVUpn?oc=5",
     "fecha": "2026-12-04T08:00:00+00:00",
     "medio": "CryptoRank"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMjNudTljZ0dWaHBIc0dCcU1KU0Z4bGxKWV9mNW9NbkFoa0hkYzBSOWhmc1hRZmJpZzl6ZHVXTmpuQVJGUks1enN5TzJVcTZtbjVrVHctcHM?oc=5",
+    "fecha": "2026-12-08T10:59:09+00:00",
+    "medio": "Cryptonews.net"
    }
   ],
   "inversionistas": [],
@@ -14585,7 +14601,7 @@
   "resumen": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups CryptoRank",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-04T08:00:00+00:00",
-  "ultima_senal": "2026-12-04T08:00:00+00:00",
+  "ultima_senal": "2026-12-08T10:59:09+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -14929,6 +14945,305 @@
    "calidad": 10.0
   },
   "prioridad": "C",
+  "en_tesis": true
+ },
+ "d:boosmap.com": {
+  "key": "d:boosmap.com",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Boosmap está contratando: Full-Stack Engineer – Cloud & AI, Desarrollador/a Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
+    "fecha": "2026-12-08T21:38:16+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Boosmap",
+  "sitio_web": "https://www.boosmap.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Soluciones tecnológicas y logísticas de última milla",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T21:38:16+00:00",
+  "ultima_senal": "2026-12-08T21:38:16+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:concept": {
+  "key": "n:concept",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Concept raises $18 million seed round to expand enterprise AI agent rollout",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmI0STNSMWxnUklpMGFaVFNlQ1NnRlF0WDNjQlE4VmRtaTlQRmtvMmlEZEVic3lpRWx6X2ZxeXBxU0ZMX29VMUxZdkJIMjZRNFJiTWtweE85dTNDMnBGMnRvbzJzS21YMVFwa3dfcGF1WGpuWnFHeVFKVm9zVTNISUJidUtYdWs3ZDZxUzM4MEZPYnFUWVNGS2tNdmRlN2dhQ2oyVmYtVHdHVEgzeUtR?oc=5",
+    "fecha": "2026-12-08T20:40:42+00:00",
+    "medio": "Traders Union"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Concept",
+  "etapa": "seed",
+  "monto_usd": 18000000.0,
+  "tecnologia": true,
+  "resumen": "Concept raises $18 million seed round to expand enterprise AI agent rollout Traders Union",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T20:40:42+00:00",
+  "ultima_senal": "2026-12-08T20:40:42+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:voltify": {
+  "key": "n:voltify",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Voltify raises $30M seed to challenge diesel on the rails, moves to Jacksonville",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTXRORnZweDUzT2J5TG5LWlJJZHJnNW1zdVpnS01SWjlwUDFPeWg4NUJLY2dXZEJUc2hDd1U1ZjdLYTVfMWRJLU0xb196LVZQaUkxWTlYenJnbjl1OTd0a3cxS1ZwdjBUNDd6S2QtZXR1YUVjZms4LVB3bTRSQXZZdlRrR2ZsdkY1ajcxZTdzMm9fZFJidGt6TTdjb1R4ckRnYzJWUU42Q2ZYSHJVdGR3WllB?oc=5",
+    "fecha": "2026-12-07T09:41:48+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Voltify",
+  "etapa": "seed",
+  "monto_usd": 30000000.0,
+  "resumen": "Voltify raises $30M seed to challenge diesel on the rails, moves to Jacksonville Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T09:41:48+00:00",
+  "ultima_senal": "2026-12-07T09:41:48+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:proto": {
+  "key": "n:proto",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Proto raises seed funding for leveraged prediction markets on Solana",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnZUWDVzZ214REZGYWlqMGVSRzRJOWlzeVk3SVV4TXF5V3JiZFFWa0k3dFRZWEhfeHNqc1pJSU0xdHlJUC11Z3RCYi1xSl9RWEFkeC04czl4OTVwQnNWZTBIWVRwMWJuTUR4ZUoyV2M1OVIxY1ZzTlZpV3Y0OEZ0azFxU1JvMFhRZXVlWkpTRzhOVnZrb084OHhqanI4NFJhZmw2NndXRE4?oc=5",
+    "fecha": "2026-12-08T18:32:02+00:00",
+    "medio": "Traders Union"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Proto",
+  "etapa": "seed",
+  "resumen": "Proto raises seed funding for leveraged prediction markets on Solana Traders Union",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T18:32:02+00:00",
+  "ultima_senal": "2026-12-08T18:32:02+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:korasecurity": {
+  "key": "n:korasecurity",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kora Security Raises $20M to Build Enterprise AI Security Agents",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QdIBhgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QQ?oc=5",
+    "fecha": "2026-12-08T04:40:41+00:00",
+    "medio": "Ventureburn"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kora Security",
+  "etapa": "serie-b+",
+  "monto_usd": 20000000.0,
+  "tecnologia": true,
+  "resumen": "Kora Security Raises $20M to Build Enterprise AI Security Agents Ventureburn",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T04:40:41+00:00",
+  "ultima_senal": "2026-12-08T04:40:41+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:egyptiangamingstudioeldera": {
+  "key": "n:egyptiangamingstudioeldera",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Egyptian gaming studio Eldera raises funding led by KenKo Ventures",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FXblFHRWUydE54UWM0YTJSNzhROEZha0ZBYzBsdGpsWlpKQndlYzFFWmZGR0tLdzlUaUNLSnBSdmRBMm1QRW5ZbW9RM3BOckZoYWdRclpTN255QTlnMDBhM0J4MVlJQVh4Q2RwTXBfZ2IzQzJVbTluUm9nbTlmbEVHZHZkS2JLbHgzYXBVR0ljaHpMM3VIZQ?oc=5",
+    "fecha": "2026-12-07T15:17:38+00:00",
+    "medio": "Wamda"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Egyptian gaming studio Eldera",
+  "etapa": "desconocida",
+  "resumen": "Egyptian gaming studio Eldera raises funding led by KenKo Ventures Wamda",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T15:17:38+00:00",
+  "ultima_senal": "2026-12-07T15:17:38+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:brainhealthbiotech": {
+  "key": "n:brainhealthbiotech",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Brain health biotech raises $1.3 million pre-seed",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWhhMDgxNUl1TFY5S0R1TGR0R05wZUMtSUM3NkxqMkw0WGozUGFiQlpSSmk5LUR3ZUtxQlN4Q3pWVmxjZ2dGZWFYbE9qZDdsV3pPemdwVlF4R1pEZFN2UmdRS1NlRjl1TFMzTlkwY05ob0FYczU5YkZaQ2ptZ1FhQnpmdjl1bmgyNlBTMGFSZ2xLU3A5cW9B?oc=5",
+    "fecha": "2026-12-08T02:06:23+00:00",
+    "medio": "Startup Daily"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Brain health biotech",
+  "etapa": "pre-seed",
+  "monto_usd": 1300000.0,
+  "tecnologia": true,
+  "resumen": "Brain health biotech raises $1.3 million pre-seed Startup Daily",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T02:06:23+00:00",
+  "ultima_senal": "2026-12-08T02:06:23+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:beaconphotonics": {
+  "key": "n:beaconphotonics",
+  "primera_vista": "2026-12-08T23:32:54+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Beacon Photonics Raises $20M in Seed Funding",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3QwV0FmdXdVc1lxbWloaXB1X2xYT1F0dDl4ZWZPWHhjWmVZUU5ValVrWTBrZWFvWmRVeDg4ZVd5Xzdjek5UNzNmQk1jQ0hsVmstdmJTMDhRZThJSkJRaTZYcjBvc1pTdlRfMXRqaEFjLU1sM0hpcmM4Ym9vMHpBUUpNSQ?oc=5",
+    "fecha": "2026-12-08T13:20:00+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Beacon Photonics",
+  "etapa": "seed",
+  "monto_usd": 20000000.0,
+  "resumen": "Beacon Photonics Raises $20M in Seed Funding Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T13:20:00+00:00",
+  "ultima_senal": "2026-12-08T13:20:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }
