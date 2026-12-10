@@ -1476,6 +1476,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-go-y-node-js-itsmart-santiago",
     "fecha": "2026-10-23T17:08:04+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ITSMART está contratando: Desarrollador/a Mobile Senior",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-itsmart-santiago",
+    "fecha": "2026-12-09T18:17:02+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1490,15 +1498,15 @@
   "resumen": "Somos líderes en tecnología en la región latinoamericana y USA. Destacamos por ser un socio flexible y ágil, ofreciendo productos de calidad que impulsan el éxito de cada organización.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T17:08:04+00:00",
-  "ultima_senal": "2026-10-23T17:08:04+00:00",
+  "ultima_senal": "2026-12-09T18:17:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -4838,6 +4846,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-qa-testing-funcional-agilesoft-spa-santiago",
     "fecha": "2026-10-27T17:02:07+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Agilesoft SpA está contratando: Desarrollador/a BI (Power BI)",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-bi-power-bi-agilesoft-spa-remote",
+    "fecha": "2026-12-09T14:29:16+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -4852,15 +4868,15 @@
   "resumen": "Somos Agilesoft, un equipo apasionado por crear soluciones tecnológicas que marcan la diferencia. Desarrollamos software a medida, soporte especializado y outsourcing TI, formando equipos de alto nivel para proyectos en Chile y República Do",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-27T17:02:07+00:00",
-  "ultima_senal": "2026-10-27T17:02:07+00:00",
+  "ultima_senal": "2026-12-09T14:29:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -6876,6 +6892,14 @@
     "url": "https://www.getonbrd.com/jobs/senior-data-engineer-snowflake-integratz-remote",
     "fecha": "2026-11-16T17:14:38+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "INTEGRATZ está contratando: Senior Data Engineer (Snowflake)",
+    "url": "https://www.getonbrd.com/jobs/senior-data-engineer-snowflake-integratz-remote-1c30",
+    "fecha": "2026-12-09T21:57:16+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -6890,15 +6914,15 @@
   "resumen": "Automatizamos con inteligencia, integramos con precisión, innovamos con impacto.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-03T14:13:32+00:00",
-  "ultima_senal": "2026-11-16T17:14:38+00:00",
+  "ultima_senal": "2026-12-09T21:57:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7030,6 +7054,14 @@
     "tipo": "noticia",
     "titulo": "trii levanta 9 millones de dólares en una Serie A",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGtleGZMRzM5eXZPVDhzV1ltWnlRX0NDT3JzS0VGd25fRFN5U3JsSlg3WE1TQkJ1NUZzcjJNbEFCUzVrc1B4MDZNS0Z6UDZuOXlRdGo2S2wyb2VZcWpQN2tETWpDTUdJbVVSRUcwclpXSUJITTVGQVZESWplZEpmb1dmYUwzT0NCX3d6Q1hn?oc=5",
+    "fecha": "2026-12-04T08:00:00+00:00",
+    "medio": "contxto.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "trii levanta 9 millones de dólares en una Serie A",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUdWWVpCWl9kdy1SMEt0djQ2WGxPNmoweEY5RzZzVVZ3bGdzS2Eyb3lIRExnZ1MzeE9EaTl3SmY2aUV6SXJEV3VZZDYzbjVHcXRwd2o4d0htZVpmSkVzdlEtb3Uwa1AwV0xYNElRV3N3eDFWMGFWMm5NaUJwLWNjc1RsUE1UOEl4?oc=5",
     "fecha": "2026-12-04T08:00:00+00:00",
     "medio": "contxto.com"
    }
@@ -8817,6 +8849,14 @@
     "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0",
     "fecha": "2026-11-17T18:18:59+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "NeuralWorks está contratando: Software Engineer Full-Stack, Tech Lead, Data Scientist, Applied Scientist, Data Engineer",
+    "url": "https://www.getonbrd.com/jobs/data-engineer-neuralworks-santiago-dd32",
+    "fecha": "2026-12-09T20:46:41+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -8834,15 +8874,15 @@
   "mensaje": "Hola NeuralWorks, notamos que están expandiendo el equipo de científicos. Nos impresiona el enfoque en IA aplicada. En Latin Leap financiamos deep tech y IA en LATAM; nos encantaría conocer vuestro roadmap y ver si hay oportunidades de colaborar.",
   "razon": "Foco en IA y machine learning aplicado; contratando Applied Scientists sugiere tracción técnica y crecimiento; sector de alto potencial y tesis clara.",
   "fecha_evidencia": "2026-11-17T18:18:59+00:00",
-  "ultima_senal": "2026-11-17T18:18:59+00:00",
+  "ultima_senal": "2026-12-09T20:46:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 85,
+  "score": 86,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -9219,12 +9259,12 @@
   "ultima_senal": "2026-11-26T00:03:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 90,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -9447,12 +9487,12 @@
   "ultima_senal": "2026-11-25T14:25:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9748,12 +9788,12 @@
   "ultima_senal": "2026-11-25T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -10426,12 +10466,12 @@
   "ultima_senal": "2026-11-25T09:47:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10699,12 +10739,12 @@
   "ultima_senal": "2026-11-25T14:16:53+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10738,12 +10778,12 @@
   "ultima_senal": "2026-11-25T13:31:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10776,12 +10816,12 @@
   "ultima_senal": "2026-11-25T20:39:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10815,12 +10855,12 @@
   "ultima_senal": "2026-11-25T15:06:34+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10853,12 +10893,12 @@
   "ultima_senal": "2026-11-25T05:19:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10928,12 +10968,12 @@
   "ultima_senal": "2026-11-25T15:52:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11047,12 +11087,12 @@
   "ultima_senal": "2026-11-25T10:51:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11167,12 +11207,12 @@
   "ultima_senal": "2026-11-25T15:33:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11204,12 +11244,12 @@
   "ultima_senal": "2026-11-25T06:03:36+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11241,12 +11281,12 @@
   "ultima_senal": "2026-11-25T09:54:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -11278,12 +11318,12 @@
   "ultima_senal": "2026-11-25T06:17:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11437,12 +11477,12 @@
   "ultima_senal": "2026-11-25T11:22:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11550,15 +11590,15 @@
   "ultima_senal": "2026-11-25T22:33:18+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:ikkb": {
@@ -11718,6 +11758,14 @@
     "url": "https://www.getonbrd.com/jobs/ui-designer-ai-first-cross-witi-montevideo-santiago",
     "fecha": "2026-11-30T12:47:50+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce), Ingeniero/a DevOps – Plataforma de Datos (AWS), Ingenier",
+    "url": "https://www.getonbrd.com/jobs/ui-designer-senior-browse-e-commerce-witi-remote",
+    "fecha": "2026-12-09T20:07:25+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11732,7 +11780,7 @@
   "resumen": "WiTi, Tecnología para innovar.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-  "ultima_senal": "2026-11-30T12:47:50+00:00",
+  "ultima_senal": "2026-12-09T20:07:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -13520,12 +13568,12 @@
   "ultima_senal": "2026-11-25T10:29:17+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14277,6 +14325,14 @@
     "url": "https://latamlist.com/batera-raises-1-1m-to-reduce-electricity-costs-for-businesses/",
     "fecha": "2026-12-04T17:45:13+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Batera Raises $1.1M Seed to Scale AI-Run Battery Storage in Chile",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50djZRYW9vbnpvTEUzVmtvWGp1MWYwNkVFTDBQUFU2OXcwUnY0VndEUC1WZXdYOGx6Z3l1VFBTR2hueDJNa2pURnZYVGEtMzVLMWF6VUcwOC1RaWow0gFcQVVfeXFMTnR2NlFhb29uem9MRTNWa29YanUxZjA2RUVMMFBQVTY5dzBSdjRWd0RQLVZld1g4bHpneXVUUFNHaG54Mk1ralRGdlhUYS0zNUsxYXpVRzA4LVFpajA?oc=5",
+    "fecha": "2026-12-06T16:16:14+00:00",
+    "medio": "Ventureburn"
    }
   ],
   "inversionistas": [],
@@ -14291,7 +14347,7 @@
   "resumen": "Batera raises $1.1M seed to scale AI-run battery storage in Chile Dealroom",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-04T17:45:13+00:00",
-  "ultima_senal": "2026-12-05T17:55:55+00:00",
+  "ultima_senal": "2026-12-06T16:16:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 88,
@@ -14774,6 +14830,14 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnRoZDI1ZGlXSUVTVTRZU0FndFJQSmh4dnd4dVF5NkpuVV9vZEFTazNaclFCNDNuRW5TY2dtdi1aMWs5dlNJbmRqTGtmNmFqT3hyRXVsV3FGQVNqd2JGc01yUHd4a1UtdjQxS3lvNGs0U0hGMjdRbTNUU20xVjEtM0s3QlhROU1sdklBS1dqX1MxUU5OdHliakNsblhGNGRGSHl0d2o0Nk9QNFBDUzkyRXpFQmZENlRWeVE?oc=5",
     "fecha": "2026-12-07T11:27:05+00:00",
     "medio": "IntelliNews"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Latvian AI startup secures €415K pre-seed to expand media sales platform in Europe",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXJMVGN2MUxHUENJaTNfblhORms4SkF2c3dWYnJOdU5fVnBMajhkVEhOWlVVYV8xZHFfbGFCcjRUcjN0d3pYdllSYVFtOW9zUmZMbl9mejM3cXpGQXc3YnFlT0I4WnhZR190Z00yZGcycGJQOU5HRFhrR0E1UUM5TjRmYms3YzF4cC1SNzdrRE9wUjZ4WklleS0xMU9SN0Z2c0N2TWFTMDBHd01kN09VWTZBNGpBQklv?oc=5",
+    "fecha": "2026-12-07T11:27:05+00:00",
+    "medio": "IntelliNews"
    }
   ],
   "inversionistas": [],
@@ -15244,6 +15308,307 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:vrgroup.cl": {
+  "key": "d:vrgroup.cl",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "VR Group está contratando: Desarrollador/a Web",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
+    "fecha": "2026-12-09T16:34:48+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "VR Group",
+  "sitio_web": "http://www.vrgroup.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T16:34:48+00:00",
+  "ultima_senal": "2026-12-09T16:34:48+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:inexoos.com": {
+  "key": "d:inexoos.com",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Inexoos está contratando: Ingeniero/a de Sistemas Senior",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-sistemas-senior-inexoos-santiago",
+    "fecha": "2026-12-09T19:55:58+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Inexoos",
+  "sitio_web": "https://www.inexoos.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos un grupo de empresas latinoamericanas, que entrega soluciones a necesidades y problemas latinoamericanos, desarrollando tecnologías de información con calidad e innovación como pilares.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T19:55:58+00:00",
+  "ultima_senal": "2026-12-09T19:55:58+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:orbitapos.app": {
+  "key": "d:orbitapos.app",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Órbita está contratando: Desarrollador/a Full-Stack (Angular + NestJS)",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-angular-nestjs-orbita-remote",
+    "fecha": "2026-12-09T19:19:11+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Órbita",
+  "sitio_web": "https://orbitapos.app",
+  "pais": "México",
+  "etapa": "desconocida",
+  "resumen": "Órbita es un punto de venta (POS) para comercios y restaurantes en México. Ayudamos a negocios pequeños y medianos a vender, cobrar y administrar su operación desde un solo sistema.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T19:19:11+00:00",
+  "ultima_senal": "2026-12-09T19:19:11+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:paloaltostartupastrocade": {
+  "key": "n:paloaltostartupastrocade",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Palo Alto startup Astrocade raises $60 million in additional round — TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm5uZVBzb284YkdGeFJjUGx4VVNIeDNCVXhBZjNiX0NfRTczU1g3T09LcDVUQjZWX2dPeGdJZE40UzlsVTRmT2p2dU9SWmpBYl9zVVNNWVpDaENNS091WFBqa1lFSGFXTU5VVmFDbXVSckhqWWctb1FiV1NUSXFQYmdlYkIxMnFXTjZEX1g0SHhQNUQ2eW9sSW9vTkhzNGdhOUNETUpUS2EwYlZmYXY0?oc=5",
+    "fecha": "2026-12-09T16:48:13+00:00",
+    "medio": "UA.NEWS"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Palo Alto startup Astrocade",
+  "etapa": "serie-b+",
+  "monto_usd": 60000000.0,
+  "tecnologia": true,
+  "resumen": "Palo Alto startup Astrocade raises $60 million in additional round — TechCrunch UA.NEWS",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T16:48:13+00:00",
+  "ultima_senal": "2026-12-09T16:48:13+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:bites": {
+  "key": "n:bites",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Bites Raises $6M to Expand Commission-Free Ordering Model Nationwide",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUdTZmk2RzYtM1lWRkJkdlZJNEc1d2xxSmgwMWFVWTBVMnMxRWdUT21HLUFBVGU3ZndmM0hmMi1vWGhkVE96UWZFbHd1aTlhb3BQTEpGaFhmY0FxT3I4MXRGOWY1a3dCcUpsLTRXYWN2YjhMRjVKWFBvTTdMMHprdWstdXRBdXRzUi1jSmY2M0Vzcm5TcE9mOWZKb0pjMGozVml6TA?oc=5",
+    "fecha": "2026-12-08T20:47:58+00:00",
+    "medio": "Food On Demand"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Bites",
+  "etapa": "serie-a",
+  "monto_usd": 6000000.0,
+  "resumen": "Bites Raises $6M to Expand Commission-Free Ordering Model Nationwide Food On Demand",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T20:47:58+00:00",
+  "ultima_senal": "2026-12-08T20:47:58+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:irishstartupgemell": {
+  "key": "n:irishstartupgemell",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Irish startup Gemell raises $1.4m to digitise global textile production",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaWRFR1VwSk9iVW9ldXItRlNIaE52OHZNTkY2cUFsNjRRa0JkcU1UbUhTWmRMOXFEWE9NeHR6c2w1dlQzUnNfcWRsSFhpVlBIemRBZ1FIZzJiWjJUdXlFdGw2NGkxcjlpSnBlXzg3eFNibG4y?oc=5",
+    "fecha": "2026-12-08T10:39:26+00:00",
+    "medio": "Just Style"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Irish startup Gemell",
+  "etapa": "seed",
+  "monto_usd": 1400000.0,
+  "resumen": "Irish startup Gemell raises $1.4m to digitise global textile production Just Style",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T10:39:26+00:00",
+  "ultima_senal": "2026-12-08T10:39:26+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:jewellerystartupcleora": {
+  "key": "n:jewellerystartupcleora",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Jewellery startup Cleora raises ₹2 crore in pre-seed funding",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnE1VEEwZXJrS0QxNDduSlZremRfQml1NzFZNWZVa3NESElLWC1pM181Z09oQnI1UUZUM1ItT2NVVFNQUUtmdjBSS3JLT3lBbFY0QnhIWmtsQTFhcUd4dmpvRzFzaklvSmxmRlpCeHI1TTFGS3JFaVluU0l5SjJDc2tneWNDelJTN21Nb1JCM19sS2tIc1pkVkI5Z1ZjUGJCNzBQSXh3R3F4MGRQRFBiR2xTMks1S3M1S1pONFhsVWxzaFFoMnkyelRPd3dKekXSAdQBQVVfeXFMT3c2Q3M4aXFKRkpNa1QxZ2NfQzdFbTFJaUt5M0JLRW11UzR1TXdCYkppRXp1SEc1Z3A3WVJDRDdYZ2p4SjFtSjZaajFwdFFDajlzclFORU9yb1pCSmZoNnJYMF9LaVhUMzY2aE0xNzdPdGNJZ1NidjlENUhEM00yUURnWU1mYjVNcXl0VTROVmxkbEFnUHI4MUtGMjJTZmFQSjR4QldBakl0bG9XXzUySzh5TVIza3psdTUybFV4amFjS1FfVGw3X1Q3c0dNbUZoYkZkc3k?oc=5",
+    "fecha": "2026-12-09T17:15:00+00:00",
+    "medio": "The Times of India"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Jewellery startup Cleora",
+  "etapa": "pre-seed",
+  "resumen": "Jewellery startup Cleora raises ₹2 crore in pre-seed funding The Times of India",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T17:15:00+00:00",
+  "ultima_senal": "2026-12-09T17:15:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:nanos": {
+  "key": "n:nanos",
+  "primera_vista": "2026-12-10T03:01:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Nanos raises $8.6 million to develop dissolvable oral melts for pets",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1VZZEkxUzNkTmU0Zkljb2VnVUZnNDgwUDBreWRELVRjVHlORnhnTFhRNG5OVVR6dXhidi03RnZGenU2Mko4Nmdpd3RnNmJ1WjZPaWpIQWtLN3NCdEh2ckVnWWotdXdIT0NvVmVSenZnSlRZdld3OThRVUZYYXZXUTc3V2sxV25NNHc0V3oyOFhzR1hoUjQ1akhiWQ?oc=5",
+    "fecha": "2026-12-09T21:25:01+00:00",
+    "medio": "DVM360"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Nanos",
+  "etapa": "serie-a",
+  "monto_usd": 8600000.0,
+  "resumen": "Nanos raises $8.6 million to develop dissolvable oral melts for pets DVM360",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T21:25:01+00:00",
+  "ultima_senal": "2026-12-09T21:25:01+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
   "en_tesis": true
  }
 }
