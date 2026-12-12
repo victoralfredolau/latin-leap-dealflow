@@ -915,6 +915,14 @@
     "url": "https://www.getonbrd.com/jobs/dba-oracle-middle-factor-it-bogota",
     "fecha": "2026-12-03T21:21:53+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Desarrollador Back-end Senior, Desarrollador SAP ABAP Senior, Arquitecto/a de Integraci",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-factor-it-remote",
+    "fecha": "2026-12-11T22:52:27+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -929,7 +937,7 @@
   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-  "ultima_senal": "2026-12-03T21:21:53+00:00",
+  "ultima_senal": "2026-12-11T22:52:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1114,6 +1122,14 @@
     "url": "https://www.getonbrd.com/jobs/devops-a-demanda-hibrido-lisit-santiago",
     "fecha": "2026-11-27T13:02:35+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Lisit está contratando: Analista TI – Desarrollo Web, Especialista Power Platform, Ingeniero/a DevOps (PostgreSQL y Monitoreo), Administrador Azure Semi Sr",
+    "url": "https://www.getonbrd.com/jobs/administrador-azure-semi-sr-lisit-santiago",
+    "fecha": "2026-12-10T21:01:38+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1128,7 +1144,7 @@
   "resumen": "Creamos, desarrollamos e implementamos servicios de software capaces de proporcionar herramientas de automatización y optimización requeridos manteniendo constante el foco de innovación y pasión por los desafíos.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-20T19:46:35+00:00",
-  "ultima_senal": "2026-11-27T13:02:35+00:00",
+  "ultima_senal": "2026-12-10T21:01:38+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -4878,6 +4894,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-bi-power-bi-agilesoft-spa-remote",
     "fecha": "2026-12-09T14:29:16+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Agilesoft SpA está contratando: Desarrollador/a Java Quarkus, Desarrollador/a BI (Power BI), Analista / Ingeniero/a de Pruebas QA",
+    "url": "https://www.getonbrd.com/jobs/analista-ingeniero-a-de-pruebas-qa-agilesoft-spa-remote",
+    "fecha": "2026-12-12T01:11:59+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -4892,7 +4916,7 @@
   "resumen": "Somos Agilesoft, un equipo apasionado por crear soluciones tecnológicas que marcan la diferencia. Desarrollamos software a medida, soporte especializado y outsourcing TI, formando equipos de alto nivel para proyectos en Chile y República Do",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-27T17:02:07+00:00",
-  "ultima_senal": "2026-12-09T14:29:16+00:00",
+  "ultima_senal": "2026-12-12T01:11:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -5319,12 +5343,12 @@
   "ultima_senal": "2026-11-27T08:27:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -9328,12 +9352,12 @@
   "ultima_senal": "2026-11-27T13:34:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9927,6 +9951,14 @@
     "url": "https://www.getonbrd.com/jobs/arquitecto-ingeniero-senior-de-infraestructura-y-migracion-magnet-santiago",
     "fecha": "2026-11-27T12:56:13+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Senior Azure DevOps Engineer",
+    "url": "https://www.getonbrd.com/jobs/devops-azure-senior-magnet-santiago",
+    "fecha": "2026-12-12T04:11:17+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9941,7 +9973,7 @@
   "resumen": "Magnet es una empresa de ingeniería enfocada en usar software para entregar soluciones de alta calidad a  los problemas de nuestros clientes.  Nos gusta entender sus procesos y necesidades para así entregarles el máximo valor posible.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-23T21:24:17+00:00",
-  "ultima_senal": "2026-11-27T12:56:13+00:00",
+  "ultima_senal": "2026-12-12T04:11:17+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -10359,12 +10391,12 @@
   "ultima_senal": "2026-11-27T20:52:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 25.0,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -11697,12 +11729,12 @@
   "ultima_senal": "2026-11-27T19:37:06+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11790,6 +11822,14 @@
     "url": "https://www.getonbrd.com/jobs/ui-designer-senior-browse-e-commerce-witi-remote",
     "fecha": "2026-12-09T20:07:25+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Front-end Senior (Next.JS · React), Desarrollador/a Full-Stack (TypeScript · NestJS · React), Desarrollador/a Full-Stack (NestJS + Angular/React",
+    "url": "https://www.getonbrd.com/jobs/product-owner-ingles-e-commerce-mobile-witi-santiago-montevideo-6843",
+    "fecha": "2026-12-11T21:20:52+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -11804,7 +11844,7 @@
   "resumen": "WiTi, Tecnología para innovar.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-  "ultima_senal": "2026-12-09T20:07:25+00:00",
+  "ultima_senal": "2026-12-11T21:20:52+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -11945,12 +11985,12 @@
   "ultima_senal": "2026-11-27T14:33:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11982,12 +12022,12 @@
   "ultima_senal": "2026-11-27T12:55:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12057,12 +12097,12 @@
   "ultima_senal": "2026-11-27T14:00:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12133,12 +12173,12 @@
   "ultima_senal": "2026-11-27T19:51:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -12292,12 +12332,12 @@
   "ultima_senal": "2026-11-28T00:11:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12328,12 +12368,12 @@
   "ultima_senal": "2026-11-27T10:15:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12463,6 +12503,14 @@
     "url": "https://www.getonbrd.com/jobs/data-engineer-arkho-remote-0384",
     "fecha": "2026-11-30T17:17:57+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ARKHO está contratando: Cloud Technical Lead, Data Engineer, QA Automation Engineer",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
+    "fecha": "2026-12-11T17:29:24+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -12477,7 +12525,7 @@
   "resumen": "Somos una consultora experta en tecnologías de la información, que ofrece servicios de consultoría en el marco de la buena arquitectura, modernización de aplicaciones y analítica de datos. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-30T17:17:57+00:00",
-  "ultima_senal": "2026-11-30T17:17:57+00:00",
+  "ultima_senal": "2026-12-11T17:29:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -12782,12 +12830,12 @@
   "ultima_senal": "2026-11-27T17:24:50+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12874,12 +12922,12 @@
   "ultima_senal": "2026-11-27T08:12:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13286,12 +13334,12 @@
   "ultima_senal": "2026-11-27T18:59:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13638,15 +13686,15 @@
   "ultima_senal": "2026-11-27T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:dronenavigationstartup": {
@@ -16117,5 +16165,116 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "n:sandbase": {
+  "key": "n:sandbase",
+  "primera_vista": "2026-12-12T05:53:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPemo0M3FyQzBIeEplYmJ1ank4T0RDODdXVE1BTlUtQkFIUWI2SzhsdnNoVDNLODRJVEV3T1g3Nm1pc25RTlpSUjdfR25lQWcyVWJBT0JmZEpQV185Qnl5cnlqeDViNGw1b3VzMTBtanNGUUhZZlpENmF4aklKbWdtYXp1MkVyVDd4VmdXWUlHN0I2SWtCdUZYMEtSeHNfZDJVR080WnhZM2s1MldwbXpqaUNreFJOUTJkSXVpdXk2ZUtVMDZVdFlxUnVoQ1lvV0tLTWpSZXdURXZoRjRDV2tMZEJlOHZ4bE52RUFYZkNLVHhxaEFQS1AyLUcwZXdROUhPcUFZUl83VW5pcldxSUN6c2JyOEJpdmcxdGhBaTZBS3M2WkprWktZZjI4VXVxeEJrVkFPQTk2R3dmYWU1b3hReA?oc=5",
+    "fecha": "2026-12-11T17:00:00+00:00",
+    "medio": "PR Newswire"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "SandBase",
+  "etapa": "seed",
+  "resumen": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost PR Newswire",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-11T17:00:00+00:00",
+  "ultima_senal": "2026-12-11T17:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:worldmechanicsstartup": {
+  "key": "n:worldmechanicsstartup",
+  "primera_vista": "2026-12-12T05:53:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "World Mechanics startup raises $30 million for AI research for robots — TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlqOFZ2ckk2bHNHTW0wU19DMm1ic3F4ZEtYMHNTWFdteWZPV3RCU190SHZaMURNdWVRMHBJSVA5ZW5UWHF6eWhqcHZJVXNSMi05RW1Vb2p5VGQyTEF1QUt4VDAwbDFOZmRyRDZlSWF2Q0JTWDZtSzV4R0dDVXdxN2xJaG45aTJleUNCb3NQdVRXemRXMUtUbzJrcFRjRTB4VXZXSkxhYzJQX2VwMVd1aEUtQTB6OVJy?oc=5",
+    "fecha": "2026-12-09T21:29:24+00:00",
+    "medio": "UA.NEWS"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "World Mechanics startup",
+  "etapa": "serie-b+",
+  "monto_usd": 30000000.0,
+  "tecnologia": true,
+  "resumen": "World Mechanics startup raises $30 million for AI research for robots — TechCrunch UA.NEWS",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T21:29:24+00:00",
+  "ultima_senal": "2026-12-09T21:29:24+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:blueorigin": {
+  "key": "n:blueorigin",
+  "primera_vista": "2026-12-12T05:53:13+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Blue Origin levanta US$10.000 millones en su primera ronda",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmx0Vi1DM2hCRjNjbmE0anowdU51SEZTSUJxdzNQa1JQbXJMZHo3bHlzVC0xYXNRcTVhcUEtR0Vwci1jcmhtVnhMMEVUcEpRbjJaLTlDNU1RV3V5TS1GQkI0N0dsNXE4ZUM2RzNTYndoMzlnMnFKWHQ3RDQzOGF1Y05LNmNDVmdxanJVX3p4WGpxUQ?oc=5",
+    "fecha": "2026-12-11T19:24:35+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Blue Origin",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "resumen": "Blue Origin levanta US$10.000 millones en su primera ronda El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-11T19:24:35+00:00",
+  "ultima_senal": "2026-12-11T19:24:35+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
  }
 }
