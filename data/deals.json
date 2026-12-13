@@ -10567,12 +10567,12 @@
   "ultima_senal": "2026-11-28T12:35:21+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -15954,6 +15954,14 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmNaODJReXJjc1h1UXliSXktMHNyUUdKck52RlNuNl9sc3Y1RG4tQ3RTSFkwa0RaN2V0T19HN0trSldHTlpVaWk3MlZlQjRiaFF1Y2tlYThFV1J6elR5T2VNN2w3NDN6eEpFUktXMGo2bDRoQ2c0MEtOcFpoTG1KMm9FSDZ6V1pHaUtBcUVHSlBTZ3pyNDItQnlR?oc=5",
     "fecha": "2026-12-09T15:48:00+00:00",
     "medio": "Wisevoter"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AgentPhone levanta US$4,5M para dar teléfono a agentes IA",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWd3ejU0emV6M2xhMTRZdW1oVV9xLVk0U1lMVFlQOWxzTXlEY0hWMlJhVXBKb3NqNFRmTzY5bFJPS3VYVDNKYTQwRmJuRW8zbl96cnotelNlQW93RGU0ckxvcUF1Ry1pY1h1LV95SDRtY01JUkRGZXV0ZVV2cU5fQUJ6UFhONWkzMUVJLW54TQ?oc=5",
+    "fecha": "2026-12-12T23:36:32+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -15967,7 +15975,7 @@
   "resumen": "AgentPhone levanta US$4,5M para dar números a agentes IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-09T15:48:00+00:00",
-  "ultima_senal": "2026-12-10T14:42:40+00:00",
+  "ultima_senal": "2026-12-12T23:36:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 50,
@@ -16118,12 +16126,12 @@
   "ultima_senal": "2026-11-28T07:08:15+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16275,6 +16283,80 @@
    "calidad": 10.0
   },
   "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:whisperaero": {
+  "key": "n:whisperaero",
+  "primera_vista": "2026-12-13T04:25:36+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Whisper Aero Raises $87M to Scale Quieter Electric Propulsion Production in Tennessee",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qWGYtNV92M0tsaEtEdFdNQjdYVzMtN3FIWEtldWNkY3o4aldEaDRZb2hXRFg5THo3dHR1aTBTdktHekZqRWZYbk1mc0JqOVl1bWJxRzVxVGJiSHE1emp1WExIbzZiLWZ1cTY3ZVhrVFJMZUk?oc=5",
+    "fecha": "2026-12-04T08:00:00+00:00",
+    "medio": "Avi-Go"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Whisper Aero",
+  "etapa": "serie-b+",
+  "monto_usd": 87000000.0,
+  "resumen": "Whisper Aero Raises $87M to Scale Quieter Electric Propulsion Production in Tennessee Avi-Go",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-04T08:00:00+00:00",
+  "ultima_senal": "2026-12-04T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 36,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:cprtherapeutics": {
+  "key": "n:cprtherapeutics",
+  "primera_vista": "2026-12-13T04:25:36+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "CPR Therapeutics Closes $500,000 Seed-B Round to Advance Cardiac Arrest Device",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk9CVDVlN0l1LXBoOUw5ODEwZ3M2ODk2TWFVb2I1OUtuNjdaWVFVWVJyWkRicHdDamROa1BRZ1EyOVVYeDN0Sk92XzFTS0FCNzh6SDJuU3dzcUVfeE1rNm5iTDJWRy12ZUVWUzdPa2J4NVlZVzlGbmpHbDNzQ05DQ1JHLUY?oc=5",
+    "fecha": "2026-12-09T15:11:00+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "CPR Therapeutics",
+  "etapa": "seed",
+  "monto_usd": 500.0,
+  "resumen": "CPR Therapeutics Closes $500,000 Seed-B Round to Advance Cardiac Arrest Device Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T15:11:00+00:00",
+  "ultima_senal": "2026-12-09T15:11:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }

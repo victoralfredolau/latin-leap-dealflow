@@ -10899,6 +10899,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:cprtherapeutics",
+   "empresa": "CPR Therapeutics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 500.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "CPR Therapeutics Closes $500,000 Seed-B Round to Advance Cardiac Arrest Device Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-13T04:25:36+00:00",
+   "fecha_evidencia": "2026-12-09T15:11:00+00:00",
+   "ultima_senal": "2026-12-09T15:11:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "CPR Therapeutics Closes $500,000 Seed-B Round to Advance Cardiac Arrest Device",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk9CVDVlN0l1LXBoOUw5ODEwZ3M2ODk2TWFVb2I1OUtuNjdaWVFVWVJyWkRicHdDamROa1BRZ1EyOVVYeDN0Sk92XzFTS0FCNzh6SDJuU3dzcUVfeE1rNm5iTDJWRy12ZUVWUzdPa2J4NVlZVzlGbmpHbDNzQ05DQ1JHLUY?oc=5",
+     "fecha": "2026-12-09T15:11:00+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:giraffebio",
    "empresa": "Giraffe Bio",
    "sitio_web": null,
@@ -12744,49 +12787,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:japanschart",
-   "empresa": "Japan's Chart",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Japan's Chart raises pre-seed to build a safer hybrid rocket Dealroom",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-11-28T07:08:15+00:00",
-   "ultima_senal": "2026-11-28T07:08:15+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Japan's Chart raises pre-seed to build a safer hybrid rocket",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUxfLWdPeVZnb2k2ZU1wZnJwTXFLNVIzbUZTNi1BNDkyVmNwWHJIb09OOE05dnQ3Q0hTeTNySXpROFNDYXdKVFJXM0tZWWhKaGVwTjVaa3doVnJDdmlhOTZlcFp6V1NiMHk3NkM4Um0xcnpLREgtZGZBWDJ5MFFTMVI4ejlxNHVOS1FDWllPQ3dscVd6bFA4MDhB?oc=5",
-     "fecha": "2026-11-28T07:08:15+00:00",
-     "medio": "Dealroom"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:sandbase",
    "empresa": "SandBase",
    "sitio_web": null,
@@ -13099,6 +13099,49 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjlGbGhrbC1TOWJXZl9TRE45WEQtUVdkVi1fUnNCMHZDZTJXY1FGODlLR1lheUpMeWNOR25OdlVQZHNmWnBhS0J6U0xWbFZJdXZCZ3VWT1lNcFhKY0UyRkQzcnQ0bUZPMWRyVUlNa2tockJWS21FU2pQMGRoMjBMWENkN2haMnR6NmdHSXQzNTN5dDdpbVpwT1NlOEQ1NElRU05GRm5EUmFwd0xXSEtzamM5SllTeDlzRnhMcVE2aXRGM0pHVHYwQTkyN20zSDUwNWfSAdgBQVVfeXFMTzRCMEltR0J4MV9kVXhPOUZkVlZHQTh5RTR3MVJuOGFDamdMRlphTEo1cHpuWVpJYXVvQmdoejd4M2RfajdOS3piNjBEbFUxRHdoOHlNSHVJVHQ3TDA3MHhfdC1oa1BTRnhLR2s5OUpEWVk1SEQ5M2dhZ2JjVk9lYUJMYkVnR2UwejhTMTg1X3V0c1pJX0d2Y09aMUdnU2dtdHhqUFVmRnFMNjVvRmtTWm9DYW1DS1hvcnd4SUYwZmV1a2dJVk5PQS1uX2dvcHZEd216Mm5CTjha?oc=5",
      "fecha": "2026-11-27T10:15:27+00:00",
      "medio": "Indian Chemical News"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:japanschart",
+   "empresa": "Japan's Chart",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Japan's Chart raises pre-seed to build a safer hybrid rocket Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-11-28T07:08:15+00:00",
+   "ultima_senal": "2026-11-28T07:08:15+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Japan's Chart raises pre-seed to build a safer hybrid rocket",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUxfLWdPeVZnb2k2ZU1wZnJwTXFLNVIzbUZTNi1BNDkyVmNwWHJIb09OOE05dnQ3Q0hTeTNySXpROFNDYXdKVFJXM0tZWWhKaGVwTjVaa3doVnJDdmlhOTZlcFp6V1NiMHk3NkM4Um0xcnpLREgtZGZBWDJ5MFFTMVI4ejlxNHVOS1FDWllPQ3dscVd6bFA4MDhB?oc=5",
+     "fecha": "2026-11-28T07:08:15+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -13847,7 +13890,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-11T05:52:53+00:00",
    "fecha_evidencia": "2026-12-09T15:48:00+00:00",
-   "ultima_senal": "2026-12-10T14:42:40+00:00",
+   "ultima_senal": "2026-12-12T23:36:32+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -13864,6 +13907,14 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmNaODJReXJjc1h1UXliSXktMHNyUUdKck52RlNuNl9sc3Y1RG4tQ3RTSFkwa0RaN2V0T19HN0trSldHTlpVaWk3MlZlQjRiaFF1Y2tlYThFV1J6elR5T2VNN2w3NDN6eEpFUktXMGo2bDRoQ2c0MEtOcFpoTG1KMm9FSDZ6V1pHaUtBcUVHSlBTZ3pyNDItQnlR?oc=5",
      "fecha": "2026-12-09T15:48:00+00:00",
      "medio": "Wisevoter"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "AgentPhone levanta US$4,5M para dar teléfono a agentes IA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWd3ejU0emV6M2xhMTRZdW1oVV9xLVk0U1lMVFlQOWxzTXlEY0hWMlJhVXBKb3NqNFRmTzY5bFJPS3VYVDNKYTQwRmJuRW8zbl96cnotelNlQW93RGU0ckxvcUF1Ry1pY1h1LV95SDRtY01JUkRGZXV0ZVV2cU5fQUJ6UFhONWkzMUVJLW54TQ?oc=5",
+     "fecha": "2026-12-12T23:36:32+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -17300,57 +17351,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:tamara",
-   "empresa": "Tamara",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 400000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered waya.media",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 36,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-24T22:26:28+00:00",
-   "fecha_evidencia": "2026-11-23T09:16:45+00:00",
-   "ultima_senal": "2026-11-28T12:35:21+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGxnZTM3dnR3c1JjUWpja2tOT0gzNm10dDJJTGg0RUc2aGtxUm9aMmF6Q2UtRVVJSnpkUVlIM3RKYzlXUjdfVXBQNHJxWEpYdHRvMDBjNlA1MXhfUm5ienNCcDJHaVhrYk1Ea3VyQkMtNW5tWVZzSHNnWEZYb2dhbVJ2Q1JUdWR3anV0d2lPRlRoWFBDclRmVmtkdjZxZnM?oc=5",
-     "fecha": "2026-11-23T09:16:45+00:00",
-     "medio": "waya.media"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
-     "fecha": "2026-11-28T12:35:21+00:00",
-     "medio": "shattered.io"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:openaino",
    "empresa": "OpenAI no",
    "sitio_web": null,
@@ -17609,6 +17609,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:whisperaero",
+   "empresa": "Whisper Aero",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 87000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Whisper Aero Raises $87M to Scale Quieter Electric Propulsion Production in Tennessee Avi-Go",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-13T04:25:36+00:00",
+   "fecha_evidencia": "2026-12-04T08:00:00+00:00",
+   "ultima_senal": "2026-12-04T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Whisper Aero Raises $87M to Scale Quieter Electric Propulsion Production in Tennessee",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qWGYtNV92M0tsaEtEdFdNQjdYVzMtN3FIWEtldWNkY3o4aldEaDRZb2hXRFg5THo3dHR1aTBTdktHekZqRWZYbk1mc0JqOVl1bWJxRzVxVGJiSHE1emp1WExIbzZiLWZ1cTY3ZVhrVFJMZUk?oc=5",
+     "fecha": "2026-12-04T08:00:00+00:00",
+     "medio": "Avi-Go"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:jeeves",
    "empresa": "Jeeves",
    "sitio_web": null,
@@ -17733,6 +17776,57 @@
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORkF6dk5oWXhTT3NTNk9MYWE2MzkxTVE0c1FXY192OWpYNjVsSnNEcnd0T09kc2J0eEhmcEtWSFV2V2poOXJLOUI3RlVkZ0xHMkZlc0N2S1pKZS1zaTRsQjZkYTZaVXpGMEZhOGdhVlZmMkdSNzZyRHU4emVZcVJhMzRiN3ZhTmtJUzNXckh3WU9KWGo5alEwTno0ZE1jUXprX21LVVNlQkZkNmhaRHVvcHdFWEgyQkNIUG0xVnVheGRMb3lON1B6T0VMLW4wOFZaY2NIWWtHNjRITndrajdGX1VfX3J6bjJxenMwZFlqMEY5Q19fWlhydFBCZEk?oc=5",
      "fecha": "2026-11-13T15:38:00+00:00",
      "medio": "Blocks & Files"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:tamara",
+   "empresa": "Tamara",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 400000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered waya.media",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 34,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-24T22:26:28+00:00",
+   "fecha_evidencia": "2026-11-23T09:16:45+00:00",
+   "ultima_senal": "2026-11-28T12:35:21+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tamara Secures USD 400M in Asset-Backed Financing from MUFG & Standard Chartered",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGxnZTM3dnR3c1JjUWpja2tOT0gzNm10dDJJTGg0RUc2aGtxUm9aMmF6Q2UtRVVJSnpkUVlIM3RKYzlXUjdfVXBQNHJxWEpYdHRvMDBjNlA1MXhfUm5ienNCcDJHaVhrYk1Ea3VyQkMtNW5tWVZzSHNnWEZYb2dhbVJ2Q1JUdWR3anV0d2lPRlRoWFBDclRmVmtkdjZxZnM?oc=5",
+     "fecha": "2026-11-23T09:16:45+00:00",
+     "medio": "waya.media"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
+     "fecha": "2026-11-28T12:35:21+00:00",
+     "medio": "shattered.io"
     }
    ],
    "motor": "reglas"
@@ -17911,15 +18005,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-12T05:53:13+00:00",
+  "actualizado": "2026-12-13T04:25:36+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 105,
+  "calificados_30d": 102,
   "prioridad_a_30d": 17,
-  "incremento_vs_baseline": 1.75,
-  "cumplimiento_meta": 17.5,
-  "total_deals": 375,
-  "total_calificados": 221,
+  "incremento_vs_baseline": 1.7,
+  "cumplimiento_meta": 17.0,
+  "total_deals": 377,
+  "total_calificados": 222,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-07-20": 1,
@@ -17933,10 +18027,10 @@
    "2026-11-16": 20,
    "2026-11-23": 33,
    "2026-11-30": 25,
-   "2026-12-07": 20
+   "2026-12-07": 21
   },
   "por_fuente": {
-   "Google News": 121,
+   "Google News": 122,
    "Get on Board": 87,
    "LatamList": 14,
    "Startups Latam": 12,
@@ -17946,7 +18040,7 @@
   },
   "por_pais": {
    "Chile": 85,
-   "?": 72,
+   "?": 73,
    "México": 18,
    "Argentina": 16,
    "Colombia": 13,
@@ -17960,84 +18054,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-11T13:20:21+00:00",
-    "fin": "2026-11-11T13:21:52+00:00",
-    "senales_crudas": 257,
-    "descartadas_prefiltro": 101,
-    "procesadas": 32,
-    "deals_nuevos": 12,
-    "calificados_nuevos": 8,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 15,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 159,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 2,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 46,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-12T13:24:01+00:00",
     "fin": "2026-11-12T13:25:29+00:00",
@@ -20290,6 +20306,84 @@
       "fuente": "Hacker News",
       "ok": true,
       "senales": 7,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 45,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-13T04:24:56+00:00",
+    "fin": "2026-12-13T04:25:36+00:00",
+    "senales_crudas": 268,
+    "descartadas_prefiltro": 117,
+    "procesadas": 6,
+    "deals_nuevos": 2,
+    "calificados_nuevos": 1,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 15,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 169,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
       "error": null
      },
      {
