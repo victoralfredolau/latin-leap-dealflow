@@ -3934,5 +3934,83 @@
     "error": null
    }
   ]
+ },
+ {
+  "inicio": "2026-12-14T03:46:34+00:00",
+  "fin": "2026-12-14T03:48:34+00:00",
+  "senales_crudas": 243,
+  "descartadas_prefiltro": 107,
+  "procesadas": 5,
+  "deals_nuevos": 1,
+  "calificados_nuevos": 1,
+  "motor": "llm",
+  "fuentes": [
+   {
+    "fuente": "LatamList",
+    "ok": true,
+    "senales": 10,
+    "error": null
+   },
+   {
+    "fuente": "Contxto",
+    "ok": true,
+    "senales": 15,
+    "error": null
+   },
+   {
+    "fuente": "Startupeable",
+    "ok": false,
+    "senales": 0,
+    "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+   },
+   {
+    "fuente": "TechCrunch LatAm",
+    "ok": true,
+    "senales": 0,
+    "error": null
+   },
+   {
+    "fuente": "Pulso Social",
+    "ok": false,
+    "senales": 0,
+    "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+   },
+   {
+    "fuente": "Startups Latam",
+    "ok": true,
+    "senales": 10,
+    "error": null
+   },
+   {
+    "fuente": "Techla Media",
+    "ok": false,
+    "senales": 0,
+    "error": "HTTPSConnectionPool(host='techla.pro', port=443): Read timed out. (read timeout=25)"
+   },
+   {
+    "fuente": "Google News",
+    "ok": true,
+    "senales": 154,
+    "error": null
+   },
+   {
+    "fuente": "Y Combinator",
+    "ok": true,
+    "senales": 3,
+    "error": null
+   },
+   {
+    "fuente": "Hacker News",
+    "ok": true,
+    "senales": 6,
+    "error": null
+   },
+   {
+    "fuente": "Get on Board",
+    "ok": true,
+    "senales": 45,
+    "error": null
+   }
+  ]
  }
 ]

@@ -12442,12 +12442,12 @@
   "ultima_senal": "2026-11-29T12:21:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16353,6 +16353,44 @@
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:zeafarer": {
+  "key": "n:zeafarer",
+  "primera_vista": "2026-12-14T03:48:34+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3dwQ2FhS0QxTV9zbWM0SkFucklIRDgyMjVISnVNT3d3TDBKOGVWM2pTbFZQRENyUXpuT2ZlLXRRUVV1bmVfbWVUOFBIcFFfcFduVXRnaHVocy1aWU0wMmI0NmtEX3NCRXBpZjctTjJOZFk0N3NYZEttY1VmY1N5X0dMN3hkZjdyX0FB?oc=5",
+    "fecha": "2026-12-08T11:30:00+00:00",
+    "medio": "Wisevoter"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "ZeaFarer",
+  "etapa": "pre-seed",
+  "monto_usd": 2000000.0,
+  "tecnologia": true,
+  "resumen": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech Wisevoter",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-08T11:30:00+00:00",
+  "ultima_senal": "2026-12-08T11:30:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },

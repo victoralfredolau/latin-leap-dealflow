@@ -8199,6 +8199,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:zeafarer",
+   "empresa": "ZeaFarer",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 2000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-14T03:48:34+00:00",
+   "fecha_evidencia": "2026-12-08T11:30:00+00:00",
+   "ultima_senal": "2026-12-08T11:30:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3dwQ2FhS0QxTV9zbWM0SkFucklIRDgyMjVISnVNT3d3TDBKOGVWM2pTbFZQRENyUXpuT2ZlLXRRUVV1bmVfbWVUOFBIcFFfcFduVXRnaHVocy1aWU0wMmI0NmtEX3NCRXBpZjctTjJOZFk0N3NYZEttY1VmY1N5X0dMN3hkZjdyX0FB?oc=5",
+     "fecha": "2026-12-08T11:30:00+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:paraventasdeempresas",
    "empresa": "para ventas de empresas",
    "sitio_web": null,
@@ -14849,49 +14892,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:startupsespanolas",
-   "empresa": "Startups españolas",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Startups españolas captan 3.827M€: el 67% en 16 rondas El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 44,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-29T20:31:36+00:00",
-   "fecha_evidencia": "2026-11-29T12:21:41+00:00",
-   "ultima_senal": "2026-11-29T12:21:41+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Startups españolas captan 3.827M€: el 67% en 16 rondas",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWpkWVp1NGNVWEFhMzY2Zmc3dW9TSGN5QzhMTzRPa2wxeVoyX1lUSXdVWV9OYklIdm1HUkRpWjhnWWZJUldkMWZ1bmZVQjRCc0M0VnFVZ3V4RmVXdkI1VDlGNnF2b2RpWTczT1pFTkpnQUl5Vk95elJlM1FqNUZFcUVyX3RhcFI1Qk9V?oc=5",
-     "fecha": "2026-11-29T12:21:41+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:momoven",
    "empresa": "Momoven",
    "sitio_web": null,
@@ -16964,6 +16964,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:startupsespanolas",
+   "empresa": "Startups españolas",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Startups españolas captan 3.827M€: el 67% en 16 rondas El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-29T20:31:36+00:00",
+   "fecha_evidencia": "2026-11-29T12:21:41+00:00",
+   "ultima_senal": "2026-11-29T12:21:41+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Startups españolas captan 3.827M€: el 67% en 16 rondas",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWpkWVp1NGNVWEFhMzY2Zmc3dW9TSGN5QzhMTzRPa2wxeVoyX1lUSXdVWV9OYklIdm1HUkRpWjhnWWZJUldkMWZ1bmZVQjRCc0M0VnFVZ3V4RmVXdkI1VDlGNnF2b2RpWTczT1pFTkpnQUl5Vk95elJlM1FqNUZFcUVyX3RhcFI1Qk9V?oc=5",
+     "fecha": "2026-11-29T12:21:41+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:remanence",
    "empresa": "Remanence",
    "sitio_web": null,
@@ -18005,15 +18048,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-13T04:25:36+00:00",
+  "actualizado": "2026-12-14T03:48:34+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
   "calificados_30d": 102,
   "prioridad_a_30d": 17,
   "incremento_vs_baseline": 1.7,
   "cumplimiento_meta": 17.0,
-  "total_deals": 377,
-  "total_calificados": 222,
+  "total_deals": 378,
+  "total_calificados": 223,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-07-20": 1,
@@ -18027,10 +18070,10 @@
    "2026-11-16": 20,
    "2026-11-23": 33,
    "2026-11-30": 25,
-   "2026-12-07": 21
+   "2026-12-07": 22
   },
   "por_fuente": {
-   "Google News": 122,
+   "Google News": 123,
    "Get on Board": 87,
    "LatamList": 14,
    "Startups Latam": 12,
@@ -18040,7 +18083,7 @@
   },
   "por_pais": {
    "Chile": 85,
-   "?": 73,
+   "?": 74,
    "México": 18,
    "Argentina": 16,
    "Colombia": 13,
@@ -18054,84 +18097,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-12T13:24:01+00:00",
-    "fin": "2026-11-12T13:25:29+00:00",
-    "senales_crudas": 254,
-    "descartadas_prefiltro": 103,
-    "procesadas": 22,
-    "deals_nuevos": 2,
-    "calificados_nuevos": 1,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 15,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 159,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 2,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 44,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-13T13:18:55+00:00",
     "fin": "2026-11-13T13:20:21+00:00",
@@ -20372,6 +20337,84 @@
       "fuente": "Google News",
       "ok": true,
       "senales": 169,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 3,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 45,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-14T03:46:34+00:00",
+    "fin": "2026-12-14T03:48:34+00:00",
+    "senales_crudas": 243,
+    "descartadas_prefiltro": 107,
+    "procesadas": 5,
+    "deals_nuevos": 1,
+    "calificados_nuevos": 1,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 15,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": false,
+      "senales": 0,
+      "error": "HTTPSConnectionPool(host='techla.pro', port=443): Read timed out. (read timeout=25)"
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 154,
       "error": null
      },
      {
