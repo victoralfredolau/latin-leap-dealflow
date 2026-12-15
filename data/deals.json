@@ -857,6 +857,14 @@
     "url": "https://www.getonbrd.com/jobs/lider-tecnico-de-datos-aws-dsac-chile-santiago",
     "fecha": "2026-11-23T21:06:25+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "DSAC Chile está contratando: Analista de Performance & Business Analytics (E-commerce), Analista de Performance & Business Analytics (E-commerce)",
+    "url": "https://www.getonbrd.com/jobs/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526",
+    "fecha": "2026-12-07T20:20:14+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -874,15 +882,15 @@
   "mensaje": "Nos atrae el enfoque de DSAC Chile en IA y automatización para empresas en LATAM. Vemos que están contratando talento senior, lo que sugiere momentum. Nos gustaría conocer la tracción actual y visión de scaling. ¿Disponibles para una conversación en el próximo mes?",
   "razon": "Startup tecnológica chilena con foco en IA, ciberseguridad y automatización; equipo creciente; temas de alto impacto para empresas LATAM.",
   "fecha_evidencia": "2026-10-07T17:08:06+00:00",
-  "ultima_senal": "2026-11-23T21:06:25+00:00",
+  "ultima_senal": "2026-12-07T20:20:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 85,
+  "score": 86,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -1290,6 +1298,14 @@
     "url": "https://www.getonbrd.com/jobs/member-of-technical-staff-infrastructure-niuro-san-francisco-ca",
     "fecha": "2026-12-10T16:47:36+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer, Lead AWS Infrastructure Engineer, DevOps / Platform Engineer, Member of Technical Staff (Infrastruct",
+    "url": "https://www.getonbrd.com/jobs/senior-frontend-developer-ux-growth-y-conversion-niuro-remote",
+    "fecha": "2026-12-15T06:46:13+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1304,7 +1320,7 @@
   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-  "ultima_senal": "2026-12-10T16:47:36+00:00",
+  "ultima_senal": "2026-12-15T06:46:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -4902,6 +4918,14 @@
     "url": "https://www.getonbrd.com/jobs/analista-ingeniero-a-de-pruebas-qa-agilesoft-spa-remote",
     "fecha": "2026-12-12T01:11:59+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Agilesoft SpA está contratando: Desarrollador/a Java Quarkus, Desarrollador/a BI (Power BI), Analista / Ingeniero/a de Pruebas QA, Arquitecto/a Cloud Native / Integración",
+    "url": "https://www.getonbrd.com/jobs/arquitecto-a-cloud-native-integracion-agilesoft-spa-remote",
+    "fecha": "2026-12-15T01:27:04+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -4916,7 +4940,7 @@
   "resumen": "Somos Agilesoft, un equipo apasionado por crear soluciones tecnológicas que marcan la diferencia. Desarrollamos software a medida, soporte especializado y outsourcing TI, formando equipos de alto nivel para proyectos en Chile y República Do",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-27T17:02:07+00:00",
-  "ultima_senal": "2026-12-12T01:11:59+00:00",
+  "ultima_senal": "2026-12-15T01:27:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -9518,6 +9542,14 @@
     "url": "https://www.getonbrd.com/jobs/functional-tester-ingles-conversacional-tcit-remote",
     "fecha": "2026-11-25T14:25:31+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "TCIT está contratando: Desarrollador Full-Stack Senior, Full-Stack Developer, Full-Stack Developer GCP (Inglés Avanzado), Analista QA Automatizador, Functional Tester (Inglés Conversa",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-react-native-android-ios-tcit-remote",
+    "fecha": "2026-12-14T20:18:12+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9532,15 +9564,15 @@
   "resumen": "Líderes en desarrollo de software en modalidad cloud",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-19T13:37:24+00:00",
-  "ultima_senal": "2026-11-25T14:25:31+00:00",
+  "ultima_senal": "2026-12-14T20:18:12+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9998,6 +10030,14 @@
     "url": "https://www.getonbrd.com/jobs/senior-devops-engineer-checkr-santiago-4551",
     "fecha": "2026-11-24T14:54:05+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Checkr está contratando: Senior Software Engineer – Data Sources, Senior Software Engineer – Integraciones (Crawler), Ingeniero de Software Senior // Back-end, Front-end Engineer (React",
+    "url": "https://www.getonbrd.com/jobs/frontend-engineer-react-typescript-checkr-santiago",
+    "fecha": "2026-12-02T15:46:26+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -10012,15 +10052,15 @@
   "resumen": "Checkr is a San Francisco–based tech company that modernizes verification checks with AI and automation. Founded in 2014, it helps over 100,000 employers make faster, fairer, and more compliant hiring decisions. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-24T14:54:05+00:00",
-  "ultima_senal": "2026-11-24T14:54:05+00:00",
+  "ultima_senal": "2026-12-02T15:46:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10297,12 +10337,12 @@
   "ultima_senal": "2026-11-30T08:10:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12481,12 +12521,12 @@
   "ultima_senal": "2026-11-30T14:43:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12567,12 +12607,12 @@
   "ultima_senal": "2026-11-30T15:51:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12605,12 +12645,12 @@
   "ultima_senal": "2026-11-30T14:22:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -12680,12 +12720,12 @@
   "ultima_senal": "2026-11-30T20:54:52+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12716,12 +12756,12 @@
   "ultima_senal": "2026-11-30T19:06:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -12960,12 +13000,12 @@
   "ultima_senal": "2026-11-30T15:01:21+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -13035,12 +13075,12 @@
   "ultima_senal": "2026-11-30T14:23:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13410,6 +13450,14 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUNhN29ZTXBOVEE5aWdOaGk2OTJxUGU0Vk9ObFYyZUxKQkdDWVRGYU54Z1d6MWxEdTFzamtyUzJDai1tWlVxN181NmQxY0xGQ2tmWFp6YmhYd2ZPc2ZlOGNjWEZpLXFnUElqMEk5cHJIV1pjN0FfLXdObmxvR2NkMVRsTmxFZ25OWkdyamY4dzNwaE5DN20tNl84My1IVFdGMTZHNFBHbk0yZGFS?oc=5",
     "fecha": "2026-12-03T22:09:57+00:00",
     "medio": "areacucuta.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Jeff Dean levanta US$1.200M para su startup Discovery Loop",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0J6YkVJWWRCQWxrWVg4b19hNk92ZW1IT09jMUdkVkFSVzdxWXMxWkE4c0hyYkFodnpWaXhzMlQwdjNqT2xldjdOUVFzWlVSY0RVSXdRRmw3NnBVNElZQm9tMUJpQWFjaGdsaVVUTHU3cjdVcGYweDFWTlRfOEZRWGNkYzQwa21vaFJoS0RaRnNIYzd2VVJqT0ZVVi0?oc=5",
+    "fecha": "2026-12-03T00:48:22+00:00",
+    "medio": "Prensa Mercosur"
    }
   ],
   "inversionistas": [],
@@ -13539,12 +13587,12 @@
   "ultima_senal": "2026-11-30T14:34:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13613,12 +13661,12 @@
   "ultima_senal": "2026-11-30T14:02:07+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14179,12 +14227,12 @@
   "ultima_senal": "2026-11-30T17:51:18+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -14704,12 +14752,12 @@
   "ultima_senal": "2026-12-01T09:15:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14808,6 +14856,14 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjFKNjZpLWNpaU9RV25tdGFOT21uMzg0a0ZLV2psRUJZWDR0VHJRS05HaURrNUROdnZIRm00OFV0LURzVE5BclRieEVEcWhTdFZ4cUlNTGVXWHBnXzVYOUpVUDQ2T3RKVGt5OU04c2w3OGQwbDY3TnBSSHNCQnBVbl80M19oTWtFNElYSDJnT19xV0FRZHNpdGZfbFlTeFhHRVhmUlNCX2drcTI3NkhkNFZfd3U5dEM2OXljWGNR?oc=5",
     "fecha": "2026-12-07T08:06:00+00:00",
     "medio": "Big News Network.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFdLcFN0VFI2N0QwVUVBSHpQT2gyd1Aycm9WT0N6Ql9wNlc0bVhlTFo5bDNlQU1hTWxHUDR2Q2lvbURTTTBCdDhKNWxUNm9zRGVrbElieEdqTWZ0VjJvZUdJSDZfdDg2WFBmMFRkOVdzMHg2U0VFcllMOEswM2V4ZkN2c05SaE9McHhtY21qYWVBT2lUeWxQYjFCWG5OZXRLY3haR096LWQyOWJibEpDbk55bVlPQUlNY2xBbnFB?oc=5",
+    "fecha": "2026-12-07T07:30:00+00:00",
+    "medio": "Big News Network.com"
    }
   ],
   "inversionistas": [],
@@ -14818,7 +14874,7 @@
   "etapa": "seed",
   "resumen": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels Big News Network.com",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-  "fecha_evidencia": "2026-12-07T08:06:00+00:00",
+  "fecha_evidencia": "2026-12-07T07:30:00+00:00",
   "ultima_senal": "2026-12-07T08:06:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
@@ -15962,6 +16018,14 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWd3ejU0emV6M2xhMTRZdW1oVV9xLVk0U1lMVFlQOWxzTXlEY0hWMlJhVXBKb3NqNFRmTzY5bFJPS3VYVDNKYTQwRmJuRW8zbl96cnotelNlQW93RGU0ckxvcUF1Ry1pY1h1LV95SDRtY01JUkRGZXV0ZVV2cU5fQUJ6UFhONWkzMUVJLW54TQ?oc=5",
     "fecha": "2026-12-12T23:36:32+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AgentPhone Raises $4.5M to Give AI Agents Their Own Phone Numbers",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTZDa1lxdG1XUVhiMnliRUx4RjE4Qk5uX1E3NWpkVlZHNnJESmxFaThOU1pibnV2a21TR3hzNlV5WkwzNWNkMmV4Q0JuTWxielA1UDhEVkxMblFReElLT2NGb2p5bWNJVHZxSlk0VTRLVFRXM01FcXpWYnRNZHhOTURvV09oOWhvX2hfbXQ2eG10akNOZ1dDdDZmeTVndmhTVk9YbQ?oc=5",
+    "fecha": "2026-12-15T08:10:01+00:00",
+    "medio": "AI Insider"
    }
   ],
   "inversionistas": [],
@@ -15975,7 +16039,7 @@
   "resumen": "AgentPhone levanta US$4,5M para dar números a agentes IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-09T15:48:00+00:00",
-  "ultima_senal": "2026-12-12T23:36:32+00:00",
+  "ultima_senal": "2026-12-15T08:10:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 50,
@@ -16390,6 +16454,161 @@
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:gatblac.com": {
+  "key": "d:gatblac.com",
+  "primera_vista": "2026-12-15T10:05:20+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Gatblac está contratando: Analista Funcional QA",
+    "url": "https://www.getonbrd.com/jobs/analista-funcional-qa-gatblac-remote-67ce",
+    "fecha": "2026-12-14T20:33:10+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Gatblac",
+  "sitio_web": "https://gatblac.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Empresa de tecnología especializada en desarrollo de soluciones de software avanzado. Ofrece productos innovadores como LARA Chatbots e Ivento, utilizando IA y blockchain para optimizar la experiencia del cliente y mejorar las operaciones e",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-14T20:33:10+00:00",
+  "ultima_senal": "2026-12-14T20:33:10+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:nviro.cl": {
+  "key": "d:nviro.cl",
+  "primera_vista": "2026-12-15T10:05:20+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "nviro está contratando: Desarrollador Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-nviro-santiago-1429",
+    "fecha": "2026-12-14T14:48:32+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "nviro",
+  "sitio_web": "https://nviro.cl/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "Nviro proporciona herramientas tecnológicas para la captura, análisis y monitoreo periódico de su impacto en la naturaleza, cumpliendo con los estándares actuales del mercado y la regulación ambiental vigente",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-14T14:48:32+00:00",
+  "ultima_senal": "2026-12-14T14:48:32+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:ogp.economia.cl": {
+  "key": "d:ogp.economia.cl",
+  "primera_vista": "2026-12-15T10:05:20+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "OGP MINECON está contratando: Ingeniero/a de Software",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-software-ogp-minecon-remote-330a",
+    "fecha": "2026-12-14T20:29:46+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "OGP MINECON",
+  "sitio_web": "https://www.ogp.economia.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "La Oficina de Grandes Proyectos  del Ministerio de Economía tiene como principal objetivo promover la inversión como motor de desarrollo, generación de empleo, y bienestar de las comunidades.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-14T20:29:46+00:00",
+  "ultima_senal": "2026-12-14T20:29:46+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:decreditos": {
+  "key": "n:decreditos",
+  "primera_vista": "2026-12-15T10:05:20+00:00",
+  "senales": [
+   {
+    "fuente": "Startups Latam",
+    "tipo": "noticia",
+    "titulo": "Fintech chilena de créditos, levanta US$14 millones en deuda y capital para profundizar su entrada al mercado hipotecario",
+    "url": "https://startupslatam.com/fintech-chilena-de-creditos-levanta-us14-millones-en-deuda-y-capital-para-profundizar-su-entrada-al-mercado-hipotecario/",
+    "fecha": "2026-12-14T14:00:00+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "de créditos",
+  "pais": "Chile",
+  "etapa": "serie-a",
+  "monto_usd": 14000000.0,
+  "tecnologia": true,
+  "resumen": "Banca.me, la fintech chilena que otorga créditos a personas y ofrece software de evaluación a inmobiliarias, levantó US$14 millones. De ese total, US$13 millones corresponden a deuda no bancaria, aportada por fondos locales que transan en l",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-14T14:00:00+00:00",
+  "ultima_senal": "2026-12-14T14:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 7.5,
    "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
