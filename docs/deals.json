@@ -2111,49 +2111,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:stilo",
-   "empresa": "Stilo",
-   "sitio_web": null,
-   "pais": "México",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 765000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Chilean startup Stilo raised $765K led by Fen Ventures, with participation from Platanus Ventures and angel investors. Founded… The post Stilo raises $765K to expand in Mexico appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T15:50:00+00:00",
-   "ultima_senal": "2026-12-01T15:50:00+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Stilo raises $765K to expand in Mexico",
-     "url": "https://latamlist.com/stilo-raises-765k-to-expand-in-mexico/",
-     "fecha": "2026-12-01T15:50:00+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:conduce",
    "empresa": "Conduce",
    "sitio_web": null,
@@ -2192,6 +2149,49 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFZER28wemdOdGt0TGNjOTlPS2ZCcWRaMERYVXg4LVl2NmdRUmJucDNVc2RTQ3gxb19xNGMxVzBwTjU1N1cwM0g2QTlDeW51c2xzZ3JfWjdWQmRZcG1hdC1fSlRpSDI2eEhHSlVOQnhpaDhVVndLS0QyTEh4Rk1ybXlqdEdrUFpBNE5FX0ZLbzg?oc=5",
      "fecha": "2026-12-02T21:03:28+00:00",
      "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:c1do1",
+   "empresa": "C1DO1",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 2500000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chilean edtech startup C1DO1 raised $2.5M in a round led by Invexor Venture Partners, with participation from Chilean… The post C1DO1 raises $2.5M to expand AI training platform appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 86,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-10T17:17:33+00:00",
+   "ultima_senal": "2026-12-10T17:17:33+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "C1DO1 raises $2.5M to expand AI training platform",
+     "url": "https://latamlist.com/c1do1-raises-2-5m-to-expand-ai-training-platform/",
+     "fecha": "2026-12-10T17:17:33+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -2517,6 +2517,49 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd245bUZaQi1xbkM2Uld1V00zMDZqOGJhTms5Q1d1eW14MjVRN1Y1Sng4NGpIeTdKM2JrWTdmam5Udmc0Yy1KVXlVUmRsSERxSk5rUjZSTmpUR2tlejJ1d1FhZ1UzZnlkdVpGaVprMnZPeWlkYnByOVYzZVJRckdhS3gzNXNPWS1nZ180N3dGb2cyRHB6UGJ4dVN3a2RKZ2lnZDQ4TlcxYw?oc=5",
      "fecha": "2026-11-27T19:51:13+00:00",
      "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:stilo",
+   "empresa": "Stilo",
+   "sitio_web": null,
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 765000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chilean startup Stilo raised $765K led by Fen Ventures, with participation from Platanus Ventures and angel investors. Founded… The post Stilo raises $765K to expand in Mexico appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 84,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T15:50:00+00:00",
+   "ultima_senal": "2026-12-01T15:50:00+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Stilo raises $765K to expand in Mexico",
+     "url": "https://latamlist.com/stilo-raises-765k-to-expand-in-mexico/",
+     "fecha": "2026-12-01T15:50:00+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -3376,6 +3419,57 @@
    "motor": "reglas"
   },
   {
+   "key": "n:bancame",
+   "empresa": "Banca.me",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 14000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chilean fintech Banca.me raised $14M, including $13M in debt from undisclosed local investment funds and $1M in equity… The post Banca.me raises $14M in debt and equity appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 71,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T17:06:07+00:00",
+   "ultima_senal": "2026-12-15T19:29:46+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Banca.me raises $14M in debt and equity",
+     "url": "https://latamlist.com/banca-me-raises-14m-in-debt-and-equity/",
+     "fecha": "2026-12-15T19:29:46+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fintech Banca.me levanta US$14M, entre deuda y capital, para impulsar su negocio de créditos hipotecarios en Chile",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeXptVjh0R3E0VjdSU3Vmdk1hUUtGamFvRHBHWHBqdHFIWWp5b2VPN0hSbmQwSm9wZHBld2dVdkk1VTd5UThiUzBHT3J0ZEJBa0tPWHBwT0pMTmoxQmJDOTlqd3RKQTNYSlU4OUJ1bl9MSjZIUEVxWU9iM2JmMHVJNDB6bmgtVmFneWZISmtyLU9XN2taWXUxN19sMndyRmx4Ung5QXlZUGdxQ3VvLU1jNEg1dzNUczZ6X0syai1ITk15SGNEOG11eFJZaHpnb3ZVeXpic3VOTGxYS3RoWDlQcWxwTQ?oc=5",
+     "fecha": "2026-12-15T17:06:07+00:00",
+     "medio": "Latam Fintech Hub"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:factorit.com",
    "empresa": "Factor IT",
    "sitio_web": "http://www.factorit.com",
@@ -3740,7 +3834,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-22T21:50:01+00:00",
-   "ultima_senal": "2026-12-07T17:22:17+00:00",
+   "ultima_senal": "2026-12-15T13:48:24+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -3780,6 +3874,14 @@
      "titulo": "42Labs está contratando: Full-Stack Sr (Java, Spring Boot, Angular, Apigee), Back-end Developer (Java/Spring Boot/apigee), Technical Lead (Python, AWS, API), Android Developer (Kotlin)",
      "url": "https://www.getonbrd.com/jobs/android-developer-kotlin-42labs-santiago",
      "fecha": "2026-12-07T17:22:17+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "42Labs está contratando: Senior Developer AWS & Python",
+     "url": "https://www.getonbrd.com/jobs/senior-developer-aws-python-42labs-santiago",
+     "fecha": "2026-12-15T13:48:24+00:00",
      "medio": null
     }
    ],
@@ -4555,6 +4657,65 @@
      "titulo": "3IT está contratando: Líder Técnico Golang, Full-Stack (Angular 17+ Java + Spring Boot), Desarrollador(a) Full-Stack Senior Java & Angular, Desarrollador Front-end, Ingeniero QA Func",
      "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-mobile-3it-santiago",
      "fecha": "2026-12-07T14:42:11+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:agilistik.cl",
+   "empresa": "Agilistik",
+   "sitio_web": "https://agilistik.cl/",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Agilistik Scaled Agile (SAFe) Bronze Partners y ICAgile Partners. Especialistas en agilidad y desarrollo de software. Trabajamos con los clientes más grandes de Chile y LATAM. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-11T13:21:52+00:00",
+   "fecha_evidencia": "2026-11-10T15:57:51+00:00",
+   "ultima_senal": "2026-12-15T18:56:09+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agilistik está contratando: IT Specialist (Oracle/Unix)",
+     "url": "https://www.getonbrd.com/jobs/it-specialist-oracle-unix-agilistik-santiago",
+     "fecha": "2026-11-10T15:57:51+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agilistik está contratando: IT Specialist",
+     "url": "https://www.getonbrd.com/jobs/it-specialist-agilistik-santiago",
+     "fecha": "2026-11-23T13:11:27+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agilistik está contratando: Desarrollador Java y React, Desarrollador Mobile y Web (React)",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-mobile-y-web-react-agilistik-santiago",
+     "fecha": "2026-12-15T18:56:09+00:00",
      "medio": null
     }
    ],
@@ -6042,7 +6203,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-23T16:43:32+00:00",
-   "ultima_senal": "2026-11-24T22:22:37+00:00",
+   "ultima_senal": "2026-11-27T16:29:27+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -6066,6 +6227,14 @@
      "titulo": "Imagemaker está contratando: Ingeniero DevOps Cl",
      "url": "https://www.getonbrd.com/jobs/ingeniero-devops-cl-imagemaker-santiago",
      "fecha": "2026-11-24T22:22:37+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Imagemaker está contratando: Desarrollador Full-Stack Java / Angular 2+ Cl, Arquitecto de Software Cl, Desarrollador Oracle Co",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-oracle-co-imagemaker-remote",
+     "fecha": "2026-11-27T16:29:27+00:00",
      "medio": null
     }
    ],
@@ -7143,57 +7312,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:agilistik.cl",
-   "empresa": "Agilistik",
-   "sitio_web": "https://agilistik.cl/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Agilistik Scaled Agile (SAFe) Bronze Partners y ICAgile Partners. Especialistas en agilidad y desarrollo de software. Trabajamos con los clientes más grandes de Chile y LATAM. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-11T13:21:52+00:00",
-   "fecha_evidencia": "2026-11-10T15:57:51+00:00",
-   "ultima_senal": "2026-11-23T13:11:27+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Agilistik está contratando: IT Specialist (Oracle/Unix)",
-     "url": "https://www.getonbrd.com/jobs/it-specialist-oracle-unix-agilistik-santiago",
-     "fecha": "2026-11-10T15:57:51+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Agilistik está contratando: IT Specialist",
-     "url": "https://www.getonbrd.com/jobs/it-specialist-agilistik-santiago",
-     "fecha": "2026-11-23T13:11:27+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:dynamicdevs.io",
    "empresa": "Dynamic Devs",
    "sitio_web": "https://www.dynamicdevs.io",
@@ -8261,6 +8379,135 @@
      "url": "https://startupslatam.com/fintech-chilena-de-creditos-levanta-us14-millones-en-deuda-y-capital-para-profundizar-su-entrada-al-mercado-hipotecario/",
      "fecha": "2026-12-14T14:00:00+00:00",
      "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:equitylink",
+   "empresa": "Equity Link",
+   "sitio_web": null,
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 14000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Mexican fintech Equity Link secured $14M in debt financing from Accial Capital. Equity Link provides working capital solutions… The post Equity Link secures $14M in debt financing from Accial Capital appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-11T18:07:49+00:00",
+   "ultima_senal": "2026-12-11T18:07:49+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Equity Link secures $14M in debt financing from Accial Capital",
+     "url": "https://latamlist.com/equity-link-secures-14m-in-debt-financing-from-accial-capital/",
+     "fecha": "2026-12-11T18:07:49+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:aktoriarobotics",
+   "empresa": "Aktoria Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data Analytics India Magazine",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T14:00:00+00:00",
+   "ultima_senal": "2026-12-15T14:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTdDMWJfT1ZvSHkyajlrQUJLeVhOUE9sb1ZoTWVFbFBnZXEycnRkYld4SzdhS0k3a2xhZlNoZzVsVjhYclRPMDMyZ2pWR1RFVnhRSWVuZ0dzbE95UXItTmtCbFpDNHBsOXFQWWVOVi1pa0tLUGVMbXRJWDEwcW9melE5XzZvWVFYMThUT1NuckFyOGNFVVRzQ08xUWl3LU52aU4yRWhIWXNtMVpwb0VneEV6Vk5wUDMxT1ZMVi1ZYzBQRXhwX0xodndlUVVPclhJNUZxb3NuUWdnR1lieWc2UzJTNGFHTTU1?oc=5",
+     "fecha": "2026-12-15T14:00:00+00:00",
+     "medio": "Analytics India Magazine"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:retaildatastartupcentercheck",
+   "empresa": "Retail Data Startup CenterCheck",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 2000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Retail Data Startup CenterCheck Raises $2M Pre-Seed Round Commercial Observer",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T11:00:43+00:00",
+   "ultima_senal": "2026-12-15T11:00:43+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Retail Data Startup CenterCheck Raises $2M Pre-Seed Round",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2c4RVFQRUdxUFVsZXVESVQ4ZkJvWEhRNDZ6VXhzWkFUNENKUFJUM19scVEyU0syaGNhRGkxb05CUHNLTC1fVWtqd29BMXlzcGJNLUl6Q1h2S3oyQ0s0bEU0dDFoQW1rODJqUXB0T05OTGxyRElXUkZyRjJBeVMwa2JyRFJydFhIdnc?oc=5",
+     "fecha": "2026-12-15T11:00:43+00:00",
+     "medio": "Commercial Observer"
     }
    ],
    "motor": "reglas"
@@ -9695,6 +9942,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:olivelabs",
+   "empresa": "OliveLabs",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "OliveLabs raises seed funding to automate international shipping work with AI Superpower Daily",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T02:54:00+00:00",
+   "ultima_senal": "2026-12-15T02:54:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "OliveLabs raises seed funding to automate international shipping work with AI",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWhkcEhZUHZBaUxCZmstNkNBa0Z5YVNkcE5mZ1NKcGZGQm5LMFRjdWJfNEdRMlRyMFhwR2lJRld2X1BYUUpZNHdGQWZyaXdUUzlRRDVOY29DRVY3RXVGSEhmU2dSQlE0N2pBblR2WENpTG9UdFBnRjhFWW5zZXFzZ1NzMkJ1d0J6dXRyR1plVDNSMTVycU1EZWUxN3MzUGlHMnRIVmxKT21WQ3p5ajE2UQ?oc=5",
+     "fecha": "2026-12-15T02:54:00+00:00",
+     "medio": "Superpower Daily"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:gruposud.com",
    "empresa": "GRUPO SUD",
    "sitio_web": "http://www.gruposud.com",
@@ -10751,57 +11041,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:ikkb",
-   "empresa": "IKKB",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 3000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "IKKB Raises $3M Seed Round Led by Canary Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-26T21:32:10+00:00",
-   "fecha_evidencia": "2026-11-26T15:43:11+00:00",
-   "ultima_senal": "2026-12-01T16:54:45+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "IKKB Raises $3M Seed Round Led by Canary",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
-     "fecha": "2026-11-26T15:43:11+00:00",
-     "medio": "Wisevoter"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "IKKB raises $3M in seed round",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYXZTOEluYnQxUC12VzdVRFpwc2YwUXZjWGNHU0NDVFBvRGQ4ZmprajNxdE95LUFUOUJtamFFMXRrNE12ZVFqejhhYlFOWFc3bmVsRTZ4OFhTV0t2ZWxZM9IBZkFVX3lxTE9KS28xSndmdmphTFVNbEdTT0FQNUVxUmhkRGU5Y3BQeXNpdlBHRm40dU9La0pEa2o2S0s2LUtURURvNU9mUW9ReXlRZ1FkOGxvQm1XOTNTTG02M2lhaHFYQ0hwMjB2Zw?oc=5",
-     "fecha": "2026-12-01T16:54:45+00:00",
-     "medio": "LatamList"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:jeffdean",
    "empresa": "Jeff Dean",
    "sitio_web": null,
@@ -10856,49 +11095,6 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0J6YkVJWWRCQWxrWVg4b19hNk92ZW1IT09jMUdkVkFSVzdxWXMxWkE4c0hyYkFodnpWaXhzMlQwdjNqT2xldjdOUVFzWlVSY0RVSXdRRmw3NnBVNElZQm9tMUJpQWFjaGdsaVVUTHU3cjdVcGYweDFWTlRfOEZRWGNkYzQwa21vaFJoS0RaRnNIYzd2VVJqT0ZVVi0?oc=5",
      "fecha": "2026-12-03T00:48:22+00:00",
      "medio": "Prensa Mercosur"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:avra",
-   "empresa": "Avra",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 6000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Avra raises $6M seed round led by NXTP LatamList",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-02T05:01:50+00:00",
-   "ultima_senal": "2026-12-02T05:01:50+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Avra raises $6M seed round led by NXTP",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QkdoQktOSFdOT0lDYUZEaEJhd1g5dzQtVnZQOW85X01oQlVCOEFBR2ozQ2JINDdxY3FIWC1oRW12X01ZanRMZ2cxblB4cFpvMTRlME1GcmxFR2lOVHFrMEN5cXhaZFdDdWVJStIBckFVX3lxTE95S0tpOW1LVmJRckM2VlhpUzR5eXpUTDZvN1N1V3Zvb0tLVUl0T1hOOWw2X1JlX0tDRHFwYTVtOFRLN3ZRVVpiMlRqV1Fza2ZfVC1SajBNWWFUX0Itb1g4TEc3UlRvS0ItdzV2cXk0OGxNZw?oc=5",
-     "fecha": "2026-12-02T05:01:50+00:00",
-     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -11200,6 +11396,178 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk9CVDVlN0l1LXBoOUw5ODEwZ3M2ODk2TWFVb2I1OUtuNjdaWVFVWVJyWkRicHdDamROa1BRZ1EyOVVYeDN0Sk92XzFTS0FCNzh6SDJuU3dzcUVfeE1rNm5iTDJWRy12ZUVWUzdPa2J4NVlZVzlGbmpHbDNzQ05DQ1JHLUY?oc=5",
      "fecha": "2026-12-09T15:11:00+00:00",
      "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:fluxnium",
+   "empresa": "Fluxnium",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 7000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed BBN Times",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-03T10:44:15+00:00",
+   "ultima_senal": "2026-12-03T10:44:15+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUE2a0NYSGU4R2hwWmFFQ2ZvdkFSWFUtSkxsbHE3NFA3TUkwZkFfV0VFTFpkSkpfeUR1RzF3cnFWek44UXRzVjltN1czaWJteEZqaEhzbGVGVC05UVlidEFsR2lTczFLMlJDeDJJOTR1emlsNEotUXVPdTk1b1ZXRnhoSmoxbmlQUXlla2d5cnBHVjJZREozbDFnOHdrOFVFam9WWWRITGdndVZjYVhvMXQzWUwtMkRSdnB4RE1kSW80dw?oc=5",
+     "fecha": "2026-12-03T10:44:15+00:00",
+     "medio": "BBN Times"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:hermesvision",
+   "empresa": "Hermes Vision",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1600000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Hermes Vision raises $1.6M to spot-spray weeds with farmers' own drones Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T14:43:31+00:00",
+   "ultima_senal": "2026-12-15T14:43:31+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Hermes Vision raises $1.6M to spot-spray weeds with farmers' own drones",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkJpeHp0MmRWeGY4eGdkWjRjZHVHdE9LN0pZRlhtbFBiZ2VwVk85TmF6V1poMGpoeGxxeE1pcV94TUp2TG5VTXBNZWpBbzNSRlYxQ1dxNkJmNXlVaUZLSnU3RW5ob1R1blhDcnBNdVo0akFZSkRTYThmX2NDMlpfSnhCQU1RUkxwMC0tXzVxdnlndWxmZVBLZWt1b2pZcmo1SS13OVBR?oc=5",
+     "fecha": "2026-12-15T14:43:31+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:ycbackedkara",
+   "empresa": "YC-backed Kara",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 8.2,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "YC-backed Kara raises $8.2 mn to develop diamond-based chips The Times of India",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T16:04:00+00:00",
+   "ultima_senal": "2026-12-15T16:04:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "YC-backed Kara raises $8.2 mn to develop diamond-based chips",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcmN2RmdRZ2UyZW9faEFBZDJ2V1I1ZjZBbk5PM0NoWks5UFpkUHVZZlZ3TnlZSTZNd1dzRUtWZ192OFNEM1Z1bzBjdmpmZUtuWWUwdlM2T3BQa0xDYjBKcWZuSjhEbFVmbnRFQkhrNG81VXBMeGM4V0Jyd2stbV9fUzJqT2t3TmhDVW1kS1ZaT2ZHR3pNbzh5bTBEVVBCaTdfTGVJZ3BlZktxRkJQcURycUF6Qi1IYXJtN0wtM2VONGZja1pWMjlTR2NnQjRlT0pDUnZjcEpjZ0wyMVAtbmfSAeMBQVVfeXFMTmR5eG1hM1ViTWJVS0lERmhOMHd2SVNCdGZRbmVYNUZqNHJ1WGt3aFlGdndTWDlFVFF4a3dFcFlYNHNGQVRvdWlVQWNTYTJTY0liSDk1RlYwQWZmU2dUMS02b2NpSFZNOEFsZG1wOXUtOGJZMVhrV2swWFJOOXV2WXZXZXlob04tVlBmOEw3cnBzOHZqYmVPVU1yUFcyQnVMOXdSNWw5cm85aVU1NzhDTWZPYnpxS3hYWUVSTEhrQU1KUmFuVGxLSHlVeHMwb3M1dXN3YjlOQmpPWHBhQkM1TURKV2s?oc=5",
+     "fecha": "2026-12-15T16:04:00+00:00",
+     "medio": "The Times of India"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:jumpad",
+   "empresa": "Jumpad",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 2600000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Jumpad raises $2.6M in seed funding LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T23:44:16+00:00",
+   "ultima_senal": "2026-12-15T23:44:16+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Jumpad raises $2.6M in seed funding",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92WHdReUk2VGMtUEMtbmwteDZjSlEyNk9GLThSUTEtbmVkQWI5Q21FdVZlaHlZUEFKS2Vab3VCb1JaRzlKWlpBSkN2UjVnTFcyY2YtdnJWWVlSNDg5VHR5enZ0ODFJelh00gFuQVVfeXFMTkZFTmwxbVZ6NERXeWkxa0paWTMyNG13WF9FSUpuY19IenVDWkZDZ0RpNXJ6UFdPTzluMXRuSHdPUlk5ZWVGYXZtVjVTaS1RMXZQbWIzSnB1WXowOVVuNV9SM3FMTUs5dlRnMFpMN0E?oc=5",
+     "fecha": "2026-12-15T23:44:16+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -12553,6 +12921,57 @@
    "motor": "reglas"
   },
   {
+   "key": "n:ikkb",
+   "empresa": "IKKB",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 3000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "IKKB Raises $3M Seed Round Led by Canary Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-26T21:32:10+00:00",
+   "fecha_evidencia": "2026-11-26T15:43:11+00:00",
+   "ultima_senal": "2026-12-01T16:54:45+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "IKKB Raises $3M Seed Round Led by Canary",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
+     "fecha": "2026-11-26T15:43:11+00:00",
+     "medio": "Wisevoter"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "IKKB raises $3M in seed round",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYXZTOEluYnQxUC12VzdVRFpwc2YwUXZjWGNHU0NDVFBvRGQ4ZmprajNxdE95LUFUOUJtamFFMXRrNE12ZVFqejhhYlFOWFc3bmVsRTZ4OFhTV0t2ZWxZM9IBZkFVX3lxTE9KS28xSndmdmphTFVNbEdTT0FQNUVxUmhkRGU5Y3BQeXNpdlBHRm40dU9La0pEa2o2S0s2LUtURURvNU9mUW9ReXlRZ1FkOGxvQm1XOTNTTG02M2lhaHFYQ0hwMjB2Zw?oc=5",
+     "fecha": "2026-12-01T16:54:45+00:00",
+     "medio": "LatamList"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:rialto",
    "empresa": "Rialto",
    "sitio_web": null,
@@ -12591,6 +13010,49 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3FjaFd2V2U3dFh6VDJ2bm5kM1RDNUtwbjRfdmRDZ3p6b0lNNURrVGxnc19VM0UxUnFCN1dHbDBZa0VkY1NBczkyb1dqd3BNTDN5RWlLNDBhTV8zdDdxbmJuYlJGd0ZQeFgxUXJhLWRUWmpEeERQREVDVldIM0E2c3I2U2JEU2FVdlRTeDZ3?oc=5",
      "fecha": "2026-11-27T08:00:00+00:00",
      "medio": "KuCoin"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:avra",
+   "empresa": "Avra",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 6000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Avra raises $6M seed round led by NXTP LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T05:01:50+00:00",
+   "ultima_senal": "2026-12-02T05:01:50+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Avra raises $6M seed round led by NXTP",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QkdoQktOSFdOT0lDYUZEaEJhd1g5dzQtVnZQOW85X01oQlVCOEFBR2ozQ2JINDdxY3FIWC1oRW12X01ZanRMZ2cxblB4cFpvMTRlME1GcmxFR2lOVHFrMEN5cXhaZFdDdWVJStIBckFVX3lxTE95S0tpOW1LVmJRckM2VlhpUzR5eXpUTDZvN1N1V3Zvb0tLVUl0T1hOOWw2X1JlX0tDRHFwYTVtOFRLN3ZRVVpiMlRqV1Fza2ZfVC1SajBNWWFUX0Itb1g4TEc3UlRvS0ItdzV2cXk0OGxNZw?oc=5",
+     "fecha": "2026-12-02T05:01:50+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -13557,49 +14019,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:mendel",
-   "empresa": "Mendel",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Mendel, a Latin American fintech that helps companies manage corporate expenses, secured a credit line from BBVA Spark.… The post Mendel secures credit line from BBVA Spark appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 51,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T14:30:00+00:00",
-   "ultima_senal": "2026-12-01T14:30:00+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Mendel secures credit line from BBVA Spark",
-     "url": "https://latamlist.com/mendel-secures-credit-line-from-bbva-spark/",
-     "fecha": "2026-12-01T14:30:00+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:raison",
    "empresa": "Raison",
    "sitio_web": null,
@@ -13637,49 +14056,6 @@
      "titulo": "Raison Raises €2 Million to Expand AI Adoption",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
      "fecha": "2026-12-02T08:34:49+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:anratechnologies",
-   "empresa": "ANRA Technologies",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "ANRA Technologies Closes Growth Equity Round Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 51,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T19:19:48+00:00",
-   "ultima_senal": "2026-12-01T19:19:48+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "ANRA Technologies Closes Growth Equity Round",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2U1LUprbkZkNWVZTnZzQXVnbTVrVFJ6UEgxaXdxSGo3TElVYXlFTHE2N2hxZGlIYzFtS3NIRGhjTDU5SW96RV9HU3RKQktMcEJhaFBqNDk4YmZYQkhRUE9SSnZaaVdnLWVRczE5QW4wYXFQamZlcy1oNHBua0gwbnh3WEhuYzhaS3ZkZFhuVEE?oc=5",
-     "fecha": "2026-12-01T19:19:48+00:00",
      "medio": "Wisevoter"
     }
    ],
@@ -13909,27 +14285,27 @@
    "motor": "reglas"
   },
   {
-   "key": "n:sunriserobotics",
-   "empresa": "Sunrise Robotics",
+   "key": "n:mendel",
+   "empresa": "Mendel",
    "sitio_web": null,
    "pais": null,
    "ciudad": null,
    "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 40000000.0,
+   "etapa": "desconocida",
+   "monto_usd": null,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Sunrise Robotics Raises $40 Million in Series A Wisevoter",
+   "resumen": "Mendel, a Latin American fintech that helps companies manage corporate expenses, secured a credit line from BBVA Spark.… The post Mendel secures credit line from BBVA Spark appeared first on LatamList .",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
    "score": 50,
    "desglose": {
     "geografia": 7.5,
-    "etapa": 7.5,
+    "etapa": 12.5,
     "tecnologia": 15.0,
-    "senal": 10.5,
+    "senal": 4.5,
     "calidad": 10.0
    },
    "prioridad": "C",
@@ -13937,15 +14313,58 @@
    "conocido": false,
    "conocido_fuente": null,
    "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T11:34:54+00:00",
-   "ultima_senal": "2026-12-01T11:34:54+00:00",
+   "fecha_evidencia": "2026-12-01T14:30:00+00:00",
+   "ultima_senal": "2026-12-01T14:30:00+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Mendel secures credit line from BBVA Spark",
+     "url": "https://latamlist.com/mendel-secures-credit-line-from-bbva-spark/",
+     "fecha": "2026-12-01T14:30:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:anratechnologies",
+   "empresa": "ANRA Technologies",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "ANRA Technologies Closes Growth Equity Round Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T19:19:48+00:00",
+   "ultima_senal": "2026-12-01T19:19:48+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Sunrise Robotics Raises $40 Million in Series A",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM29EdkFfdUszZzc4bDQwX2c5MC1seXhiMmlTU21nTElZaU9lUm1yMGpfcXBrUWdlYVY0bWtScXlDd3pSZTVJR1FaeWhjbjNXWkpvTndPUnhLRHlwZHNNNktTeWJkenNfZVFvZHExTDRfYmNqbVhSS0tMZDViTHdJdjF1ZVRFVlBiVmc?oc=5",
-     "fecha": "2026-12-01T11:34:54+00:00",
+     "titulo": "ANRA Technologies Closes Growth Equity Round",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2U1LUprbkZkNWVZTnZzQXVnbTVrVFJ6UEgxaXdxSGo3TElVYXlFTHE2N2hxZGlIYzFtS3NIRGhjTDU5SW96RV9HU3RKQktMcEJhaFBqNDk4YmZYQkhRUE9SSnZaaVdnLWVRczE5QW4wYXFQamZlcy1oNHBua0gwbnh3WEhuYzhaS3ZkZFhuVEE?oc=5",
+     "fecha": "2026-12-01T19:19:48+00:00",
      "medio": "Wisevoter"
     }
    ],
@@ -14151,6 +14570,49 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTZDa1lxdG1XUVhiMnliRUx4RjE4Qk5uX1E3NWpkVlZHNnJESmxFaThOU1pibnV2a21TR3hzNlV5WkwzNWNkMmV4Q0JuTWxielA1UDhEVkxMblFReElLT2NGb2p5bWNJVHZxSlk0VTRLVFRXM01FcXpWYnRNZHhOTURvV09oOWhvX2hfbXQ2eG10akNOZ1dDdDZmeTVndmhTVk9YbQ?oc=5",
      "fecha": "2026-12-15T08:10:01+00:00",
      "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:kara",
+   "empresa": "Kara",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 8199999.999999999,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Kara levanta US$8,2M para enfriar chips de IA con diamante El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T23:06:35+00:00",
+   "ultima_senal": "2026-12-15T23:06:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Kara levanta US$8,2M para enfriar chips de IA con diamante",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzJNYWdVVHh0WFZ5eXhoVnVjU000MmV1ZFlHOTNZUUtaVnlsZ1pGRTFxVlU1ZFNINEJlLXM4OGlzczU2bU9RUm1rQWpWbnYxZzhwUXliSnR3NzVpUHdCcDdaM1ZzUEpURW13NEp0OHZlODcwdTVhLVFzendxUUlSekUtM3ZJOHFVc2Rqb09CMXU?oc=5",
+     "fecha": "2026-12-15T23:06:35+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -14825,6 +15287,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:sunriserobotics",
+   "empresa": "Sunrise Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 40000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Sunrise Robotics Raises $40 Million in Series A Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 49,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T11:34:54+00:00",
+   "ultima_senal": "2026-12-01T11:34:54+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Sunrise Robotics Raises $40 Million in Series A",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM29EdkFfdUszZzc4bDQwX2c5MC1seXhiMmlTU21nTElZaU9lUm1yMGpfcXBrUWdlYVY0bWtScXlDd3pSZTVJR1FaeWhjbjNXWkpvTndPUnhLRHlwZHNNNktTeWJkenNfZVFvZHExTDRfYmNqbVhSS0tMZDViTHdJdjF1ZVRFVlBiVmc?oc=5",
+     "fecha": "2026-12-01T11:34:54+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:mechademy",
    "empresa": "Mechademy",
    "sitio_web": null,
@@ -15252,6 +15757,49 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRS1HYWNDYnU3QnhhcmJVR3hWdnFxc2pITXJQREx4dGdfUXpNSWlDd2lBNVhRN0pHVGwwV3ZrUGt3VG9aV0o3cTFraTRGMUdaU1RQMWJZUGJiVkxEeFJmWUtxTjNkVlBYMFZrQ3dUY0xZLUFQc2Y0V3ZEYzdBNDRKWThQVENJa3g4R0t2dzB3UnlFRy13VWNkTzVnbDVHVnJqMndzTGdFMWFqVmlx?oc=5",
      "fecha": "2026-12-10T08:15:48+00:00",
      "medio": "https://ascendants.in/"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:ngl",
+   "empresa": "NGL",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "NGL levanta €2,6M con BeAble Capital para biomaterial premium El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T13:37:01+00:00",
+   "ultima_senal": "2026-12-15T13:37:01+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "NGL levanta €2,6M con BeAble Capital para biomaterial premium",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREhQb1BSUEltR1RENWV6a1dUNi1tSmNNcFVjUFA0Qmo1MENjNklBWUVYT2VmdDJGZEwtOU0wTDJlM0p3YW9JdjQ5TkZqTU8xcGlMcUFzRzZETVFwaV9rcEs3c3hsaTNMM3Z4blZIemY5c2RtbmhFXzQ4T1ZibWQxai1ONTk5WkV5anUzZExiQ3NhZEpqQ3c?oc=5",
+     "fecha": "2026-12-15T13:37:01+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -15810,6 +16358,49 @@
      "titulo": "Blue Origin levanta US$10.000 millones en su primera ronda",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmx0Vi1DM2hCRjNjbmE0anowdU51SEZTSUJxdzNQa1JQbXJMZHo3bHlzVC0xYXNRcTVhcUEtR0Vwci1jcmhtVnhMMEVUcEpRbjJaLTlDNU1RV3V5TS1GQkI0N0dsNXE4ZUM2RzNTYndoMzlnMnFKWHQ3RDQzOGF1Y05LNmNDVmdxanJVX3p4WGpxUQ?oc=5",
      "fecha": "2026-12-11T19:24:35+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:runlayer",
+   "empresa": "Runlayer",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 90000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Runlayer levanta US$90M para gobernar agentes de IA El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T09:38:47+00:00",
+   "ultima_senal": "2026-12-15T09:38:47+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Runlayer levanta US$90M para gobernar agentes de IA",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR01kTW1Nd0dQaEdhSlhKOFZuVm0wbXdLMnoyNGZ2M2FWazFGblJaVl9SUGg5VHU0MEFnYUNuY0pJTlQ2R1ZWQVNEZ1JnaHNfYUdPckVqbmMtOWhUUXp6alV1VmljVnRTWEVsRjViOTh2TDl5bnF4Q0FEREVUeDN4ZG9QVXBMUHZq?oc=5",
+     "fecha": "2026-12-15T09:38:47+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -17630,49 +18221,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:openaino",
-   "empresa": "OpenAI no",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 20000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "OpenAI no cierra ronda de US$20.000M por su valoración El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 36,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T18:06:35+00:00",
-   "ultima_senal": "2026-12-01T18:06:35+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "OpenAI no cierra ronda de US$20.000M por su valoración",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXVSTlljU2NZWlFBZUxEb1BaLVRmMm9ha1BUUkRWZ1Itd3ZTYTRUeFd3R1VJT2ZMcmFsTU9aTVpadThJaHZ1VEtwSjhocmZ0OTN2anRIazdCTWxMZjJlYncxVjVnWmJMYUg0ODlRNDRPd19aclJXMDRmZGp1RVZOdHpTeW9BcTlLNzJldQ?oc=5",
-     "fecha": "2026-12-01T18:06:35+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:planeta",
    "empresa": "Planet A",
    "sitio_web": null,
@@ -17711,49 +18259,6 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmamktaVAtbWdITlMzM2JRWldSQVhuX2tySmQ4aG82blNDVm8yMGZ4aW5VWmdDS3QzYjltR1JuOURIb0laZjUyMk1Dalk1RDZXUXB0UUtPWHBoVUljaVZlbl9FR0luajBWcXdqclltV3FfQWRwTkMwLUpBbw?oc=5",
      "fecha": "2026-12-02T07:39:16+00:00",
      "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:chipstartupnuvacore",
-   "empresa": "Chip startup Nuvacore",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 200000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU ET Entrepreneur",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 36,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-01T14:14:31+00:00",
-   "ultima_senal": "2026-12-01T14:14:31+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWxUOEpORGVMYTFuYjF1SVVlSlc1V1ZJQU9Ta0NNUTlfR2I2by1fcU5VT0lkRGdRNjVnVzdMbHozZXh1X1RET3NkblJXNzlmLWxXSHZ6VC1wWjJDSGhNdGZIa0g2SGg4dnplRms2T3BvcGM5eE1tT05JeWwzRmxWcDgtNWRnT0pEYmwxM1RWME9ZWnhXd3puOXFmajJPXzIwaHlFR0JCal9XdEg0TGhlZ28xNGdLZlUwMFRZUm9YbDllVFQ5cTNucmNuRHROYjhoSldpRUdXNWlaM0dBWDVoLWpjQU9ZbHA5NG5OLVpvQ3pGdldwZlVUQtIB_gFBVV95cUxPdDZCWFdIM0VuRGJFSXhiQUc3Zi0ycHBLOWlaV0h4UmwtekF3RGVZRE5RX0xMRFlfQXdzOE1uQmtTUmRicTRNcnZyRGJaQ3k2ZmhNTmNYMXZkMmtmeXhYMDFWNERMZFQ0VlRmc0FNQWU0UG56akJfeU8yb2w5NnNIclZqU2ZRQXRiSGhyODFHSGoxcG1uWmxEQVZxcjNQVVdUX1YwemZhck55b1RSUEx5amRSQlpZb3RRTGYtcmVsRGhXMlNBekNselhUc2QxT3JQTy1NRjJPRzZ4UDhuNGxFVm5INDZ4RDl3dHlQQVlYaVpwLXBZT3RhaHhENk9KQQ?oc=5",
-     "fecha": "2026-12-01T14:14:31+00:00",
-     "medio": "ET Entrepreneur"
     }
    ],
    "motor": "reglas"
@@ -17840,6 +18345,49 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qWGYtNV92M0tsaEtEdFdNQjdYVzMtN3FIWEtldWNkY3o4aldEaDRZb2hXRFg5THo3dHR1aTBTdktHekZqRWZYbk1mc0JqOVl1bWJxRzVxVGJiSHE1emp1WExIbzZiLWZ1cTY3ZVhrVFJMZUk?oc=5",
      "fecha": "2026-12-04T08:00:00+00:00",
      "medio": "Avi-Go"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:freightcompany",
+   "empresa": "Freight Company",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 20000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Freight Company raises $20M for broker-free freight booking FreightWaves",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 36,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-15T19:02:22+00:00",
+   "ultima_senal": "2026-12-15T19:02:22+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Freight Company raises $20M for broker-free freight booking",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KV1p6V0FyZFhqRk1YT2xLVjVMZFJibnEtdC1FeHN2T0ktdHpxU2QzNE94ckYwMmZ2alIwd25EaEJSV0hWRlJoa01iY19qSDJfMGd5cUFiY1NEUlpfNlRVdlk0QlFiaFhZOHdJWU9JUWJxcDhHdlRSbmhnajU2QQ?oc=5",
+     "fecha": "2026-12-15T19:02:22+00:00",
+     "medio": "FreightWaves"
     }
    ],
    "motor": "reglas"
@@ -18197,6 +18745,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:openaino",
+   "empresa": "OpenAI no",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 20000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "OpenAI no cierra ronda de US$20.000M por su valoración El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 34,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T18:06:35+00:00",
+   "ultima_senal": "2026-12-01T18:06:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "OpenAI no cierra ronda de US$20.000M por su valoración",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXVSTlljU2NZWlFBZUxEb1BaLVRmMm9ha1BUUkRWZ1Itd3ZTYTRUeFd3R1VJT2ZMcmFsTU9aTVpadThJaHZ1VEtwSjhocmZ0OTN2anRIazdCTWxMZjJlYncxVjVnWmJMYUg0ODlRNDRPd19aclJXMDRmZGp1RVZOdHpTeW9BcTlLNzJldQ?oc=5",
+     "fecha": "2026-12-01T18:06:35+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:chipstartupnuvacore",
+   "empresa": "Chip startup Nuvacore",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 200000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU ET Entrepreneur",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 34,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-01T14:14:31+00:00",
+   "ultima_senal": "2026-12-01T14:14:31+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWxUOEpORGVMYTFuYjF1SVVlSlc1V1ZJQU9Ta0NNUTlfR2I2by1fcU5VT0lkRGdRNjVnVzdMbHozZXh1X1RET3NkblJXNzlmLWxXSHZ6VC1wWjJDSGhNdGZIa0g2SGg4dnplRms2T3BvcGM5eE1tT05JeWwzRmxWcDgtNWRnT0pEYmwxM1RWME9ZWnhXd3puOXFmajJPXzIwaHlFR0JCal9XdEg0TGhlZ28xNGdLZlUwMFRZUm9YbDllVFQ5cTNucmNuRHROYjhoSldpRUdXNWlaM0dBWDVoLWpjQU9ZbHA5NG5OLVpvQ3pGdldwZlVUQtIB_gFBVV95cUxPdDZCWFdIM0VuRGJFSXhiQUc3Zi0ycHBLOWlaV0h4UmwtekF3RGVZRE5RX0xMRFlfQXdzOE1uQmtTUmRicTRNcnZyRGJaQ3k2ZmhNTmNYMXZkMmtmeXhYMDFWNERMZFQ0VlRmc0FNQWU0UG56akJfeU8yb2w5NnNIclZqU2ZRQXRiSGhyODFHSGoxcG1uWmxEQVZxcjNQVVdUX1YwemZhck55b1RSUEx5amRSQlpZb3RRTGYtcmVsRGhXMlNBekNselhUc2QxT3JQTy1NRjJPRzZ4UDhuNGxFVm5INDZ4RDl3dHlQQVlYaVpwLXBZT3RhaHhENk9KQQ?oc=5",
+     "fecha": "2026-12-01T14:14:31+00:00",
+     "medio": "ET Entrepreneur"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:icarus",
    "empresa": "Icarus",
    "sitio_web": null,
@@ -18284,15 +18918,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-15T10:05:20+00:00",
+  "actualizado": "2026-12-16T05:57:18+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 105,
-  "prioridad_a_30d": 16,
-  "incremento_vs_baseline": 1.75,
-  "cumplimiento_meta": 17.5,
-  "total_deals": 382,
-  "total_calificados": 227,
+  "calificados_30d": 112,
+  "prioridad_a_30d": 17,
+  "incremento_vs_baseline": 1.867,
+  "cumplimiento_meta": 18.67,
+  "total_deals": 396,
+  "total_calificados": 235,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-09-14": 1,
@@ -18303,24 +18937,24 @@
    "2026-11-02": 12,
    "2026-11-09": 15,
    "2026-11-16": 20,
-   "2026-11-23": 33,
+   "2026-11-23": 32,
    "2026-11-30": 25,
-   "2026-12-07": 22,
-   "2026-12-14": 4
+   "2026-12-07": 24,
+   "2026-12-14": 11
   },
   "por_fuente": {
-   "Google News": 123,
+   "Google News": 129,
    "Get on Board": 90,
-   "LatamList": 14,
+   "LatamList": 17,
    "Startups Latam": 13,
    "Y Combinator": 6,
    "Contxto": 2,
    "Techla Media": 1
   },
   "por_pais": {
-   "Chile": 89,
-   "?": 74,
-   "México": 18,
+   "Chile": 91,
+   "?": 79,
+   "México": 19,
    "Argentina": 16,
    "Colombia": 13,
    "Uruguay": 4,
@@ -18333,84 +18967,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-14T13:00:11+00:00",
-    "fin": "2026-11-14T13:02:39+00:00",
-    "senales_crudas": 252,
-    "descartadas_prefiltro": 108,
-    "procesadas": 15,
-    "deals_nuevos": 1,
-    "calificados_nuevos": 1,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 9,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 162,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 2,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 41,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-15T13:02:13+00:00",
     "fin": "2026-11-15T13:03:01+00:00",
@@ -20669,6 +21225,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 44,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-16T05:56:32+00:00",
+    "fin": "2026-12-16T05:57:18+00:00",
+    "senales_crudas": 276,
+    "descartadas_prefiltro": 125,
+    "procesadas": 29,
+    "deals_nuevos": 14,
+    "calificados_nuevos": 10,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 16,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 177,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 45,
       "error": null
      }
     ]
