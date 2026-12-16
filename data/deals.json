@@ -6930,6 +6930,14 @@
     "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
     "fecha": "2026-11-13T21:18:06+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ProntoPaga está contratando: Analista Monitoreo Transaccional (Junior)",
+    "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "fecha": "2026-12-16T13:02:58+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -6947,15 +6955,15 @@
   "mensaje": "Hola equipo de ProntoPaga,\n\nNos alegra ver la contratación activa de ingenierías sénior en tu plataforma de pagos regionales. La velocidad de recaudación y dispersión es un problema real en el mercado hispanohablante. Nos gustaría conocer más sobre el tracción actual y planes de expansión.\n\n¿Podrían agendar una llamada?\n\nSaludos,\nLatin Leap",
   "razon": "Plataforma fintech regional con propuesta clara de valor (pagos rápidos), contratación activa de ingenieros sénior y junior indica tracción operativa y crecimiento, pero sin información sobre inversión o tracción cuantificada.",
   "fecha_evidencia": "2026-11-03T15:44:13+00:00",
-  "ultima_senal": "2026-11-13T21:18:06+00:00",
+  "ultima_senal": "2026-12-16T13:02:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 72,
+  "score": 74,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -10079,12 +10087,12 @@
   "ultima_senal": "2026-12-02T15:46:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10843,6 +10851,14 @@
     "url": "https://www.getonbrd.com/jobs/actuario-senior-bnp-paribas-cardif-santiago-4db0",
     "fecha": "2026-11-25T14:16:53+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "BNP Paribas Cardif está contratando: Actuario Sr, Ingeniero de Estudios Actuariales",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago-88d4",
+    "fecha": "2026-12-02T13:43:40+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -10856,7 +10872,7 @@
   "resumen": "Importante empresa multinacional de seguros, con presencia en más de 70 países. \nBNP Paribas Cardif es líder mundial en alianzas de bancaseguros, ofreciendo a sus más de 80 millones de clientes productos y servicios que les permiten alcanza",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T14:16:53+00:00",
-  "ultima_senal": "2026-11-25T14:16:53+00:00",
+  "ultima_senal": "2026-12-02T13:43:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 61,
@@ -13210,12 +13226,12 @@
   "ultima_senal": "2026-12-02T08:34:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -13284,12 +13300,12 @@
   "ultima_senal": "2026-12-02T07:39:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -13323,12 +13339,12 @@
   "ultima_senal": "2026-12-02T18:22:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -13536,12 +13552,12 @@
   "ultima_senal": "2026-12-02T21:03:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -13574,12 +13590,12 @@
   "ultima_senal": "2026-12-02T14:38:21+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 78,
+  "score": 76,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -13794,12 +13810,12 @@
   "ultima_senal": "2026-12-02T14:34:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16776,6 +16792,14 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTdDMWJfT1ZvSHkyajlrQUJLeVhOUE9sb1ZoTWVFbFBnZXEycnRkYld4SzdhS0k3a2xhZlNoZzVsVjhYclRPMDMyZ2pWR1RFVnhRSWVuZ0dzbE95UXItTmtCbFpDNHBsOXFQWWVOVi1pa0tLUGVMbXRJWDEwcW9melE5XzZvWVFYMThUT1NuckFyOGNFVVRzQ08xUWl3LU52aU4yRWhIWXNtMVpwb0VneEV6Vk5wUDMxT1ZMVi1ZYzBQRXhwX0xodndlUVVPclhJNUZxb3NuUWdnR1lieWc2UzJTNGFHTTU1?oc=5",
     "fecha": "2026-12-15T14:00:00+00:00",
     "medio": "Analytics India Magazine"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Aktoria Robotics Raises $6 Million Seed Led By Accel To Train Robot Models",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2phN2VnYXNrTDJMQ1dZeVZwaUpMbjZGOWdwbGthOVBWTzR2QW9Gd0FnRDR3REFWT2pIQVBnS0lCbGRyWTg0R1BadkMtcXNmT25YU29ZanB4LW9NZGdiTW81WGxrUU5kY1R3eV8wSHdLa19VUmEtU0lHMmlFeDlFMU5oLV85RFpyNXdrMVZmMTE0ZklJckg0bA?oc=5",
+    "fecha": "2026-12-16T10:39:08+00:00",
+    "medio": "Bharat Fast"
    }
   ],
   "inversionistas": [],
@@ -16789,7 +16813,7 @@
   "resumen": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data Analytics India Magazine",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-15T14:00:00+00:00",
-  "ultima_senal": "2026-12-15T14:00:00+00:00",
+  "ultima_senal": "2026-12-16T10:39:08+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -17173,6 +17197,155 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:outliers.capital": {
+  "key": "d:outliers.capital",
+  "primera_vista": "2026-12-16T21:03:47+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Outliers capital está contratando: Desarrollador(a) de Software",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-outliers-capital-santiago",
+    "fecha": "2026-12-16T17:29:26+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Outliers capital",
+  "sitio_web": "https://outliers.capital",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Software developer in finance industry",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-16T17:29:26+00:00",
+  "ultima_senal": "2026-12-16T17:29:26+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:acturo": {
+  "key": "n:acturo",
+  "primera_vista": "2026-12-16T21:03:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Acturo levanta €1,8M para IA de servicio técnico industrial",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMG5lX3JtTllpNlJKTnVMaDVqbzhfVFlUYk1kNE1VWXloUW5OdzV3NjVpOXlYekQ4emVBOG9NTGZRUmptLXpXQWZOQmVablhfZ05FbVQxY2phN2JnbEpiaXBxUlVNd1lEcmxyY01KS0xxa1FVNjFIZndFYWNrWHFVeXdMdVBlcWc5WDE5Uy0wOHE4UDA?oc=5",
+    "fecha": "2026-12-16T08:33:25+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Acturo",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Acturo levanta €1,8M para IA de servicio técnico industrial El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-16T08:33:25+00:00",
+  "ultima_senal": "2026-12-16T08:33:25+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:spainsloudintelligence": {
+  "key": "n:spainsloudintelligence",
+  "primera_vista": "2026-12-16T21:03:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Spain's Loud Intelligence raises €1.5M to scale AI ad-targeting",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGZ1TE00T0E1cVlicmpKUHUxeUsxVlVrZGpQN3VhNkJCa25OQWh3elE5OG9Ra1EzdUgySmZSbF9rN2dIYkh1NVhVaFBkb0gxMTB2ZXhIUUJ6MEZxcHJJWHNmMk9RQWtIanRXSDlZaXg0cW0zd19NU213YmtyVE13cXlndHhFNFlUQmJ0OFM1d3l3UER3R1ZmQlRCSUM?oc=5",
+    "fecha": "2026-12-16T16:51:28+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Spain's Loud Intelligence",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Spain's Loud Intelligence raises €1.5M to scale AI ad-targeting Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-16T16:51:28+00:00",
+  "ultima_senal": "2026-12-16T16:51:28+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:dutchphotonicmemorystartup": {
+  "key": "n:dutchphotonicmemorystartup",
+  "primera_vista": "2026-12-16T21:03:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Dutch Photonic Memory Startup Raises Pre-Seed",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXdzJUVnlLVW1WMW0yT1V6YnBIVEotQjdha1VFSkhXeUQwWEk3WmNpN3NaSEcxT2ZxMWJELWxUSE90dTZzaGxGWHg1aFVmQkdnZmQ4YXJXdGowejJHU2tKQkJpd0pLMy1RR2N2U1pBdEhoYkYyWWh3STBR?oc=5",
+    "fecha": "2026-12-16T08:59:44+00:00",
+    "medio": "EE Times"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Dutch Photonic Memory Startup",
+  "etapa": "pre-seed",
+  "resumen": "Dutch Photonic Memory Startup Raises Pre-Seed EE Times",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-16T08:59:44+00:00",
+  "ultima_senal": "2026-12-16T08:59:44+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
   "en_tesis": true
  }
 }

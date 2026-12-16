@@ -2111,49 +2111,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:conduce",
-   "empresa": "Conduce",
-   "sitio_web": null,
-   "pais": "Venezuela",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Conduce levanta US$1M para digitalizar autos en Venezuela El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-02T21:03:28+00:00",
-   "ultima_senal": "2026-12-02T21:03:28+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Conduce levanta US$1M para digitalizar autos en Venezuela",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFZER28wemdOdGt0TGNjOTlPS2ZCcWRaMERYVXg4LVl2NmdRUmJucDNVc2RTQ3gxb19xNGMxVzBwTjU1N1cwM0g2QTlDeW51c2xzZ3JfWjdWQmRZcG1hdC1fSlRpSDI2eEhHSlVOQnhpaDhVVndLS0QyTEh4Rk1ybXlqdEdrUFpBNE5FX0ZLbzg?oc=5",
-     "fecha": "2026-12-02T21:03:28+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:c1do1",
    "empresa": "C1DO1",
    "sitio_web": null,
@@ -2565,6 +2522,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:conduce",
+   "empresa": "Conduce",
+   "sitio_web": null,
+   "pais": "Venezuela",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Conduce levanta US$1M para digitalizar autos en Venezuela El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 84,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T21:03:28+00:00",
+   "ultima_senal": "2026-12-02T21:03:28+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Conduce levanta US$1M para digitalizar autos en Venezuela",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFZER28wemdOdGt0TGNjOTlPS2ZCcWRaMERYVXg4LVl2NmdRUmJucDNVc2RTQ3gxb19xNGMxVzBwTjU1N1cwM0g2QTlDeW51c2xzZ3JfWjdWQmRZcG1hdC1fSlRpSDI2eEhHSlVOQnhpaDhVVndLS0QyTEh4Rk1ybXlqdEdrUFpBNE5FX0ZLbzg?oc=5",
+     "fecha": "2026-12-02T21:03:28+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:onde",
    "empresa": "Onde",
    "sitio_web": null,
@@ -2970,49 +2970,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:chilespuenteos",
-   "empresa": "Chile's Puente OS",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": 200000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems Dealroom",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 78,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-02T14:38:21+00:00",
-   "ultima_senal": "2026-12-02T14:38:21+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3p1dnFCZUdtODFpUndlTzJIdVRVTzBqeTN2UGFPOGIxX3Fra2s5RE9KaFhxQlZ4QWptdUdJakQ2VURmelhoXzFtdTJMeUgwUHhoY1QyYTRxalhSOEVHSGlmWHlWUVBXRmhvZ3FzVlg3QmoxUmljLUMteUN3NzVKZFV2Si0yU0VxNnFELVBLYWZ4SzJyU3p3T05pb2liTDBhUVZnTg?oc=5",
-     "fecha": "2026-12-02T14:38:21+00:00",
-     "medio": "Dealroom"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:palomma",
    "empresa": "Palomma",
    "sitio_web": null,
@@ -3101,6 +3058,116 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWdVMmNuNUVpYi1KMGxIbGs3RU5iQnE3NzBSdEg1SWFNQWlBVTI2QUZkcElIcHNoVmNQQkRHTWxOT0NNTEVKeUUzanZvN0VPNXNRMjlTMkViN2hsNlp1MUdBRzJNTjFlUV9TNm5JT2d1SjEtUXBWQVYtbE9GVVNmcGpnZ3hTUWhSaW5jcWpaZEZUOTh4YlRhaHVVdw?oc=5",
      "fecha": "2026-11-11T08:00:00+00:00",
      "medio": "FF News"
+    }
+   ],
+   "motor": "llm"
+  },
+  {
+   "key": "n:chilespuenteos",
+   "empresa": "Chile's Puente OS",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 200000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 76,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T14:38:21+00:00",
+   "ultima_senal": "2026-12-02T14:38:21+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3p1dnFCZUdtODFpUndlTzJIdVRVTzBqeTN2UGFPOGIxX3Fra2s5RE9KaFhxQlZ4QWptdUdJakQ2VURmelhoXzFtdTJMeUgwUHhoY1QyYTRxalhSOEVHSGlmWHlWUVBXRmhvZ3FzVlg3QmoxUmljLUMteUN3NzVKZFV2Si0yU0VxNnFELVBLYWZ4SzJyU3p3T05pb2liTDBhUVZnTg?oc=5",
+     "fecha": "2026-12-02T14:38:21+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:prontopaga.com",
+   "empresa": "ProntoPaga",
+   "sitio_web": "https://www2.prontopaga.com/",
+   "pais": "Chile",
+   "ciudad": "Santiago",
+   "sector": "Fintech",
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 7.0,
+   "resumen": "ProntoPaga es una plataforma de recaudación y dispersión de pagos para comercios, especializada en pagos rápidos y soluciones locales de pago en América Latina.",
+   "razon": "Plataforma fintech regional con propuesta clara de valor (pagos rápidos), contratación activa de ingenieros sénior y junior indica tracción operativa y crecimiento, pero sin información sobre inversión o tracción cuantificada.",
+   "mensaje": "Hola equipo de ProntoPaga,\n\nNos alegra ver la contratación activa de ingenierías sénior en tu plataforma de pagos regionales. La velocidad de recaudación y dispersión es un problema real en el mercado hispanohablante. Nos gustaría conocer más sobre el tracción actual y planes de expansión.\n\n¿Podrían agendar una llamada?\n\nSaludos,\nLatin Leap",
+   "score": 74,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 14.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-04T13:16:31+00:00",
+   "fecha_evidencia": "2026-11-03T15:44:13+00:00",
+   "ultima_senal": "2026-12-16T13:02:58+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ProntoPaga está contratando: React Front-end Engineer (Semi Senior), Node.js Back-end Engineer (Senior), React Front-end Engineer (Senior)",
+     "url": "https://www.getonbrd.com/jobs/react-front-end-engineer-senior-prontopaga-santiago",
+     "fecha": "2026-11-03T15:44:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ProntoPaga está contratando: React Front-end Engineer (Semi Senior), Node.js Back-end Engineer (Senior), React Front-end Engineer (Senior), Database Administrator (Junior)",
+     "url": "https://www.getonbrd.com/jobs/database-administrator-junior-prontopaga-santiago",
+     "fecha": "2026-11-12T21:10:30+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ProntoPaga está contratando: Automation Engineer (Híbrido 3x2, Las Condes)",
+     "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
+     "fecha": "2026-11-13T21:18:06+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ProntoPaga está contratando: Analista Monitoreo Transaccional (Junior)",
+     "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+     "fecha": "2026-12-16T13:02:58+00:00",
+     "medio": null
     }
    ],
    "motor": "llm"
@@ -3288,65 +3355,6 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWE5KckUtVmZKOUhFcXNOREVrcFFnUkJ4dGtiRzQwSkFWbV9sMFJPclM1Y1BXSVBYM2pOc05zczJzazYxT0JrU2xEYjFrdzhMUW02LWRBNjQ1dGZkbG5wOUY2cmwwVE5RN1Bpc2JGeWJNZlVUQjI4VUhidkpFV3JVSjdkVUNVTEU?oc=5",
      "fecha": "2026-10-29T20:36:28+00:00",
      "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "llm"
-  },
-  {
-   "key": "d:prontopaga.com",
-   "empresa": "ProntoPaga",
-   "sitio_web": "https://www2.prontopaga.com/",
-   "pais": "Chile",
-   "ciudad": "Santiago",
-   "sector": "Fintech",
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 7.0,
-   "resumen": "ProntoPaga es una plataforma de recaudación y dispersión de pagos para comercios, especializada en pagos rápidos y soluciones locales de pago en América Latina.",
-   "razon": "Plataforma fintech regional con propuesta clara de valor (pagos rápidos), contratación activa de ingenieros sénior y junior indica tracción operativa y crecimiento, pero sin información sobre inversión o tracción cuantificada.",
-   "mensaje": "Hola equipo de ProntoPaga,\n\nNos alegra ver la contratación activa de ingenierías sénior en tu plataforma de pagos regionales. La velocidad de recaudación y dispersión es un problema real en el mercado hispanohablante. Nos gustaría conocer más sobre el tracción actual y planes de expansión.\n\n¿Podrían agendar una llamada?\n\nSaludos,\nLatin Leap",
-   "score": 72,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 14.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-04T13:16:31+00:00",
-   "fecha_evidencia": "2026-11-03T15:44:13+00:00",
-   "ultima_senal": "2026-11-13T21:18:06+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ProntoPaga está contratando: React Front-end Engineer (Semi Senior), Node.js Back-end Engineer (Senior), React Front-end Engineer (Senior)",
-     "url": "https://www.getonbrd.com/jobs/react-front-end-engineer-senior-prontopaga-santiago",
-     "fecha": "2026-11-03T15:44:13+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ProntoPaga está contratando: React Front-end Engineer (Semi Senior), Node.js Back-end Engineer (Senior), React Front-end Engineer (Senior), Database Administrator (Junior)",
-     "url": "https://www.getonbrd.com/jobs/database-administrator-junior-prontopaga-santiago",
-     "fecha": "2026-11-12T21:10:30+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ProntoPaga está contratando: Automation Engineer (Híbrido 3x2, Las Condes)",
-     "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
-     "fecha": "2026-11-13T21:18:06+00:00",
-     "medio": null
     }
    ],
    "motor": "llm"
@@ -5132,57 +5140,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:checkr.com",
-   "empresa": "Checkr",
-   "sitio_web": "https://checkr.com/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Checkr is a San Francisco–based tech company that modernizes verification checks with AI and automation. Founded in 2014, it helps over 100,000 employers make faster, fairer, and more compliant hiring decisions. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-24T22:26:28+00:00",
-   "fecha_evidencia": "2026-11-24T14:54:05+00:00",
-   "ultima_senal": "2026-12-02T15:46:26+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Checkr está contratando: Senior Software Engineer Data Acquisition Team, Software Engineer Technical Lead Data Acquisition, Engineering Manager, Data Acquisition Livecheck, Ingeniero de",
-     "url": "https://www.getonbrd.com/jobs/senior-devops-engineer-checkr-santiago-4551",
-     "fecha": "2026-11-24T14:54:05+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Checkr está contratando: Senior Software Engineer – Data Sources, Senior Software Engineer – Integraciones (Crawler), Ingeniero de Software Senior // Back-end, Front-end Engineer (React",
-     "url": "https://www.getonbrd.com/jobs/frontend-engineer-react-typescript-checkr-santiago",
-     "fecha": "2026-12-02T15:46:26+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:psgrupohunting.cl",
    "empresa": "PS GRUPO HUNTING",
    "sitio_web": "https://www.psgrupohunting.cl/",
@@ -5405,49 +5362,6 @@
      "titulo": "ARKHO está contratando: Cloud Technical Lead, Data Engineer, QA Automation Engineer",
      "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
      "fecha": "2026-12-11T17:29:24+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:agroprime.com",
-   "empresa": "Agroprime",
-   "sitio_web": "http://www.agroprime.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Lideres en Tecnologías de la Información para la Agricultura",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-02T18:22:03+00:00",
-   "ultima_senal": "2026-12-02T18:22:03+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Agroprime está contratando: Desarrollador/a Full-Stack Semisenior .NET y Angular",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
-     "fecha": "2026-12-02T18:22:03+00:00",
      "medio": null
     }
    ],
@@ -5937,6 +5851,49 @@
      "titulo": "OGP MINECON está contratando: Ingeniero/a de Software",
      "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-software-ogp-minecon-remote-330a",
      "fecha": "2026-12-14T20:29:46+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:outliers.capital",
+   "empresa": "Outliers capital",
+   "sitio_web": "https://outliers.capital",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Software developer in finance industry",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T21:03:47+00:00",
+   "fecha_evidencia": "2026-12-16T17:29:26+00:00",
+   "ultima_senal": "2026-12-16T17:29:26+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Outliers capital está contratando: Desarrollador(a) de Software",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-outliers-capital-santiago",
+     "fecha": "2026-12-16T17:29:26+00:00",
      "medio": null
     }
    ],
@@ -7578,6 +7535,57 @@
    "motor": "reglas"
   },
   {
+   "key": "d:checkr.com",
+   "empresa": "Checkr",
+   "sitio_web": "https://checkr.com/",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Checkr is a San Francisco–based tech company that modernizes verification checks with AI and automation. Founded in 2014, it helps over 100,000 employers make faster, fairer, and more compliant hiring decisions. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-24T22:26:28+00:00",
+   "fecha_evidencia": "2026-11-24T14:54:05+00:00",
+   "ultima_senal": "2026-12-02T15:46:26+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Checkr está contratando: Senior Software Engineer Data Acquisition Team, Software Engineer Technical Lead Data Acquisition, Engineering Manager, Data Acquisition Livecheck, Ingeniero de",
+     "url": "https://www.getonbrd.com/jobs/senior-devops-engineer-checkr-santiago-4551",
+     "fecha": "2026-11-24T14:54:05+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Checkr está contratando: Senior Software Engineer – Data Sources, Senior Software Engineer – Integraciones (Crawler), Ingeniero de Software Senior // Back-end, Front-end Engineer (React",
+     "url": "https://www.getonbrd.com/jobs/frontend-engineer-react-typescript-checkr-santiago",
+     "fecha": "2026-12-02T15:46:26+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:sonda.com",
    "empresa": "SONDA",
    "sitio_web": "http://sonda.com",
@@ -7847,6 +7855,49 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16N0VBUGpUQkZRbjJmSFJYUG42cmJ2bXNVcFo0cFNTc0RiRUdLUV9GVjMxVHVSaU9qb2JkWVFuVlk4RHZBY3FrNjRsQlpmbXBVdzJ4Qm9GTFlTTU9vVXUtZ1Bn?oc=5",
      "fecha": "2026-12-03T16:50:44+00:00",
      "medio": "Coverager"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:agroprime.com",
+   "empresa": "Agroprime",
+   "sitio_web": "http://www.agroprime.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Lideres en Tecnologías de la Información para la Agricultura",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T18:22:03+00:00",
+   "ultima_senal": "2026-12-02T18:22:03+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Agroprime está contratando: Desarrollador/a Full-Stack Semisenior .NET y Angular",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
+     "fecha": "2026-12-02T18:22:03+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -8456,7 +8507,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-16T05:57:18+00:00",
    "fecha_evidencia": "2026-12-15T14:00:00+00:00",
-   "ultima_senal": "2026-12-15T14:00:00+00:00",
+   "ultima_senal": "2026-12-16T10:39:08+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -8465,6 +8516,14 @@
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTdDMWJfT1ZvSHkyajlrQUJLeVhOUE9sb1ZoTWVFbFBnZXEycnRkYld4SzdhS0k3a2xhZlNoZzVsVjhYclRPMDMyZ2pWR1RFVnhRSWVuZ0dzbE95UXItTmtCbFpDNHBsOXFQWWVOVi1pa0tLUGVMbXRJWDEwcW9melE5XzZvWVFYMThUT1NuckFyOGNFVVRzQ08xUWl3LU52aU4yRWhIWXNtMVpwb0VneEV6Vk5wUDMxT1ZMVi1ZYzBQRXhwX0xodndlUVVPclhJNUZxb3NuUWdnR1lieWc2UzJTNGFHTTU1?oc=5",
      "fecha": "2026-12-15T14:00:00+00:00",
      "medio": "Analytics India Magazine"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Aktoria Robotics Raises $6 Million Seed Led By Accel To Train Robot Models",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2phN2VnYXNrTDJMQ1dZeVZwaUpMbjZGOWdwbGthOVBWTzR2QW9Gd0FnRDR3REFWT2pIQVBnS0lCbGRyWTg0R1BadkMtcXNmT25YU29ZanB4LW9NZGdiTW81WGxrUU5kY1R3eV8wSHdLa19VUmEtU0lHMmlFeDlFMU5oLV85RFpyNXdrMVZmMTE0ZklJckg0bA?oc=5",
+     "fecha": "2026-12-16T10:39:08+00:00",
+     "medio": "Bharat Fast"
     }
    ],
    "motor": "reglas"
@@ -10804,7 +10863,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-11-25T21:41:18+00:00",
    "fecha_evidencia": "2026-11-25T14:16:53+00:00",
-   "ultima_senal": "2026-11-25T14:16:53+00:00",
+   "ultima_senal": "2026-12-02T13:43:40+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -10812,6 +10871,14 @@
      "titulo": "BNP Paribas Cardif está contratando: Actuario Senior",
      "url": "https://www.getonbrd.com/jobs/actuario-senior-bnp-paribas-cardif-santiago-4db0",
      "fecha": "2026-11-25T14:16:53+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BNP Paribas Cardif está contratando: Actuario Sr, Ingeniero de Estudios Actuariales",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago-88d4",
+     "fecha": "2026-12-02T13:43:40+00:00",
      "medio": null
     }
    ],
@@ -13211,49 +13278,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:dronenavigationstartup",
-   "empresa": "Drone Navigation Startup",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Drone Navigation Startup Raises €3.2M Seed Round Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-03T15:04:06+00:00",
-   "fecha_evidencia": "2026-12-02T14:34:59+00:00",
-   "ultima_senal": "2026-12-02T14:34:59+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Drone Navigation Startup Raises €3.2M Seed Round",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHlVc19BTERmQ0NzU29HSVNyUGFZekU2eWZZSTRoQ3BVcFRrZV9vY2VWUjdRQkNHTFNmaTczVEhoVXhhNkM1ZjJ6U2JqX1JseGJLQno5QllqallVaFJZVHhiWDJ1OHF3OVdIY3QtUnZJalRFUEtjNTNnc2lnY0Jjd29tX0dWUDA4?oc=5",
-     "fecha": "2026-12-02T14:34:59+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:kora",
    "empresa": "Kora",
    "sitio_web": null,
@@ -13563,6 +13587,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:dutchphotonicmemorystartup",
+   "empresa": "Dutch Photonic Memory Startup",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Dutch Photonic Memory Startup Raises Pre-Seed EE Times",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 56,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T21:03:47+00:00",
+   "fecha_evidencia": "2026-12-16T08:59:44+00:00",
+   "ultima_senal": "2026-12-16T08:59:44+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Dutch Photonic Memory Startup Raises Pre-Seed",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXdzJUVnlLVW1WMW0yT1V6YnBIVEotQjdha1VFSkhXeUQwWEk3WmNpN3NaSEcxT2ZxMWJELWxUSE90dTZzaGxGWHg1aFVmQkdnZmQ4YXJXdGowejJHU2tKQkJpd0pLMy1RR2N2U1pBdEhoYkYyWWh3STBR?oc=5",
+     "fecha": "2026-12-16T08:59:44+00:00",
+     "medio": "EE Times"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:town",
    "empresa": "Town",
    "sitio_web": null,
@@ -13837,6 +13904,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:dronenavigationstartup",
+   "empresa": "Drone Navigation Startup",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Drone Navigation Startup Raises €3.2M Seed Round Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-03T15:04:06+00:00",
+   "fecha_evidencia": "2026-12-02T14:34:59+00:00",
+   "ultima_senal": "2026-12-02T14:34:59+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Drone Navigation Startup Raises €3.2M Seed Round",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHlVc19BTERmQ0NzU29HSVNyUGFZekU2eWZZSTRoQ3BVcFRrZV9vY2VWUjdRQkNHTFNmaTczVEhoVXhhNkM1ZjJ6U2JqX1JseGJLQno5QllqallVaFJZVHhiWDJ1OHF3OVdIY3QtUnZJalRFUEtjNTNnc2lnY0Jjd29tX0dWUDA4?oc=5",
+     "fecha": "2026-12-02T14:34:59+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:japanschart",
    "empresa": "Japan's Chart",
    "sitio_web": null,
@@ -14019,49 +14129,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:raison",
-   "empresa": "Raison",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Raison Raises €2 Million to Expand AI Adoption Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 51,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-02T08:34:49+00:00",
-   "ultima_senal": "2026-12-02T08:34:49+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Raison Raises €2 Million to Expand AI Adoption",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
-     "fecha": "2026-12-02T08:34:49+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:blunetic",
    "empresa": "Blunetic",
    "sitio_web": null,
@@ -14100,6 +14167,92 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcEFGbkpRYTlQOUhqei0xdTBpc3lsbzhTTldKRXVia0NFRG1QNmpuUE5JR0wtVFp5NU5VeVo2WjVnMnpiQmNsU3FhNXE5c2xRLWt0SEpVSHBHM2VYSWxXemcxTm5POUEwMUpGaE5halNvUnJFbmV5YmkxSjBzZ3h5OFA2YlM2c3JMOTJKTXRWbjNEaXJiaXVLczZPdWg4V2c?oc=5",
      "fecha": "2026-12-04T16:45:00+00:00",
      "medio": "Yahoo Finance"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:acturo",
+   "empresa": "Acturo",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Acturo levanta €1,8M para IA de servicio técnico industrial El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T21:03:47+00:00",
+   "fecha_evidencia": "2026-12-16T08:33:25+00:00",
+   "ultima_senal": "2026-12-16T08:33:25+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Acturo levanta €1,8M para IA de servicio técnico industrial",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMG5lX3JtTllpNlJKTnVMaDVqbzhfVFlUYk1kNE1VWXloUW5OdzV3NjVpOXlYekQ4emVBOG9NTGZRUmptLXpXQWZOQmVablhfZ05FbVQxY2phN2JnbEpiaXBxUlVNd1lEcmxyY01KS0xxa1FVNjFIZndFYWNrWHFVeXdMdVBlcWc5WDE5Uy0wOHE4UDA?oc=5",
+     "fecha": "2026-12-16T08:33:25+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:spainsloudintelligence",
+   "empresa": "Spain's Loud Intelligence",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Spain's Loud Intelligence raises €1.5M to scale AI ad-targeting Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 51,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T21:03:47+00:00",
+   "fecha_evidencia": "2026-12-16T16:51:28+00:00",
+   "ultima_senal": "2026-12-16T16:51:28+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Spain's Loud Intelligence raises €1.5M to scale AI ad-targeting",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGZ1TE00T0E1cVlicmpKUHUxeUsxVlVrZGpQN3VhNkJCa25OQWh3elE5OG9Ra1EzdUgySmZSbF9rN2dIYkh1NVhVaFBkb0gxMTB2ZXhIUUJ6MEZxcHJJWHNmMk9RQWtIanRXSDlZaXg0cW0zd19NU213YmtyVE13cXlndHhFNFlUQmJ0OFM1d3l3UER3R1ZmQlRCSUM?oc=5",
+     "fecha": "2026-12-16T16:51:28+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -14323,6 +14476,49 @@
      "url": "https://latamlist.com/mendel-secures-credit-line-from-bbva-spark/",
      "fecha": "2026-12-01T14:30:00+00:00",
      "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:raison",
+   "empresa": "Raison",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Raison Raises €2 Million to Expand AI Adoption Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-02T08:34:49+00:00",
+   "ultima_senal": "2026-12-02T08:34:49+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Raison Raises €2 Million to Expand AI Adoption",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
+     "fecha": "2026-12-02T08:34:49+00:00",
+     "medio": "Wisevoter"
     }
    ],
    "motor": "reglas"
@@ -18221,49 +18417,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:planeta",
-   "empresa": "Planet A",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 215000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Planet A Raises $215 Million for Second Fund Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 36,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-02T07:39:16+00:00",
-   "ultima_senal": "2026-12-02T07:39:16+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Planet A Raises $215 Million for Second Fund",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmamktaVAtbWdITlMzM2JRWldSQVhuX2tySmQ4aG82blNDVm8yMGZ4aW5VWmdDS3QzYjltR1JuOURIb0laZjUyMk1Dalk1RDZXUXB0UUtPWHBoVUljaVZlbl9FR0luajBWcXdqclltV3FfQWRwTkMwLUpBbw?oc=5",
-     "fecha": "2026-12-02T07:39:16+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:evstartupvalternative",
    "empresa": "SA EV startup Valternative",
    "sitio_web": null,
@@ -18788,6 +18941,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:planeta",
+   "empresa": "Planet A",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 215000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Planet A Raises $215 Million for Second Fund Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 34,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-02T07:39:16+00:00",
+   "ultima_senal": "2026-12-02T07:39:16+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Planet A Raises $215 Million for Second Fund",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmamktaVAtbWdITlMzM2JRWldSQVhuX2tySmQ4aG82blNDVm8yMGZ4aW5VWmdDS3QzYjltR1JuOURIb0laZjUyMk1Dalk1RDZXUXB0UUtPWHBoVUljaVZlbl9FR0luajBWcXdqclltV3FfQWRwTkMwLUpBbw?oc=5",
+     "fecha": "2026-12-02T07:39:16+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:chipstartupnuvacore",
    "empresa": "Chip startup Nuvacore",
    "sitio_web": null,
@@ -18918,15 +19114,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-16T05:57:18+00:00",
+  "actualizado": "2026-12-16T21:03:47+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 112,
-  "prioridad_a_30d": 17,
-  "incremento_vs_baseline": 1.867,
-  "cumplimiento_meta": 18.67,
-  "total_deals": 396,
-  "total_calificados": 235,
+  "calificados_30d": 109,
+  "prioridad_a_30d": 16,
+  "incremento_vs_baseline": 1.817,
+  "cumplimiento_meta": 18.17,
+  "total_deals": 400,
+  "total_calificados": 236,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-09-14": 1,
@@ -18940,11 +19136,11 @@
    "2026-11-23": 32,
    "2026-11-30": 25,
    "2026-12-07": 24,
-   "2026-12-14": 11
+   "2026-12-14": 12
   },
   "por_fuente": {
    "Google News": 129,
-   "Get on Board": 90,
+   "Get on Board": 91,
    "LatamList": 17,
    "Startups Latam": 13,
    "Y Combinator": 6,
@@ -18952,7 +19148,7 @@
    "Techla Media": 1
   },
   "por_pais": {
-   "Chile": 91,
+   "Chile": 92,
    "?": 79,
    "México": 19,
    "Argentina": 16,
@@ -18967,84 +19163,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-15T13:02:13+00:00",
-    "fin": "2026-11-15T13:03:01+00:00",
-    "senales_crudas": 246,
-    "descartadas_prefiltro": 112,
-    "procesadas": 3,
-    "deals_nuevos": 1,
-    "calificados_nuevos": 1,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 9,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 158,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 2,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 39,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-16T15:15:03+00:00",
     "fin": "2026-11-16T15:16:03+00:00",
@@ -21303,6 +21421,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 45,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-16T21:03:08+00:00",
+    "fin": "2026-12-16T21:03:47+00:00",
+    "senales_crudas": 294,
+    "descartadas_prefiltro": 131,
+    "procesadas": 25,
+    "deals_nuevos": 4,
+    "calificados_nuevos": 1,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 16,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 196,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 44,
       "error": null
      }
     ]
