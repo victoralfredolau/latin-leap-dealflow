@@ -1634,12 +1634,12 @@
   "ultima_senal": "2026-12-02T21:12:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2153,12 +2153,12 @@
   "ultima_senal": "2026-12-02T23:06:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12964,12 +12964,12 @@
   "ultima_senal": "2026-12-03T16:50:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14155,12 +14155,12 @@
   "ultima_senal": "2026-12-03T16:56:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14230,15 +14230,15 @@
   "ultima_senal": "2026-12-03T12:00:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:astrobase": {
@@ -14343,12 +14343,12 @@
   "ultima_senal": "2026-12-03T17:28:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15077,12 +15077,12 @@
   "ultima_senal": "2026-12-03T10:09:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16853,15 +16853,15 @@
   "ultima_senal": "2026-12-03T10:44:15+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:olivelabs": {
@@ -17346,6 +17346,120 @@
    "calidad": 10.0
   },
   "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:persim": {
+  "key": "n:persim",
+  "primera_vista": "2026-12-17T17:56:34+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
+    "fecha": "2026-12-17T11:51:22+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Persim Labs",
+  "etapa": "seed",
+  "monto_usd": 12000000.0,
+  "tecnologia": true,
+  "resumen": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T11:51:22+00:00",
+  "ultima_senal": "2026-12-17T11:51:22+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:vertical": {
+  "key": "n:vertical",
+  "primera_vista": "2026-12-17T17:56:34+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vertical levanta US$15M para un ingeniero autónomo de IA",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdThSdlAyaFBfSnRQYWc1bkRQcHZOM1NlMGU3RExyZ2hGVWJ5MVlwSUJ1RzRBbUxDa0pyWkRqWElVdEZoV2xGUUVsTlc1SlF3d0NldEVXWXlBWlV3RWpmYlhnYkROLUFiNFZUOUpwcXg0STdtWk1IY3lrU2dQYm5iVlFSS2I0Z2pMbURUeXlKZw?oc=5",
+    "fecha": "2026-12-17T16:36:38+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Vertical",
+  "etapa": "serie-a",
+  "monto_usd": 15000000.0,
+  "tecnologia": true,
+  "resumen": "Vertical levanta US$15M para un ingeniero autónomo de IA El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T16:36:38+00:00",
+  "ultima_senal": "2026-12-17T16:36:38+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:fonder": {
+  "key": "n:fonder",
+  "primera_vista": "2026-12-17T17:56:34+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fonder levanta US$500K para vigilar la caja con IA",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkxiYmRId2xwem05aXhSakRjWXU5MVhPWm93QU51aElkOE13MXZYM05aMU1HZ3JHcHpqU282a3daYnRyYm41WFZITTlFemNGT0JUMEZuTnYxaWF6Z1NvMGxreHQ2amZFTmJuWG5KWW9Ic0Y1MkFqNXByNUhkMkVEYkZoS25yR1E?oc=5",
+    "fecha": "2026-12-17T11:33:35+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Fonder",
+  "etapa": "seed",
+  "monto_usd": 500000.0,
+  "tecnologia": true,
+  "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T11:33:35+00:00",
+  "ultima_senal": "2026-12-17T11:33:35+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }

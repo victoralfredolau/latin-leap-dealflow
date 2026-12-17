@@ -3955,81 +3955,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:grupomariposa.com",
-   "empresa": "Grupo Mariposa",
-   "sitio_web": "https://grupomariposa.com/",
-   "pais": "Guatemala",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-   "ultima_senal": "2026-12-02T23:06:51+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Arquitecto de Datos (Data & AI), Data Engineer Senior, QA Manual Tester, Front-end Android Sr",
-     "url": "https://www.getonbrd.com/jobs/front-end-android-sr-grupo-mariposa-remote-bfe3",
-     "fecha": "2026-10-22T18:29:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Head of Enterprise Architecture & Integration, Arquitecto de Datos (Data & AI), QA Manual Tester",
-     "url": "https://www.getonbrd.com/jobs/qa-tester-grupo-mariposa-remote-8728",
-     "fecha": "2026-10-28T15:17:11+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead",
-     "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
-     "fecha": "2026-11-24T15:45:05+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
-     "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
-     "fecha": "2026-11-30T18:59:24+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
-     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
-     "fecha": "2026-12-02T23:06:51+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:leytonmedia.com",
    "empresa": "LeytonMedia",
    "sitio_web": "http://leytonmedia.com",
@@ -6523,6 +6448,81 @@
    "motor": "reglas"
   },
   {
+   "key": "d:grupomariposa.com",
+   "empresa": "Grupo Mariposa",
+   "sitio_web": "https://grupomariposa.com/",
+   "pais": "Guatemala",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
+   "ultima_senal": "2026-12-02T23:06:51+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Arquitecto de Datos (Data & AI), Data Engineer Senior, QA Manual Tester, Front-end Android Sr",
+     "url": "https://www.getonbrd.com/jobs/front-end-android-sr-grupo-mariposa-remote-bfe3",
+     "fecha": "2026-10-22T18:29:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Head of Enterprise Architecture & Integration, Arquitecto de Datos (Data & AI), QA Manual Tester",
+     "url": "https://www.getonbrd.com/jobs/qa-tester-grupo-mariposa-remote-8728",
+     "fecha": "2026-10-28T15:17:11+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead",
+     "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
+     "fecha": "2026-11-24T15:45:05+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
+     "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
+     "fecha": "2026-11-30T18:59:24+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
+     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
+     "fecha": "2026-12-02T23:06:51+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:23people.io",
    "empresa": "23people",
    "sitio_web": "https://www.23people.io",
@@ -7801,65 +7801,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:caelusspace",
-   "empresa": "Caelus Space",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 3000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI AI Insider",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-02T10:52:06+00:00",
-   "fecha_evidencia": "2026-12-01T23:51:26+00:00",
-   "ultima_senal": "2026-12-03T16:50:44+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
-     "fecha": "2026-12-02T09:07:52+00:00",
-     "medio": "AI Insider"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Caelus Space levanta US$3M para prever fallas con IA",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmNsa0xsMUpqUGpOX3V2X2Q4eWVSTkR0UGRoTlVaZW1iUldLY2RKUzdraUJRWmRqb195djFyeDVvODQ2NHZ3OFhKdGhOODAybWExclVFWkdCOHN0bjlVZnp3SjBDWnB4dmpIdEk5WTE1emZHOW4yMjN3VHdjUUVwc1dnbGQtbmF4Snc?oc=5",
-     "fecha": "2026-12-01T23:51:26+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Caelus Space raises $3 million",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16N0VBUGpUQkZRbjJmSFJYUG42cmJ2bXNVcFo0cFNTc0RiRUdLUV9GVjMxVHVSaU9qb2JkWVFuVlk4RHZBY3FrNjRsQlpmbXBVdzJ4Qm9GTFlTTU9vVXUtZ1Bn?oc=5",
-     "fecha": "2026-12-03T16:50:44+00:00",
-     "medio": "Coverager"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:agroprime.com",
    "empresa": "Agroprime",
    "sitio_web": "http://www.agroprime.com",
@@ -7949,92 +7890,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmo0VmxxTlQ0WU54dEQ4M2lLY2FHMDZnSGpkY0x2SzdYdDVaazhsSXMyZlpGMVhpX2VGS1dWcV82OGNGa0EwXzBqX09ZNjZvYnFMLW9pb2tfNW1XWWVnWl9yYkhNVjhaMlBqQUgzanFBSjl6QWRFREh4eXZNQ09WblNhN191cVR0?oc=5",
      "fecha": "2026-12-04T11:03:40+00:00",
      "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:flymedia",
-   "empresa": "Fly Media",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 10000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Fly Media raises $10 million seed round to expand AI animation business into the U.S. Traders Union",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-04T20:50:39+00:00",
-   "fecha_evidencia": "2026-12-03T16:56:45+00:00",
-   "ultima_senal": "2026-12-03T16:56:45+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Fly Media raises $10 million seed round to expand AI animation business into the U.S.",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3V0VOcU5WZ2lab0QtdkFYZDFSUXBSd08yeXhrSERxRWVkbFM1cXRzdFFmaGFVY0M4R3hQUk9MbC1YbXJLTnhlbjBadHZRbjNDTVZfdUJtVk9DUTlXeEZFZkkwRUo1NU1HRXRfZTNIQVJDeVRfWWFyOWsydk1kTzBWTlZlMGtiQTlSamRITXdSa2JEQ3U4RA?oc=5",
-     "fecha": "2026-12-03T16:56:45+00:00",
-     "medio": "Traders Union"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:khal",
-   "empresa": "Khal",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1800000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Khal raises $1.8M seed round to expand AI agents for call centers LatamList",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-04T20:50:39+00:00",
-   "fecha_evidencia": "2026-12-03T17:28:48+00:00",
-   "ultima_senal": "2026-12-03T17:28:48+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Khal raises $1.8M seed round to expand AI agents for call centers",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDVVeDAwNHBLSEZIUHFIRzFwMkhfR19XXzRwajhlRFVKQ2NZcS1NLVFkcnV2eTZhei1PTHVTZnFYamx4bU5uVUNwREZtSncweFFRblR1aXZsRWZUM1ZJY2VQM0dLdlFUSGxhNzVvcFFsMVAzV0ZNS2ZTSDNPUXZWU0NmYzlFZWdlRTFHTnRzTETSAZYBQVVfeXFMTmZBQ0RZVG5maHlPcUpYaHFXZ2tIZmgxWXFSUTNRMUlQb1FxTndZbXRxMXZVMzVhVzV5OUR2NjBuVWVQczluZUJXN0tqalZsOGpqOWp0LVh2M3ZOVUF1N1FYYmxRZ0lfSERHNkNiazVFRzJoQkR6MkVYLXRFTXRQa18tZmxzMUZEbkpteURtVnBCTXhfUkx3?oc=5",
-     "fecha": "2026-12-03T17:28:48+00:00",
-     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -8567,6 +8422,92 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2c4RVFQRUdxUFVsZXVESVQ4ZkJvWEhRNDZ6VXhzWkFUNENKUFJUM19scVEyU0syaGNhRGkxb05CUHNLTC1fVWtqd29BMXlzcGJNLUl6Q1h2S3oyQ0s0bEU0dDFoQW1rODJqUXB0T05OTGxyRElXUkZyRjJBeVMwa2JyRFJydFhIdnc?oc=5",
      "fecha": "2026-12-15T11:00:43+00:00",
      "medio": "Commercial Observer"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:persim",
+   "empresa": "Persim Labs",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 12000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-17T17:56:34+00:00",
+   "fecha_evidencia": "2026-12-17T11:51:22+00:00",
+   "ultima_senal": "2026-12-17T11:51:22+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
+     "fecha": "2026-12-17T11:51:22+00:00",
+     "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:fonder",
+   "empresa": "Fonder",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 500000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-17T17:56:34+00:00",
+   "fecha_evidencia": "2026-12-17T11:33:35+00:00",
+   "ultima_senal": "2026-12-17T11:33:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fonder levanta US$500K para vigilar la caja con IA",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkxiYmRId2xwem05aXhSakRjWXU5MVhPWm93QU51aElkOE13MXZYM05aMU1HZ3JHcHpqU282a3daYnRyYm41WFZITTlFemNGT0JUMEZuTnYxaWF6Z1NvMGxreHQ2amZFTmJuWG5KWW9Ic0Y1MkFqNXByNUhkMkVEYkZoS25yR1E?oc=5",
+     "fecha": "2026-12-17T11:33:35+00:00",
+     "medio": "El Ecosistema Startup"
     }
    ],
    "motor": "reglas"
@@ -9692,6 +9633,65 @@
    "motor": "reglas"
   },
   {
+   "key": "n:caelusspace",
+   "empresa": "Caelus Space",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 3000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-02T10:52:06+00:00",
+   "fecha_evidencia": "2026-12-01T23:51:26+00:00",
+   "ultima_senal": "2026-12-03T16:50:44+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
+     "fecha": "2026-12-02T09:07:52+00:00",
+     "medio": "AI Insider"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Caelus Space levanta US$3M para prever fallas con IA",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmNsa0xsMUpqUGpOX3V2X2Q4eWVSTkR0UGRoTlVaZW1iUldLY2RKUzdraUJRWmRqb195djFyeDVvODQ2NHZ3OFhKdGhOODAybWExclVFWkdCOHN0bjlVZnp3SjBDWnB4dmpIdEk5WTE1emZHOW4yMjN3VHdjUUVwc1dnbGQtbmF4Snc?oc=5",
+     "fecha": "2026-12-01T23:51:26+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Caelus Space raises $3 million",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16N0VBUGpUQkZRbjJmSFJYUG42cmJ2bXNVcFo0cFNTc0RiRUdLUV9GVjMxVHVSaU9qb2JkWVFuVlk4RHZBY3FrNjRsQlpmbXBVdzJ4Qm9GTFlTTU9vVXUtZ1Bn?oc=5",
+     "fecha": "2026-12-03T16:50:44+00:00",
+     "medio": "Coverager"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:hardshell",
    "empresa": "Hardshell",
    "sitio_web": null,
@@ -9773,6 +9773,92 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUlRcHBIOWVsLTJGdHduQlhzdFY0OF9ibktjU0taci1YaHlKa3lFMF9RdXV6YnpIN0hoZHI5cGpzSW1JRjFvaEVpd3RrVFkwVjYzSTAwLWtqbXd2OTZEY2wzenN6SFVlMDh4SUVGbl9sLTgwbGkzdFBzTjFvekoydzNqOThHWDFOb2hKOUZ0VGJaZFlVbmc?oc=5",
      "fecha": "2026-11-30T14:02:07+00:00",
      "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:flymedia",
+   "empresa": "Fly Media",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 10000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Fly Media raises $10 million seed round to expand AI animation business into the U.S. Traders Union",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-04T20:50:39+00:00",
+   "fecha_evidencia": "2026-12-03T16:56:45+00:00",
+   "ultima_senal": "2026-12-03T16:56:45+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fly Media raises $10 million seed round to expand AI animation business into the U.S.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3V0VOcU5WZ2lab0QtdkFYZDFSUXBSd08yeXhrSERxRWVkbFM1cXRzdFFmaGFVY0M4R3hQUk9MbC1YbXJLTnhlbjBadHZRbjNDTVZfdUJtVk9DUTlXeEZFZkkwRUo1NU1HRXRfZTNIQVJDeVRfWWFyOWsydk1kTzBWTlZlMGtiQTlSamRITXdSa2JEQ3U4RA?oc=5",
+     "fecha": "2026-12-03T16:56:45+00:00",
+     "medio": "Traders Union"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:khal",
+   "empresa": "Khal",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1800000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Khal raises $1.8M seed round to expand AI agents for call centers LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-04T20:50:39+00:00",
+   "fecha_evidencia": "2026-12-03T17:28:48+00:00",
+   "ultima_senal": "2026-12-03T17:28:48+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Khal raises $1.8M seed round to expand AI agents for call centers",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDVVeDAwNHBLSEZIUHFIRzFwMkhfR19XXzRwajhlRFVKQ2NZcS1NLVFkcnV2eTZhei1PTHVTZnFYamx4bU5uVUNwREZtSncweFFRblR1aXZsRWZUM1ZJY2VQM0dLdlFUSGxhNzVvcFFsMVAzV0ZNS2ZTSDNPUXZWU0NmYzlFZWdlRTFHTnRzTETSAZYBQVVfeXFMTmZBQ0RZVG5maHlPcUpYaHFXZ2tIZmgxWXFSUTNRMUlQb1FxTndZbXRxMXZVMzVhVzV5OUR2NjBuVWVQczluZUJXN0tqalZsOGpqOWp0LVh2M3ZOVUF1N1FYYmxRZ0lfSERHNkNiazVFRzJoQkR6MkVYLXRFTXRQa18tZmxzMUZEbkpteURtVnBCTXhfUkx3?oc=5",
+     "fecha": "2026-12-03T17:28:48+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -10039,57 +10125,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWhkcEhZUHZBaUxCZmstNkNBa0Z5YVNkcE5mZ1NKcGZGQm5LMFRjdWJfNEdRMlRyMFhwR2lJRld2X1BYUUpZNHdGQWZyaXdUUzlRRDVOY29DRVY3RXVGSEhmU2dSQlE0N2pBblR2WENpTG9UdFBnRjhFWW5zZXFzZ1NzMkJ1d0J6dXRyR1plVDNSMTVycU1EZWUxN3MzUGlHMnRIVmxKT21WQ3p5ajE2UQ?oc=5",
      "fecha": "2026-12-15T02:54:00+00:00",
      "medio": "Superpower Daily"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:gruposud.com",
-   "empresa": "GRUPO SUD",
-   "sitio_web": "http://www.gruposud.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "GrupoSud es un grupo latinoamericano de agencias especializadas en comunicacion, creatividad, produccion y experiencias de marca, con operaciones en Chile, Colombia, Peru y Mexico.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 62,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-05T18:50:13+00:00",
-   "ultima_senal": "2026-12-02T21:12:05+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "GRUPO SUD está contratando: Líder Técnico Full-Stack (Python + Angular + Azure)",
-     "url": "https://www.getonbrd.com/jobs/lider-tecnico-full-stack-python-angular-azure-grupo-sud-santiago",
-     "fecha": "2026-10-05T18:50:13+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "GRUPO SUD está contratando: Desarrollador(a) Full-Stack",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
-     "fecha": "2026-12-02T21:12:05+00:00",
-     "medio": null
     }
    ],
    "motor": "reglas"
@@ -10570,6 +10605,57 @@
      "titulo": "Grafton Latam está contratando: Desarrollador Full-Stack",
      "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-grafton-latam-santiago",
      "fecha": "2026-10-21T13:45:17+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:gruposud.com",
+   "empresa": "GRUPO SUD",
+   "sitio_web": "http://www.gruposud.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "GrupoSud es un grupo latinoamericano de agencias especializadas en comunicacion, creatividad, produccion y experiencias de marca, con operaciones en Chile, Colombia, Peru y Mexico.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 61,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-05T18:50:13+00:00",
+   "ultima_senal": "2026-12-02T21:12:05+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "GRUPO SUD está contratando: Líder Técnico Full-Stack (Python + Angular + Azure)",
+     "url": "https://www.getonbrd.com/jobs/lider-tecnico-full-stack-python-angular-azure-grupo-sud-santiago",
+     "fecha": "2026-10-05T18:50:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "GRUPO SUD está contratando: Desarrollador(a) Full-Stack",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
+     "fecha": "2026-12-02T21:12:05+00:00",
      "medio": null
     }
    ],
@@ -11167,49 +11253,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:11companies",
-   "empresa": "11 Companies",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 50.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding Crunchbase News",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-04T20:50:39+00:00",
-   "fecha_evidencia": "2026-12-03T12:00:32+00:00",
-   "ultima_senal": "2026-12-03T12:00:32+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEtnU0Jidmd0N3lYOVJQUWdYS1NrdWZOT01yOEN2Yjk3QnF5QVdsdUEtNlRZdDVKWVJIcjYtb2IwbTFUVWNMZE00cm02T3dNaUVLbGhhX0ZSUDlOMUdzTG0wem95a1NpbFNQdURFbjFLb01rWG5sV21FMEJ1ZGhZYjRnUEZWcldxTkRFLVBhM1J6ZGk1TUduaktQVQ?oc=5",
-     "fecha": "2026-12-03T12:00:32+00:00",
-     "medio": "Crunchbase News"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:voltify",
    "empresa": "Voltify",
    "sitio_web": null,
@@ -11463,49 +11506,6 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk9CVDVlN0l1LXBoOUw5ODEwZ3M2ODk2TWFVb2I1OUtuNjdaWVFVWVJyWkRicHdDamROa1BRZ1EyOVVYeDN0Sk92XzFTS0FCNzh6SDJuU3dzcUVfeE1rNm5iTDJWRy12ZUVWUzdPa2J4NVlZVzlGbmpHbDNzQ05DQ1JHLUY?oc=5",
      "fecha": "2026-12-09T15:11:00+00:00",
      "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:fluxnium",
-   "empresa": "Fluxnium",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 7000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed BBN Times",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-16T05:57:18+00:00",
-   "fecha_evidencia": "2026-12-03T10:44:15+00:00",
-   "ultima_senal": "2026-12-03T10:44:15+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUE2a0NYSGU4R2hwWmFFQ2ZvdkFSWFUtSkxsbHE3NFA3TUkwZkFfV0VFTFpkSkpfeUR1RzF3cnFWek44UXRzVjltN1czaWJteEZqaEhzbGVGVC05UVlidEFsR2lTczFLMlJDeDJJOTR1emlsNEotUXVPdTk1b1ZXRnhoSmoxbmlQUXlla2d5cnBHVjJZREozbDFnOHdrOFVFam9WWWRITGdndVZjYVhvMXQzWUwtMkRSdnB4RE1kSW80dw?oc=5",
-     "fecha": "2026-12-03T10:44:15+00:00",
-     "medio": "BBN Times"
     }
    ],
    "motor": "reglas"
@@ -13125,6 +13125,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:11companies",
+   "empresa": "11 Companies",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 50.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding Crunchbase News",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-04T20:50:39+00:00",
+   "fecha_evidencia": "2026-12-03T12:00:32+00:00",
+   "ultima_senal": "2026-12-03T12:00:32+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEtnU0Jidmd0N3lYOVJQUWdYS1NrdWZOT01yOEN2Yjk3QnF5QVdsdUEtNlRZdDVKWVJIcjYtb2IwbTFUVWNMZE00cm02T3dNaUVLbGhhX0ZSUDlOMUdzTG0wem95a1NpbFNQdURFbjFLb01rWG5sV21FMEJ1ZGhZYjRnUEZWcldxTkRFLVBhM1J6ZGk1TUduaktQVQ?oc=5",
+     "fecha": "2026-12-03T12:00:32+00:00",
+     "medio": "Crunchbase News"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:fluxnium",
+   "empresa": "Fluxnium",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 7000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed BBN Times",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-03T10:44:15+00:00",
+   "ultima_senal": "2026-12-03T10:44:15+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fluxnium Raises $7M Seed Round to Extract Uranium from Seawater Using Artificial Seaweed",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUE2a0NYSGU4R2hwWmFFQ2ZvdkFSWFUtSkxsbHE3NFA3TUkwZkFfV0VFTFpkSkpfeUR1RzF3cnFWek44UXRzVjltN1czaWJteEZqaEhzbGVGVC05UVlidEFsR2lTczFLMlJDeDJJOTR1emlsNEotUXVPdTk1b1ZXRnhoSmoxbmlQUXlla2d5cnBHVjJZREozbDFnOHdrOFVFam9WWWRITGdndVZjYVhvMXQzWUwtMkRSdnB4RE1kSW80dw?oc=5",
+     "fecha": "2026-12-03T10:44:15+00:00",
+     "medio": "BBN Times"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:kabilio",
    "empresa": "Kabilio",
    "sitio_web": null,
@@ -14661,49 +14747,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:dots",
-   "empresa": "Dots",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 7000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups AI Insider",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 50,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T01:59:33+00:00",
-   "fecha_evidencia": "2026-12-03T10:09:46+00:00",
-   "ultima_senal": "2026-12-03T10:09:46+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHZTN3NpQmdGdjM3QWpsSjhRWEtLTU5qNjRkQWVNUXFRUG14T0FubkY1YnBkNGFwR2ZZUlU1Y2tJamlGRzktelNwYzFkUkpGTm5WSXFGNG1HejdkYUJ0VDlMWW95Mmp2a2gtUTlGRmJ6d2R6aXA3QW5jdzhyR1lSeDhlNjdmeXloOWxhT2FReGNFcXVzQk9NZEM0X211SXhQWXJITlRIVVcyWDF0QzJTQmg1Tk9wZw?oc=5",
-     "fecha": "2026-12-03T10:09:46+00:00",
-     "medio": "AI Insider"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:agentphone",
    "empresa": "AgentPhone",
    "sitio_web": null,
@@ -14808,6 +14851,49 @@
      "titulo": "Kara levanta US$8,2M para enfriar chips de IA con diamante",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzJNYWdVVHh0WFZ5eXhoVnVjU000MmV1ZFlHOTNZUUtaVnlsZ1pGRTFxVlU1ZFNINEJlLXM4OGlzczU2bU9RUm1rQWpWbnYxZzhwUXliSnR3NzVpUHdCcDdaM1ZzUEpURW13NEp0OHZlODcwdTVhLVFzendxUUlSekUtM3ZJOHFVc2Rqb09CMXU?oc=5",
      "fecha": "2026-12-15T23:06:35+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:vertical",
+   "empresa": "Vertical",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 15000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Vertical levanta US$15M para un ingeniero autónomo de IA El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-17T17:56:34+00:00",
+   "fecha_evidencia": "2026-12-17T16:36:38+00:00",
+   "ultima_senal": "2026-12-17T16:36:38+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vertical levanta US$15M para un ingeniero autónomo de IA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdThSdlAyaFBfSnRQYWc1bkRQcHZOM1NlMGU3RExyZ2hGVWJ5MVlwSUJ1RzRBbUxDa0pyWkRqWElVdEZoV2xGUUVsTlc1SlF3d0NldEVXWXlBWlV3RWpmYlhnYkROLUFiNFZUOUpwcXg0STdtWk1IY3lrU2dQYm5iVlFSS2I0Z2pMbURUeXlKZw?oc=5",
+     "fecha": "2026-12-17T16:36:38+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -15563,6 +15649,49 @@
      "titulo": "Mechademy Raises $9.5M Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOXRuYUZkTGhXN3VfcVBBR24xVFJPbXYtYkF6QU04MDYyN1h4bm9aaWtqT2M1bkdKdkljWW5DQUpMTVlvQUd6bXVfOGpMR1h5Z0NzNGozSl9rbFRVNkQ0QklXR3htcTgyNDF4OFlFWkVRU1pQanZYVVl0QkhjNmIxb05wTXdKTDNoYkh5SWhUZlBRNXdhdVNoQVkwOWhlQm9qZHZiMGtRSEg2TmgzaDFUM2xWS3pEaVdCWTNfRWlaY0FDX2MyQTVtd29Fcm1aNTI3RG5fNm9Jbw?oc=5",
      "fecha": "2026-12-01T09:15:59+00:00",
+     "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:dots",
+   "empresa": "Dots",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 7000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 49,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T01:59:33+00:00",
+   "fecha_evidencia": "2026-12-03T10:09:46+00:00",
+   "ultima_senal": "2026-12-03T10:09:46+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Dots Raises $7M to Rewrite the Rules of IT Logistics for Fast-Growing Startups",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHZTN3NpQmdGdjM3QWpsSjhRWEtLTU5qNjRkQWVNUXFRUG14T0FubkY1YnBkNGFwR2ZZUlU1Y2tJamlGRzktelNwYzFkUkpGTm5WSXFGNG1HejdkYUJ0VDlMWW95Mmp2a2gtUTlGRmJ6d2R6aXA3QW5jdzhyR1lSeDhlNjdmeXloOWxhT2FReGNFcXVzQk9NZEM0X211SXhQWXJITlRIVVcyWDF0QzJTQmg1Tk9wZw?oc=5",
+     "fecha": "2026-12-03T10:09:46+00:00",
      "medio": "AI Insider"
     }
    ],
@@ -19114,14 +19243,14 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-16T21:03:47+00:00",
+  "actualizado": "2026-12-17T17:56:34+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 109,
+  "calificados_30d": 105,
   "prioridad_a_30d": 16,
-  "incremento_vs_baseline": 1.817,
-  "cumplimiento_meta": 18.17,
-  "total_deals": 400,
+  "incremento_vs_baseline": 1.75,
+  "cumplimiento_meta": 17.5,
+  "total_deals": 403,
   "total_calificados": 236,
   "conocidos_detectados": 2,
   "por_semana": {
@@ -19134,9 +19263,9 @@
    "2026-11-09": 15,
    "2026-11-16": 20,
    "2026-11-23": 32,
-   "2026-11-30": 25,
+   "2026-11-30": 23,
    "2026-12-07": 24,
-   "2026-12-14": 12
+   "2026-12-14": 14
   },
   "por_fuente": {
    "Google News": 129,
@@ -19163,84 +19292,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-16T15:15:03+00:00",
-    "fin": "2026-11-16T15:16:03+00:00",
-    "senales_crudas": 252,
-    "descartadas_prefiltro": 112,
-    "procesadas": 11,
-    "deals_nuevos": 0,
-    "calificados_nuevos": 0,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 9,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 164,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 2,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 39,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-17T13:20:20+00:00",
     "fin": "2026-11-17T13:21:41+00:00",
@@ -21500,6 +21551,84 @@
       "ok": true,
       "senales": 44,
       "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-17T17:55:10+00:00",
+    "fin": "2026-12-17T17:56:34+00:00",
+    "senales_crudas": 251,
+    "descartadas_prefiltro": 129,
+    "procesadas": 18,
+    "deals_nuevos": 3,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 16,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 196,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 7,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": false,
+      "senales": 0,
+      "error": "programming: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=100&page=1&expand=%5B%22company%22%5D; data-science-analytics: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=1"
      }
     ]
    }
