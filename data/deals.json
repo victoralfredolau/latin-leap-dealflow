@@ -1138,6 +1138,14 @@
     "url": "https://www.getonbrd.com/jobs/administrador-azure-semi-sr-lisit-santiago",
     "fecha": "2026-12-10T21:01:38+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Lisit está contratando: Analista TI – Desarrollo Web, Especialista Power Platform, Ingeniero/a DevOps (PostgreSQL y Monitoreo)",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-devops-postgresql-y-monitoreo-lisit-santiago",
+    "fecha": "2026-12-10T21:01:38+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1369,6 +1377,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-oracle-co-imagemaker-remote",
     "fecha": "2026-11-27T16:29:27+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Imagemaker está contratando: Azure Integration Platform Engineer Bilingüe, Arquitecto de Gobierno de APIs Inglés B2 o Más",
+    "url": "https://www.getonbrd.com/jobs/arquitecto-de-gobierno-de-apis-ingles-b2-o-mas-imagemaker-remote",
+    "fecha": "2026-12-16T18:26:30+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1383,15 +1399,15 @@
   "resumen": "Nos llamamos Makers. Somos un equipo de especialistas apasionados por la tecnología y reconocidos en la industria por nuestra dedicación, alta calidad técnica y un fuerte compromiso con nuestros clientes. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T16:43:32+00:00",
-  "ultima_senal": "2026-11-27T16:29:27+00:00",
+  "ultima_senal": "2026-12-16T18:26:30+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2315,6 +2331,14 @@
     "url": "https://www.getonbrd.com/jobs/semi-senior-full-stack-java-developer-qa-ai-bilingue-23people-santiago",
     "fecha": "2026-11-06T12:39:23+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "23people está contratando: Semi Senior Developer Back-end Golang (Bilingüe)",
+    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
+    "fecha": "2026-12-18T12:45:02+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2329,15 +2353,15 @@
   "resumen": "Básicamente, somos un grupo de geeks apasionados por lo que hacemos: programar y resolver problemas usando tecnología. 🤟",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T13:23:45+00:00",
-  "ultima_senal": "2026-11-06T12:39:23+00:00",
+  "ultima_senal": "2026-12-18T12:45:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10070,6 +10094,14 @@
     "url": "https://www.getonbrd.com/jobs/frontend-engineer-react-typescript-checkr-santiago",
     "fecha": "2026-12-02T15:46:26+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Checkr está contratando: Senior Software Engineer – Data Sources, Senior Software Engineer – Integraciones (Crawler), Ingeniero de Software Senior // Back-end",
+    "url": "https://www.getonbrd.com/jobs/senior-back-end-engineer-checkr-santiago",
+    "fecha": "2026-12-02T15:46:26+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -13460,12 +13492,12 @@
   "ultima_senal": "2026-12-04T11:03:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -13513,15 +13545,15 @@
   "ultima_senal": "2026-12-03T22:09:57+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:conduce": {
@@ -13886,12 +13918,12 @@
   "ultima_senal": "2026-12-04T15:10:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -13925,12 +13957,12 @@
   "ultima_senal": "2026-12-04T00:56:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14042,12 +14074,12 @@
   "ultima_senal": "2026-12-04T01:13:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 84,
+  "score": 82,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 9.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -14080,12 +14112,12 @@
   "ultima_senal": "2026-12-04T08:23:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -14117,12 +14149,12 @@
   "ultima_senal": "2026-12-04T10:49:15+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14193,12 +14225,12 @@
   "ultima_senal": "2026-12-04T07:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -14305,12 +14337,12 @@
   "ultima_senal": "2026-12-04T01:51:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -14426,12 +14458,12 @@
   "ultima_senal": "2026-12-04T16:45:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14558,12 +14590,12 @@
   "ultima_senal": "2026-12-04T02:53:15+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14595,12 +14627,12 @@
   "ultima_senal": "2026-12-04T03:31:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15149,12 +15181,12 @@
   "ultima_senal": "2026-12-04T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15855,6 +15887,14 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRS1HYWNDYnU3QnhhcmJVR3hWdnFxc2pITXJQREx4dGdfUXpNSWlDd2lBNVhRN0pHVGwwV3ZrUGt3VG9aV0o3cTFraTRGMUdaU1RQMWJZUGJiVkxEeFJmWUtxTjNkVlBYMFZrQ3dUY0xZLUFQc2Y0V3ZEYzdBNDRKWThQVENJa3g4R0t2dzB3UnlFRy13VWNkTzVnbDVHVnJqMndzTGdFMWFqVmlx?oc=5",
     "fecha": "2026-12-10T08:15:48+00:00",
     "medio": "https://ascendants.in/"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1BvZ0ZfWGVCenFLdHVadkVRVktfdXFKR1M3ZFFCMTVpMEdkYXZaMHE4cDN6YTB5NGE2dERNSE42Q1NkczhtUXlsdkpJV1I0Z0Z0THVES0pyOUtkZXkyUk5nYWlKbmtnSk5aRHRFX2N0NVF6TE9TaWc4WHJVUHN1bUV4TkdNNXVaa3I1N2REdnNsMmNHQWZJWGRtRXlwU0xRemhpbWZHRk9BamZHOG85ejNJUDRnVnlDYTROeWhjbTZOUlNMNEtQNGptLTU5eXpCdXEwOWJvTnEwY1ktQ0RBVEFJONIB6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ?oc=5",
+    "fecha": "2026-12-11T08:00:00+00:00",
+    "medio": "electronics.economictimes.indiatimes.com"
    }
   ],
   "inversionistas": [],
@@ -15862,17 +15902,17 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "AtomCrest",
-  "etapa": "desconocida",
+  "etapa": "pre-seed",
   "resumen": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing https://ascendants.in/",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-10T08:15:48+00:00",
-  "ultima_senal": "2026-12-10T08:15:48+00:00",
+  "ultima_senal": "2026-12-11T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 56,
   "desglose": {
    "geografia": 7.5,
-   "etapa": 12.5,
+   "etapa": 25.0,
    "tecnologia": 7.5,
    "senal": 6.0,
    "calidad": 10.0
@@ -16415,12 +16455,12 @@
   "ultima_senal": "2026-12-04T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -17435,6 +17475,22 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkxiYmRId2xwem05aXhSakRjWXU5MVhPWm93QU51aElkOE13MXZYM05aMU1HZ3JHcHpqU282a3daYnRyYm41WFZITTlFemNGT0JUMEZuTnYxaWF6Z1NvMGxreHQ2amZFTmJuWG5KWW9Ic0Y1MkFqNXByNUhkMkVEYkZoS25yR1E?oc=5",
     "fecha": "2026-12-17T11:33:35+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Fonder raises $500K to automate treasury management",
+    "url": "https://latamlist.com/fonder-raises-500k-to-automate-treasury-management/",
+    "fecha": "2026-12-18T17:14:40+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fonder raises $500K to automate treasury management",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeGR2eDVmSnozbVVkWndyeDZ4YzhyMTc0RDNocVJxU3pKTUhKZ1dqMzVpSXNrTlZyazhqMExhS3lWN1RtcUpwUWVQQVpHMFdCa0lQU1FBbnp2SnZYekRGWVJraDBhMkZfOVVlZktjcUh6Z2VlZHFhRVR2a09BUdIBgwFBVV95cUxPT3c4Y2U5VzJsRVZlNnZTWE1iblNVRndIdnVCcC1MLXozQW9yUWhwWXMwVEp0QU91UDNvaEd0eEJDR0FGZmo1RXJyaEFOYzI1X3RlWmZlVm9KUlpObmJ6ZDhzZFctb2lsRG5vLWhsWlVYNldqb1B4dGNEOWRpYnJmTXNSbw?oc=5",
+    "fecha": "2026-12-18T17:26:15+00:00",
+    "medio": "LatamList"
    }
   ],
   "inversionistas": [],
@@ -17448,18 +17504,366 @@
   "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-  "ultima_senal": "2026-12-17T11:33:35+00:00",
+  "ultima_senal": "2026-12-18T17:26:15+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 88,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 13.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true,
+  "pais": "Argentina"
+ },
+ "d:coyanservices.com": {
+  "key": "d:coyanservices.com",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "CoyanServices está contratando: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo), Data Scientist Senior – AWS / SageMaker / Python, DevOps Senior",
+    "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
+    "fecha": "2026-12-17T03:22:36+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "CoyanServices",
+  "sitio_web": "https://coyanservices.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos una empresa de desarrollo y consultoría tecnológica especializada en nube, datos e inteligencia artificial. Diseñamos y ejecutamos soluciones que modernizan procesos, optimizan operaciones y aceleran la transformación digital de las o",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T03:22:36+00:00",
+  "ultima_senal": "2026-12-17T03:22:36+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:continuumhq.com": {
+  "key": "d:continuumhq.com",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Continuum está contratando: Tech Lead Salesforce Senior, Tech Lead SAP BTP Senior, Tech Lead Android Semi Senior (Kotlin)",
+    "url": "https://www.getonbrd.com/jobs/tech-lead-android-senior-kotlin-continuum-santiago",
+    "fecha": "2026-12-17T13:58:39+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Continuum",
+  "sitio_web": "http://www.continuumhq.com",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos una consultora dedicada a crear productos digitales y servicios innovadores. Nos mueve la búsqueda de excelencia, la curiosidad, la experimentación y una rebeldía inteligente para desafiar la forma tradicional de hacer las cosas.\n",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T13:58:39+00:00",
+  "ultima_senal": "2026-12-17T13:58:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:crossjoin.pt": {
+  "key": "d:crossjoin.pt",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Crossjoin Solutions está contratando: Oracle DBA Performance, OCI & Multicloud",
+    "url": "https://www.getonbrd.com/jobs/oracle-dba-performance-oci-multicloud-crossjoin-solutions-santiago",
+    "fecha": "2026-12-17T11:08:06+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Crossjoin Solutions",
+  "sitio_web": "https://www.crossjoin.pt/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "We are Experts in IT Performance Optimization. Crossjoin is a technology consulting company founded in 2009, composed by a specialized team and present in several countries. We are specialists in optimizing information systems",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T11:08:06+00:00",
+  "ultima_senal": "2026-12-17T11:08:06+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "d:maquintel.com": {
+  "key": "d:maquintel.com",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Maquintel robotic services está contratando: Ingeniero(a) Junior de Software y Robótica",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-junior-de-software-y-robotica-maquintel-robotic-services-santiago-ec48",
+    "fecha": "2026-12-18T15:00:14+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Maquintel robotic services",
+  "sitio_web": "http://maquintel.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Somos una empresa de robótica dedicada a la monitoreo de activos.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T15:00:14+00:00",
+  "ultima_senal": "2026-12-18T15:00:14+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:quipu": {
+  "key": "n:quipu",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Quipu secures investment from Compensar",
+    "url": "https://latamlist.com/quipu-secures-investment-from-compensar/",
+    "fecha": "2026-12-18T16:46:51+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Quipu",
+  "pais": "Colombia",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Colombian fintech Quipu secured an investment from Compensar. The investment follows Quipu’s bridge round in February 2026. Founded… The post Quipu secures investment from Compensar appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T16:46:51+00:00",
+  "ultima_senal": "2026-12-18T16:46:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
   "desglose": {
-   "geografia": 7.5,
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:motai": {
+  "key": "n:motai",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Motai raises $110M in a seed round through equity and debt",
+    "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+    "fecha": "2026-12-18T15:36:56+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Motai",
+  "pais": "Colombia",
+  "etapa": "seed",
+  "monto_usd": 110000000.0,
+  "tecnologia": true,
+  "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T15:36:56+00:00",
+  "ultima_senal": "2026-12-18T15:36:56+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
    "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:oddness": {
+  "key": "n:oddness",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Oddness raises $1.8M to expand across Latin America",
+    "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/",
+    "fecha": "2026-12-18T15:55:28+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Oddness",
+  "pais": "Chile",
+  "etapa": "serie-a",
+  "monto_usd": 1800000.0,
+  "tecnologia": true,
+  "resumen": "Chilean logistics startup Oddness raised $1.8M in a Pre-Series A round led by Kamay Ventures. Founded by Vicente… The post Oddness raises $1.8M to expand across Latin America appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T15:55:28+00:00",
+  "ultima_senal": "2026-12-18T15:55:28+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 7.5,
    "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },
   "prioridad": "B",
   "en_tesis": true
+ },
+ "n:avla": {
+  "key": "n:avla",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Avla raises $47 mn to expand P&C insurance in Latin America and the US",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUhveWRnQmwtMkwyZ09sdG9WR0EzZlFESkRhTUNqS3c2QWg3bTJPOGQ1ZG5MVGFxZm1PdE02eHh6VFZKT2FmZ2p0aENZeERGR2RqdTBwemZZcWJhZ3lkMnBfb2x1MG5zRE9XbnhOdFZDcFFMSDc0N1RSTjE1R29YY01HNVNRSFVyRmc?oc=5",
+    "fecha": "2026-12-17T22:29:33+00:00",
+    "medio": "Beinsure"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Avla",
+  "etapa": "seed",
+  "monto_usd": 47.0,
+  "resumen": "Avla raises $47 mn to expand P&C insurance in Latin America and the US Beinsure",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T22:29:33+00:00",
+  "ultima_senal": "2026-12-17T22:29:33+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:savitarenterprises": {
+  "key": "n:savitarenterprises",
+  "primera_vista": "2026-12-18T17:43:37+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Savitar Enterprises Raises $45 Million For Utility AI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VSTFR3eW43ZGw3ZE50amlwMzFlcDFPMmZWTUJ1QjctWE9ZYmw5Tk9CNnJwSGgwS1dDOTR2WUNVdjBfVjk0bW9VbXN0dUNUZ1V3bzFwNkhSdjN4M0tNYkJ1RGFYVjNiWkxHQnR3bUYzRklITTQ1ZFZMdk1kWlh5cFhOWU9xNFhLZ1prd3VsQ0dabHVQSlRxUF9TcEJ5Zw?oc=5",
+    "fecha": "2026-12-18T16:07:35+00:00",
+    "medio": "Bharat Fast"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Savitar Enterprises",
+  "etapa": "serie-b+",
+  "monto_usd": 45000000.0,
+  "tecnologia": true,
+  "resumen": "Savitar Enterprises Raises $45 Million For Utility AI Bharat Fast",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T16:07:35+00:00",
+  "ultima_senal": "2026-12-18T16:07:35+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  }
 }
