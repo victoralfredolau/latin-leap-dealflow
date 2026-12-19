@@ -10968,6 +10968,14 @@
     "url": "https://www.getonbrd.com/jobs/backend-developer-apside-remote-85f0",
     "fecha": "2026-11-25T20:39:35+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Apside está contratando: Software Developer con Agentes de IA",
+    "url": "https://www.getonbrd.com/jobs/software-developer-con-agentes-de-ia-apside-santiago",
+    "fecha": "2026-12-18T20:33:36+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -10981,19 +10989,20 @@
   "resumen": "Valoramos profundamente el profesionalismo y compromiso en nuestro equipo, el que cuenta con amplia experiencia en el desarrollo de proyectos,  una fuerte orientación al cliente y un alto nivel técnico. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T20:39:35+00:00",
-  "ultima_senal": "2026-11-25T20:39:35+00:00",
+  "ultima_senal": "2026-12-18T20:33:36+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 61,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
-   "tecnologia": 7.5,
-   "senal": 6.0,
+   "tecnologia": 15.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
-  "en_tesis": true
+  "en_tesis": true,
+  "tecnologia": true
  },
  "d:robotia.cl": {
   "key": "d:robotia.cl",
@@ -14496,12 +14505,12 @@
   "ultima_senal": "2026-12-04T22:39:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -17491,6 +17500,14 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeGR2eDVmSnozbVVkWndyeDZ4YzhyMTc0RDNocVJxU3pKTUhKZ1dqMzVpSXNrTlZyazhqMExhS3lWN1RtcUpwUWVQQVpHMFdCa0lQU1FBbnp2SnZYekRGWVJraDBhMkZfOVVlZktjcUh6Z2VlZHFhRVR2a09BUdIBgwFBVV95cUxPT3c4Y2U5VzJsRVZlNnZTWE1iblNVRndIdnVCcC1MLXozQW9yUWhwWXMwVEp0QU91UDNvaEd0eEJDR0FGZmo1RXJyaEFOYzI1X3RlWmZlVm9KUlpObmJ6ZDhzZFctb2lsRG5vLWhsWlVYNldqb1B4dGNEOWRpYnJmTXNSbw?oc=5",
     "fecha": "2026-12-18T17:26:15+00:00",
     "medio": "LatamList"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fonder levanta US$500K para tesorería con IA en Argentina",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjB3LVlHaVRNRlM5eVpubmIwNHRyMTBhSDFFMUdSc1lYV2ZIamxHVlpSNmNLVjlkbGc3c3RqV0JnakRhNXFZS0xlRnA1U0gtME9KbHJSRWpyWWxZd09FVTlyaTJGWE9OMlE5ZERpM3Q5Tml2Skw4NlJMZGRtdFdHbERrdWhYTml6dEUtWWp4ZVc?oc=5",
+    "fecha": "2026-12-18T17:30:36+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -17504,7 +17521,7 @@
   "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-  "ultima_senal": "2026-12-18T17:26:15+00:00",
+  "ultima_senal": "2026-12-18T17:30:36+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 88,
@@ -17724,6 +17741,30 @@
     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
     "fecha": "2026-12-18T15:36:56+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
+    "fecha": "2026-12-19T02:12:16+00:00",
+    "medio": "contxto.com"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
+    "fecha": "2026-12-18T19:18:24+00:00",
+    "medio": "Mundo Ejecutivo"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai raises $110M in a seed round through equity and debt",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+    "fecha": "2026-12-18T19:24:51+00:00",
+    "medio": "LatamList"
    }
   ],
   "inversionistas": [],
@@ -17738,15 +17779,15 @@
   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-  "ultima_senal": "2026-12-18T15:36:56+00:00",
+  "ultima_senal": "2026-12-19T02:12:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 13.5,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -17865,5 +17906,119 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "d:suncast.cl": {
+  "key": "d:suncast.cl",
+  "primera_vista": "2026-12-19T17:03:42+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Suncast está contratando: Software Developer Trainee",
+    "url": "https://www.getonbrd.com/jobs/software-developer-trainee-suncast-santiago",
+    "fecha": "2026-12-18T20:29:59+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Suncast",
+  "sitio_web": "http://suncast.cl",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Sé parte de un gran equipo, te esperamos ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T20:29:59+00:00",
+  "ultima_senal": "2026-12-18T20:29:59+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 70,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:bokra": {
+  "key": "n:bokra",
+  "primera_vista": "2026-12-19T17:03:42+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tUWUxUnJpdENmdHBlNWFySjk1OU9DXzB5Slc3S0FTSmEyUjJxSDhpR29TMGZLbVpjSFZaNDBKR0luN2FrdERNSVB0ZnhwMmlTeEpuWWJOcjY3c0RLZEdYaGRCVWxJaTl4aTNLVEt5LTVlX3J4?oc=5",
+    "fecha": "2026-12-18T14:45:00+00:00",
+    "medio": "Techish Kenya"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Bokra",
+  "etapa": "serie-a",
+  "monto_usd": 7400000.0,
+  "tecnologia": true,
+  "resumen": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria Techish Kenya",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T14:45:00+00:00",
+  "ultima_senal": "2026-12-18T14:45:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:pragma": {
+  "key": "n:pragma",
+  "primera_vista": "2026-12-19T17:03:42+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Pragma raises $1.75M in seed round",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQjJaVFFmVGhLMkc5dGI2QlJfT2pxYjhWeDNfRVZodERLZFp1WmtsVWNiVGFaeS1iOU9ZSExZbzlQLVBVdEhtbXFJLVV6cW1scXdPaXM2NFJKTmVRaGtvMHpXc29uOGfSAWxBVV95cUxPTV94eDVQN2U4U3JYWlFMUjZYMVFDdV96OHV2NlIzNDRlZ2d4YmhhRHphRGlTVWdvV2dkQkREMk1DTHlXM3JZcE04MXJpXzROSjdNbDJFdWpxbzlpVUNZMmhfOURqVXdES2I3Vm0?oc=5",
+    "fecha": "2026-12-18T16:48:23+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Pragma",
+  "etapa": "seed",
+  "monto_usd": 1750000.0,
+  "resumen": "Pragma raises $1.75M in seed round LatamList",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T16:48:23+00:00",
+  "ultima_senal": "2026-12-18T16:48:23+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
  }
 }

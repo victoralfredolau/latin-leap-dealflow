@@ -1473,7 +1473,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-17T17:56:34+00:00",
    "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-   "ultima_senal": "2026-12-18T17:26:15+00:00",
+   "ultima_senal": "2026-12-18T17:30:36+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -1497,6 +1497,81 @@
      "titulo": "Fonder raises $500K to automate treasury management",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeGR2eDVmSnozbVVkWndyeDZ4YzhyMTc0RDNocVJxU3pKTUhKZ1dqMzVpSXNrTlZyazhqMExhS3lWN1RtcUpwUWVQQVpHMFdCa0lQU1FBbnp2SnZYekRGWVJraDBhMkZfOVVlZktjcUh6Z2VlZHFhRVR2a09BUdIBgwFBVV95cUxPT3c4Y2U5VzJsRVZlNnZTWE1iblNVRndIdnVCcC1MLXozQW9yUWhwWXMwVEp0QU91UDNvaEd0eEJDR0FGZmo1RXJyaEFOYzI1X3RlWmZlVm9KUlpObmJ6ZDhzZFctb2lsRG5vLWhsWlVYNldqb1B4dGNEOWRpYnJmTXNSbw?oc=5",
      "fecha": "2026-12-18T17:26:15+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fonder levanta US$500K para tesorería con IA en Argentina",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjB3LVlHaVRNRlM5eVpubmIwNHRyMTBhSDFFMUdSc1lYV2ZIamxHVlpSNmNLVjlkbGc3c3RqV0JnakRhNXFZS0xlRnA1U0gtME9KbHJSRWpyWWxZd09FVTlyaTJGWE9OMlE5ZERpM3Q5Tml2Skw4NlJMZGRtdFdHbERrdWhYTml6dEUtWWp4ZVc?oc=5",
+     "fecha": "2026-12-18T17:30:36+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:motai",
+   "empresa": "Motai",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 110000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 88,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
+   "ultima_senal": "2026-12-19T02:12:16+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+     "fecha": "2026-12-18T15:36:56+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
+     "fecha": "2026-12-19T02:12:16+00:00",
+     "medio": "contxto.com"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
+     "fecha": "2026-12-18T19:18:24+00:00",
+     "medio": "Mundo Ejecutivo"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+     "fecha": "2026-12-18T19:24:51+00:00",
      "medio": "LatamList"
     }
    ],
@@ -2207,49 +2282,6 @@
      "titulo": "C1DO1 raises $2.5M to expand AI training platform",
      "url": "https://latamlist.com/c1do1-raises-2-5m-to-expand-ai-training-platform/",
      "fecha": "2026-12-10T17:17:33+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:motai",
-   "empresa": "Motai",
-   "sitio_web": null,
-   "pais": "Colombia",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 110000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-   "ultima_senal": "2026-12-18T15:36:56+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
-     "fecha": "2026-12-18T15:36:56+00:00",
      "medio": null
     }
    ],
@@ -5309,6 +5341,57 @@
    "motor": "reglas"
   },
   {
+   "key": "d:apside.cl",
+   "empresa": "Apside",
+   "sitio_web": "http://www.apside.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Valoramos profundamente el profesionalismo y compromiso en nuestro equipo, el que cuenta con amplia experiencia en el desarrollo de proyectos,  una fuerte orientación al cliente y un alto nivel técnico. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-25T21:41:18+00:00",
+   "fecha_evidencia": "2026-11-25T20:39:35+00:00",
+   "ultima_senal": "2026-12-18T20:33:36+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Apside está contratando: Back-end Developer",
+     "url": "https://www.getonbrd.com/jobs/backend-developer-apside-remote-85f0",
+     "fecha": "2026-11-25T20:39:35+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Apside está contratando: Software Developer con Agentes de IA",
+     "url": "https://www.getonbrd.com/jobs/software-developer-con-agentes-de-ia-apside-santiago",
+     "fecha": "2026-12-18T20:33:36+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:psgrupohunting.cl",
    "empresa": "PS GRUPO HUNTING",
    "sitio_web": "https://www.psgrupohunting.cl/",
@@ -6106,6 +6189,49 @@
      "titulo": "Maquintel robotic services está contratando: Ingeniero(a) Junior de Software y Robótica",
      "url": "https://www.getonbrd.com/jobs/ingeniero-a-junior-de-software-y-robotica-maquintel-robotic-services-santiago-ec48",
      "fecha": "2026-12-18T15:00:14+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:suncast.cl",
+   "empresa": "Suncast",
+   "sitio_web": "http://suncast.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Sé parte de un gran equipo, te esperamos ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-19T17:03:42+00:00",
+   "fecha_evidencia": "2026-12-18T20:29:59+00:00",
+   "ultima_senal": "2026-12-18T20:29:59+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Suncast está contratando: Software Developer Trainee",
+     "url": "https://www.getonbrd.com/jobs/software-developer-trainee-suncast-santiago",
+     "fecha": "2026-12-18T20:29:59+00:00",
      "medio": null
     }
    ],
@@ -11320,49 +11446,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:apside.cl",
-   "empresa": "Apside",
-   "sitio_web": "http://www.apside.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Valoramos profundamente el profesionalismo y compromiso en nuestro equipo, el que cuenta con amplia experiencia en el desarrollo de proyectos,  una fuerte orientación al cliente y un alto nivel técnico. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 61,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-25T21:41:18+00:00",
-   "fecha_evidencia": "2026-11-25T20:39:35+00:00",
-   "ultima_senal": "2026-11-25T20:39:35+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Apside está contratando: Back-end Developer",
-     "url": "https://www.getonbrd.com/jobs/backend-developer-apside-remote-85f0",
-     "fecha": "2026-11-25T20:39:35+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:cmtsalud.cl",
    "empresa": "Centro Medico del Trabajador",
    "sitio_web": "http://www.cmtsalud.cl/",
@@ -11968,6 +12051,49 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUhveWRnQmwtMkwyZ09sdG9WR0EzZlFESkRhTUNqS3c2QWg3bTJPOGQ1ZG5MVGFxZm1PdE02eHh6VFZKT2FmZ2p0aENZeERGR2RqdTBwemZZcWJhZ3lkMnBfb2x1MG5zRE9XbnhOdFZDcFFMSDc0N1RSTjE1R29YY01HNVNRSFVyRmc?oc=5",
      "fecha": "2026-12-17T22:29:33+00:00",
      "medio": "Beinsure"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:pragma",
+   "empresa": "Pragma",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1750000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Pragma raises $1.75M in seed round LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-19T17:03:42+00:00",
+   "fecha_evidencia": "2026-12-18T16:48:23+00:00",
+   "ultima_senal": "2026-12-18T16:48:23+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Pragma raises $1.75M in seed round",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQjJaVFFmVGhLMkc5dGI2QlJfT2pxYjhWeDNfRVZodERLZFp1WmtsVWNiVGFaeS1iOU9ZSExZbzlQLVBVdEhtbXFJLVV6cW1scXdPaXM2NFJKTmVRaGtvMHpXc29uOGfSAWxBVV95cUxPTV94eDVQN2U4U3JYWlFMUjZYMVFDdV96OHV2NlIzNDRlZ2d4YmhhRHphRGlTVWdvV2dkQkREMk1DTHlXM3JZcE04MXJpXzROSjdNbDJFdWpxbzlpVUNZMmhfOURqVXdES2I3Vm0?oc=5",
+     "fecha": "2026-12-18T16:48:23+00:00",
+     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -15343,6 +15469,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:bokra",
+   "empresa": "Bokra",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 7400000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria Techish Kenya",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-19T17:03:42+00:00",
+   "fecha_evidencia": "2026-12-18T14:45:00+00:00",
+   "ultima_senal": "2026-12-18T14:45:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tUWUxUnJpdENmdHBlNWFySjk1OU9DXzB5Slc3S0FTSmEyUjJxSDhpR29TMGZLbVpjSFZaNDBKR0luN2FrdERNSVB0ZnhwMmlTeEpuWWJOcjY3c0RLZEdYaGRCVWxJaTl4aTNLVEt5LTVlX3J4?oc=5",
+     "fecha": "2026-12-18T14:45:00+00:00",
+     "medio": "Techish Kenya"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:flai",
    "empresa": "Flai",
    "sitio_web": null,
@@ -16524,49 +16693,6 @@
      "titulo": "NGL levanta €2,6M con BeAble Capital para biomaterial premium",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREhQb1BSUEltR1RENWV6a1dUNi1tSmNNcFVjUFA0Qmo1MENjNklBWUVYT2VmdDJGZEwtOU0wTDJlM0p3YW9JdjQ5TkZqTU8xcGlMcUFzRzZETVFwaV9rcEs3c3hsaTNMM3Z4blZIemY5c2RtbmhFXzQ4T1ZibWQxai1ONTk5WkV5anUzZExiQ3NhZEpqQ3c?oc=5",
      "fecha": "2026-12-15T13:37:01+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:biotech",
-   "empresa": "Biotech",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 45000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Biotech levanta US$45.000M en 2026, máximo en 4 años El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-05T20:29:11+00:00",
-   "fecha_evidencia": "2026-12-04T22:39:40+00:00",
-   "ultima_senal": "2026-12-04T22:39:40+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Biotech levanta US$45.000M en 2026, máximo en 4 años",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHRrM3JjWlZ6dUxzN2NiTm42Z2M2VzZQd2VMWGk1anNYbU4ycVNjQ2hYOHpXYTNMbzRXM0pMR3BuRDU0OXdfNTVVaXpLZno0dEN1OWtBRHNCXzhKb0JwZTlfVElRSHd4UEZOM3RDN25BekJiNGtGZmNCV3JmMEo2V1FaQm5LRzV4?oc=5",
-     "fecha": "2026-12-04T22:39:40+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -18860,6 +18986,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:biotech",
+   "empresa": "Biotech",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 45000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Biotech levanta US$45.000M en 2026, máximo en 4 años El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-05T20:29:11+00:00",
+   "fecha_evidencia": "2026-12-04T22:39:40+00:00",
+   "ultima_senal": "2026-12-04T22:39:40+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Biotech levanta US$45.000M en 2026, máximo en 4 años",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHRrM3JjWlZ6dUxzN2NiTm42Z2M2VzZQd2VMWGk1anNYbU4ycVNjQ2hYOHpXYTNMbzRXM0pMR3BuRDU0OXdfNTVVaXpLZno0dEN1OWtBRHNCXzhKb0JwZTlfVElRSHd4UEZOM3RDN25BekJiNGtGZmNCV3JmMEo2V1FaQm5LRzV4?oc=5",
+     "fecha": "2026-12-04T22:39:40+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:fello",
    "empresa": "Fello",
    "sitio_web": null,
@@ -19686,15 +19855,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-18T17:43:37+00:00",
+  "actualizado": "2026-12-19T17:03:42+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 106,
-  "prioridad_a_30d": 15,
-  "incremento_vs_baseline": 1.767,
-  "cumplimiento_meta": 17.67,
-  "total_deals": 412,
-  "total_calificados": 243,
+  "calificados_30d": 105,
+  "prioridad_a_30d": 13,
+  "incremento_vs_baseline": 1.75,
+  "cumplimiento_meta": 17.5,
+  "total_deals": 415,
+  "total_calificados": 245,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-09-14": 1,
@@ -19708,11 +19877,11 @@
    "2026-11-23": 32,
    "2026-11-30": 22,
    "2026-12-07": 24,
-   "2026-12-14": 22
+   "2026-12-14": 24
   },
   "por_fuente": {
-   "Google News": 129,
-   "Get on Board": 95,
+   "Google News": 131,
+   "Get on Board": 96,
    "LatamList": 21,
    "Startups Latam": 13,
    "Y Combinator": 6,
@@ -19720,8 +19889,8 @@
    "Techla Media": 1
   },
   "por_pais": {
-   "Chile": 97,
-   "?": 78,
+   "Chile": 98,
+   "?": 79,
    "México": 19,
    "Argentina": 17,
    "Colombia": 15,
@@ -19735,84 +19904,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-18T13:25:31+00:00",
-    "fin": "2026-11-18T13:27:10+00:00",
-    "senales_crudas": 263,
-    "descartadas_prefiltro": 107,
-    "procesadas": 31,
-    "deals_nuevos": 8,
-    "calificados_nuevos": 6,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 15,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 179,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 3,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 42,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-19T13:27:56+00:00",
     "fin": "2026-11-19T13:29:41+00:00",
@@ -22071,6 +22162,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 47,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-19T17:03:04+00:00",
+    "fin": "2026-12-19T17:03:42+00:00",
+    "senales_crudas": 335,
+    "descartadas_prefiltro": 135,
+    "procesadas": 21,
+    "deals_nuevos": 3,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 16,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 232,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 49,
       "error": null
      }
     ]
