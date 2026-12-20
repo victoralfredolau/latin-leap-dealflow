@@ -14560,12 +14560,12 @@
   "ultima_senal": "2026-12-06T16:16:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 88,
+  "score": 87,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -15978,6 +15978,14 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkJ5dHQyZjNyeGV5dG1mWFNXVTdoZkdsZ3M0eXVNcVQ0WWV2NmxOd2hBa3ZLNUtiQ3g1N0p0bzN6TEVFeGNQSnhXSWlQUWtNSkt6aWxKbzN2V3J6a2ZScmZfRk1QNzVkRFJKMk1Mc1VwaFJoaS1EcjBscG96MVRUMnRJbWZKMmh3WkxrN2ozX2pZQ3hwS0E0SmZOUm9ZOGduYVU0dnRyY2xaaUJHSmpxamVxZ3d4cDFTY1lJblhoQQ?oc=5",
     "fecha": "2026-12-10T12:55:43+00:00",
     "medio": "AI Insider"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "LatentWorlds raises 31 million US dollars",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3RLQWE3WFhYNTU4REpST1VqS0ticFdDWUY1MElmd0NoUVpVUWRtb2NPcHRoUGQwU3Z0a2I3S1M5U2Q3YkkwWmxCTEZ5UjRsMzFjcHNIOXdWdjNVcl9OeVgxcEJvWExlS19xMWNnb01iZmpYSHRzanc4VlBRR1FTd2F0SVZKdVJhZ1B6ZDJZNA?oc=5",
+    "fecha": "2026-12-10T08:00:00+00:00",
+    "medio": "S-GE"
    }
   ],
   "inversionistas": [],
@@ -15990,7 +15998,7 @@
   "tecnologia": true,
   "resumen": "LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AI AI Insider",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-  "fecha_evidencia": "2026-12-10T12:55:43+00:00",
+  "fecha_evidencia": "2026-12-10T08:00:00+00:00",
   "ultima_senal": "2026-12-10T12:55:43+00:00",
   "conocido_fuente": null,
   "conocido": false,
@@ -17765,6 +17773,22 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
     "fecha": "2026-12-18T19:24:51+00:00",
     "medio": "LatamList"
+   },
+   {
+    "fuente": "Contxto",
+    "tipo": "noticia",
+    "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+    "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
+    "fecha": "2026-12-18T19:01:32+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai levanta US$110M para financiar motos de trabajo",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
+    "fecha": "2026-12-19T19:03:30+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -17773,25 +17797,25 @@
   "motor": "reglas",
   "empresa": "Motai",
   "pais": "Colombia",
-  "etapa": "seed",
+  "etapa": "serie-b+",
   "monto_usd": 110000000.0,
   "tecnologia": true,
   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-  "ultima_senal": "2026-12-19T02:12:16+00:00",
+  "ultima_senal": "2026-12-19T19:03:30+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 88,
+  "score": 64,
   "desglose": {
    "geografia": 25.0,
-   "etapa": 25.0,
+   "etapa": 0.0,
    "tecnologia": 15.0,
    "senal": 13.5,
    "calidad": 10.0
   },
-  "prioridad": "A",
-  "en_tesis": true
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  },
  "n:oddness": {
   "key": "n:oddness",
@@ -18020,5 +18044,230 @@
   },
   "prioridad": "B",
   "en_tesis": true
+ },
+ "d:payku.com": {
+  "key": "d:payku.com",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Payku Spa está contratando: Back-end Engineer Ledger & Payments",
+    "url": "https://www.getonbrd.com/jobs/backend-engineer-ledger-payments-payku-spa-santiago",
+    "fecha": "2026-12-19T19:28:26+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Payku Spa",
+  "sitio_web": "https://payku.com/",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "Payku es una pasarela de pagos latinoamericana que permite a empresas y emprendedores recibir pagos online de forma segura y eficiente. Funciona como intermediario entre tu negocio y los distintos medios de pago.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-19T19:28:26+00:00",
+  "ultima_senal": "2026-12-19T19:28:26+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:j2ventures": {
+  "key": "n:j2ventures",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUJ1ZS1qLUV6VnhNaGlaQjNPMWJfN3NsUVlqRkJhR2ZDR3VHaXJqdDlRV0hCQ29xSHhiQXNCNUlFWTRodUQwN05LN2o5UHpETUh6bklBVXNSMFBIS05UN004ZVJjMWdJVWJNaDZLMURNOGx3QVp5bUZtaTBiOUJXeFczdEVaa3g0MFhicE80UDZrel9sdkc5TE1XZUg0TmlEUGQzQVh5YU52YjVPQnBXRHFUUTlGRk5HYUV0NWFR?oc=5",
+    "fecha": "2026-12-20T08:30:17+00:00",
+    "medio": "n24.com.tr"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "J2 Ventures",
+  "etapa": "serie-b+",
+  "monto_usd": 150000000.0,
+  "tecnologia": true,
+  "resumen": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications n24.com.tr",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-20T08:30:17+00:00",
+  "ultima_senal": "2026-12-20T08:30:17+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:ukgreenhydrogenstartup": {
+  "key": "n:ukgreenhydrogenstartup",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "UK green hydrogen start-up raises $7.3m to scale up its low-cost electrolysers",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUw3ZXVwLVNYN240OTVtX24xbE0wY2ZCS1NDaHJnUUxSaTNpdnFiWFJVbnFSbVFaY0NSa1hJZFlKSXhCRUZHcjI3N1BxUjNub2s2M3lSTm5XUUdzRkdBLXJobVQzUjFTVzZmOFJKdl9FUU1iOExxaXF3allwWTVPdC1JRU1wMWpHa0dSSEI1WnJYcEVQbkZ1RWhjcVlxcjlvOVF2MWxfRmhSQWVoWnBwNVUxOXhnRHJOQWJzOVJyVUlQNEFHU1RJNkN6RVhqbm93?oc=5",
+    "fecha": "2026-12-07T08:00:00+00:00",
+    "medio": "Hydrogen Insight"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "UK green hydrogen start-up",
+  "etapa": "serie-a",
+  "monto_usd": 7300000.0,
+  "resumen": "UK green hydrogen start-up raises $7.3m to scale up its low-cost electrolysers Hydrogen Insight",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-07T08:00:00+00:00",
+  "ultima_senal": "2026-12-07T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:adstartupbigged": {
+  "key": "n:adstartupbigged",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVlzUkdTNFJGWHNCdWdHQWszUFphbGNiSWxVQVBtanhxX0R0RWtYaDlnR3Zrc2lCVmtnZUVsRnJBZ0hEOHg2X3BDSGczSzk5dHNRNkkxemJOYXZmbHhLT1VTamRjU3YtR3QwRC1wd3BzM3lRUDFxcnlfanF6ajVDZElWaG1PUWVTaE0yOVhRNTl5dWRiRmxsdG51NU8taTRlcURQS3FjbS03N3o5SDFn?oc=5",
+    "fecha": "2026-12-09T08:00:00+00:00",
+    "medio": "Net Influencer"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Ad Startup Bigged",
+  "etapa": "seed",
+  "monto_usd": 1000000.0,
+  "tecnologia": true,
+  "resumen": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch Net Influencer",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-09T08:00:00+00:00",
+  "ultima_senal": "2026-12-09T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:francesymago": {
+  "key": "n:francesymago",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "France's Ymago raises €540,000 to grow tanning-free leather from fungus",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDVZRE9hYmdVWEZualdwWkltMDgwWEFjenJWVjNBTW9jclBmM1FYTVM1ZFlSUVN3OFlzNU01RGRpSjFFM0hBQTllOHhPX2FVQ2hkLU11SjBSNHY4NExBcWtrVVZVeWFIRTNrSi1WV2xyUmhuYWpLWlRtaHdWSVFhSVU3a0ZxamdUb3JwVW5zdlFlT19IakRSWTZ4RzQ2T3p4MzVwRXJDVQ?oc=5",
+    "fecha": "2026-12-18T05:19:56+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "France's Ymago",
+  "etapa": "desconocida",
+  "resumen": "France's Ymago raises €540,000 to grow tanning-free leather from fungus Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-18T05:19:56+00:00",
+  "ultima_senal": "2026-12-18T05:19:56+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:sliprobotics": {
+  "key": "n:sliprobotics",
+  "primera_vista": "2026-12-20T17:21:32+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
+    "fecha": "2026-12-11T10:17:10+00:00",
+    "medio": "AI Insider"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Slip Robotics",
+  "etapa": "serie-b+",
+  "monto_usd": 60000000.0,
+  "tecnologia": true,
+  "resumen": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation AI Insider",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-11T10:17:10+00:00",
+  "ultima_senal": "2026-12-11T10:17:10+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  }
 }

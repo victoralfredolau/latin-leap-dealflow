@@ -1385,65 +1385,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:batera",
-   "empresa": "Batera",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1100000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Batera raises $1.1M seed to scale AI-run battery storage in Chile Dealroom",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 88,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-05T20:29:11+00:00",
-   "fecha_evidencia": "2026-12-04T17:45:13+00:00",
-   "ultima_senal": "2026-12-06T16:16:14+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Batera raises $1.1M seed to scale AI-run battery storage in Chile",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5",
-     "fecha": "2026-12-05T17:55:55+00:00",
-     "medio": "Dealroom"
-    },
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Batera raises $1.1M to reduce electricity costs for businesses",
-     "url": "https://latamlist.com/batera-raises-1-1m-to-reduce-electricity-costs-for-businesses/",
-     "fecha": "2026-12-04T17:45:13+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Batera Raises $1.1M Seed to Scale AI-Run Battery Storage in Chile",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50djZRYW9vbnpvTEUzVmtvWGp1MWYwNkVFTDBQUFU2OXcwUnY0VndEUC1WZXdYOGx6Z3l1VFBTR2hueDJNa2pURnZYVGEtMzVLMWF6VUcwOC1RaWow0gFcQVVfeXFMTnR2NlFhb29uem9MRTNWa29YanUxZjA2RUVMMFBQVTY5dzBSdjRWd0RQLVZld1g4bHpneXVUUFNHaG54Mk1ralRGdlhUYS0zNUsxYXpVRzA4LVFpajA?oc=5",
-     "fecha": "2026-12-06T16:16:14+00:00",
-     "medio": "Ventureburn"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:fonder",
    "empresa": "Fonder",
    "sitio_web": null,
@@ -1506,73 +1447,6 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjB3LVlHaVRNRlM5eVpubmIwNHRyMTBhSDFFMUdSc1lYV2ZIamxHVlpSNmNLVjlkbGc3c3RqV0JnakRhNXFZS0xlRnA1U0gtME9KbHJSRWpyWWxZd09FVTlyaTJGWE9OMlE5ZERpM3Q5Tml2Skw4NlJMZGRtdFdHbERrdWhYTml6dEUtWWp4ZVc?oc=5",
      "fecha": "2026-12-18T17:30:36+00:00",
      "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:motai",
-   "empresa": "Motai",
-   "sitio_web": null,
-   "pais": "Colombia",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 110000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 88,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-   "ultima_senal": "2026-12-19T02:12:16+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
-     "fecha": "2026-12-18T15:36:56+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
-     "fecha": "2026-12-19T02:12:16+00:00",
-     "medio": "contxto.com"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
-     "fecha": "2026-12-18T19:18:24+00:00",
-     "medio": "Mundo Ejecutivo"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
-     "fecha": "2026-12-18T19:24:51+00:00",
-     "medio": "LatamList"
     }
    ],
    "motor": "reglas"
@@ -1890,6 +1764,65 @@
      "url": "https://latamlist.com/chilean-startup-ainwater-raises-1-34m-to-expand-in-brazil/",
      "fecha": "2026-11-26T20:28:44+00:00",
      "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:batera",
+   "empresa": "Batera",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1100000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Batera raises $1.1M seed to scale AI-run battery storage in Chile Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 87,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 12.0,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-05T20:29:11+00:00",
+   "fecha_evidencia": "2026-12-04T17:45:13+00:00",
+   "ultima_senal": "2026-12-06T16:16:14+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Batera raises $1.1M seed to scale AI-run battery storage in Chile",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5",
+     "fecha": "2026-12-05T17:55:55+00:00",
+     "medio": "Dealroom"
+    },
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Batera raises $1.1M to reduce electricity costs for businesses",
+     "url": "https://latamlist.com/batera-raises-1-1m-to-reduce-electricity-costs-for-businesses/",
+     "fecha": "2026-12-04T17:45:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Batera Raises $1.1M Seed to Scale AI-Run Battery Storage in Chile",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50djZRYW9vbnpvTEUzVmtvWGp1MWYwNkVFTDBQUFU2OXcwUnY0VndEUC1WZXdYOGx6Z3l1VFBTR2hueDJNa2pURnZYVGEtMzVLMWF6VUcwOC1RaWow0gFcQVVfeXFMTnR2NlFhb29uem9MRTNWa29YanUxZjA2RUVMMFBQVTY5dzBSdjRWd0RQLVZld1g4bHpneXVUUFNHaG54Mk1ralRGdlhUYS0zNUsxYXpVRzA4LVFpajA?oc=5",
+     "fecha": "2026-12-06T16:16:14+00:00",
+     "medio": "Ventureburn"
     }
    ],
    "motor": "reglas"
@@ -8527,7 +8460,7 @@
    "conocido": false,
    "conocido_fuente": null,
    "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-10T12:55:43+00:00",
+   "fecha_evidencia": "2026-12-10T08:00:00+00:00",
    "ultima_senal": "2026-12-10T12:55:43+00:00",
    "senales": [
     {
@@ -8537,6 +8470,14 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkJ5dHQyZjNyeGV5dG1mWFNXVTdoZkdsZ3M0eXVNcVQ0WWV2NmxOd2hBa3ZLNUtiQ3g1N0p0bzN6TEVFeGNQSnhXSWlQUWtNSkt6aWxKbzN2V3J6a2ZScmZfRk1QNzVkRFJKMk1Mc1VwaFJoaS1EcjBscG96MVRUMnRJbWZKMmh3WkxrN2ozX2pZQ3hwS0E0SmZOUm9ZOGduYVU0dnRyY2xaaUJHSmpxamVxZ3d4cDFTY1lJblhoQQ?oc=5",
      "fecha": "2026-12-10T12:55:43+00:00",
      "medio": "AI Insider"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "LatentWorlds raises 31 million US dollars",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3RLQWE3WFhYNTU4REpST1VqS0ticFdDWUY1MElmd0NoUVpVUWRtb2NPcHRoUGQwU3Z0a2I3S1M5U2Q3YkkwWmxCTEZ5UjRsMzFjcHNIOXdWdjNVcl9OeVgxcEJvWExlS19xMWNnb01iZmpYSHRzanc4VlBRR1FTd2F0SVZKdVJhZ1B6ZDJZNA?oc=5",
+     "fecha": "2026-12-10T08:00:00+00:00",
+     "medio": "S-GE"
     }
    ],
    "motor": "reglas"
@@ -8932,6 +8873,49 @@
      "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/",
      "fecha": "2026-12-18T15:55:28+00:00",
      "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:adstartupbigged",
+   "empresa": "Ad Startup Bigged",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch Net Influencer",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-09T08:00:00+00:00",
+   "ultima_senal": "2026-12-09T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVlzUkdTNFJGWHNCdWdHQWszUFphbGNiSWxVQVBtanhxX0R0RWtYaDlnR3Zrc2lCVmtnZUVsRnJBZ0hEOHg2X3BDSGczSzk5dHNRNkkxemJOYXZmbHhLT1VTamRjU3YtR3QwRC1wd3BzM3lRUDFxcnlfanF6ajVDZElWaG1PUWVTaE0yOVhRNTl5dWRiRmxsdG51NU8taTRlcURQS3FjbS03N3o5SDFn?oc=5",
+     "fecha": "2026-12-09T08:00:00+00:00",
+     "medio": "Net Influencer"
     }
    ],
    "motor": "reglas"
@@ -11043,6 +11027,49 @@
    "motor": "reglas"
   },
   {
+   "key": "d:payku.com",
+   "empresa": "Payku Spa",
+   "sitio_web": "https://payku.com/",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Payku es una pasarela de pagos latinoamericana que permite a empresas y emprendedores recibir pagos online de forma segura y eficiente. Funciona como intermediario entre tu negocio y los distintos medios de pago.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 62,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-19T19:28:26+00:00",
+   "ultima_senal": "2026-12-19T19:28:26+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Payku Spa está contratando: Back-end Engineer Ledger & Payments",
+     "url": "https://www.getonbrd.com/jobs/backend-engineer-ledger-payments-payku-spa-santiago",
+     "fecha": "2026-12-19T19:28:26+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:graftonlatam.com",
    "empresa": "Grafton Latam",
    "sitio_web": "https://graftonlatam.com/",
@@ -12424,6 +12451,89 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "n:motai",
+   "empresa": "Motai",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 110000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
+   "ultima_senal": "2026-12-19T19:03:30+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+     "fecha": "2026-12-18T15:36:56+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
+     "fecha": "2026-12-19T02:12:16+00:00",
+     "medio": "contxto.com"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
+     "fecha": "2026-12-18T19:18:24+00:00",
+     "medio": "Mundo Ejecutivo"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+     "fecha": "2026-12-18T19:24:51+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Contxto",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
+     "fecha": "2026-12-18T19:01:32+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta US$110M para financiar motos de trabajo",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
+     "fecha": "2026-12-19T19:03:30+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "n:matria",
@@ -16699,6 +16809,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:francesymago",
+   "empresa": "France's Ymago",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "France's Ymago raises €540,000 to grow tanning-free leather from fungus Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-18T05:19:56+00:00",
+   "ultima_senal": "2026-12-18T05:19:56+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "France's Ymago raises €540,000 to grow tanning-free leather from fungus",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDVZRE9hYmdVWEZualdwWkltMDgwWEFjenJWVjNBTW9jclBmM1FYTVM1ZFlSUVN3OFlzNU01RGRpSjFFM0hBQTllOHhPX2FVQ2hkLU11SjBSNHY4NExBcWtrVVZVeWFIRTNrSi1WV2xyUmhuYWpLWlRtaHdWSVFhSVU3a0ZxamdUb3JwVW5zdlFlT19IakRSWTZ4RzQ2T3p4MzVwRXJDVQ?oc=5",
+     "fecha": "2026-12-18T05:19:56+00:00",
+     "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:electrogenos",
    "empresa": "Electrogenos",
    "sitio_web": null,
@@ -17167,6 +17320,135 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VSTFR3eW43ZGw3ZE50amlwMzFlcDFPMmZWTUJ1QjctWE9ZYmw5Tk9CNnJwSGgwS1dDOTR2WUNVdjBfVjk0bW9VbXN0dUNUZ1V3bzFwNkhSdjN4M0tNYkJ1RGFYVjNiWkxHQnR3bUYzRklITTQ1ZFZMdk1kWlh5cFhOWU9xNFhLZ1prd3VsQ0dabHVQSlRxUF9TcEJ5Zw?oc=5",
      "fecha": "2026-12-18T16:07:35+00:00",
      "medio": "Bharat Fast"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:j2ventures",
+   "empresa": "J2 Ventures",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 150000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications n24.com.tr",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-20T08:30:17+00:00",
+   "ultima_senal": "2026-12-20T08:30:17+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUJ1ZS1qLUV6VnhNaGlaQjNPMWJfN3NsUVlqRkJhR2ZDR3VHaXJqdDlRV0hCQ29xSHhiQXNCNUlFWTRodUQwN05LN2o5UHpETUh6bklBVXNSMFBIS05UN004ZVJjMWdJVWJNaDZLMURNOGx3QVp5bUZtaTBiOUJXeFczdEVaa3g0MFhicE80UDZrel9sdkc5TE1XZUg0TmlEUGQzQVh5YU52YjVPQnBXRHFUUTlGRk5HYUV0NWFR?oc=5",
+     "fecha": "2026-12-20T08:30:17+00:00",
+     "medio": "n24.com.tr"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:ukgreenhydrogenstartup",
+   "empresa": "UK green hydrogen start-up",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 7300000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "UK green hydrogen start-up raises $7.3m to scale up its low-cost electrolysers Hydrogen Insight",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-07T08:00:00+00:00",
+   "ultima_senal": "2026-12-07T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "UK green hydrogen start-up raises $7.3m to scale up its low-cost electrolysers",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUw3ZXVwLVNYN240OTVtX24xbE0wY2ZCS1NDaHJnUUxSaTNpdnFiWFJVbnFSbVFaY0NSa1hJZFlKSXhCRUZHcjI3N1BxUjNub2s2M3lSTm5XUUdzRkdBLXJobVQzUjFTVzZmOFJKdl9FUU1iOExxaXF3allwWTVPdC1JRU1wMWpHa0dSSEI1WnJYcEVQbkZ1RWhjcVlxcjlvOVF2MWxfRmhSQWVoWnBwNVUxOXhnRHJOQWJzOVJyVUlQNEFHU1RJNkN6RVhqbm93?oc=5",
+     "fecha": "2026-12-07T08:00:00+00:00",
+     "medio": "Hydrogen Insight"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:sliprobotics",
+   "empresa": "Slip Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 60000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-11T10:17:10+00:00",
+   "ultima_senal": "2026-12-11T10:17:10+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
+     "fecha": "2026-12-11T10:17:10+00:00",
+     "medio": "AI Insider"
     }
    ],
    "motor": "reglas"
@@ -19855,15 +20137,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-19T17:03:42+00:00",
+  "actualizado": "2026-12-20T17:21:32+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 105,
-  "prioridad_a_30d": 13,
-  "incremento_vs_baseline": 1.75,
-  "cumplimiento_meta": 17.5,
-  "total_deals": 415,
-  "total_calificados": 245,
+  "calificados_30d": 103,
+  "prioridad_a_30d": 11,
+  "incremento_vs_baseline": 1.717,
+  "cumplimiento_meta": 17.17,
+  "total_deals": 421,
+  "total_calificados": 246,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-09-14": 1,
@@ -19876,24 +20158,24 @@
    "2026-11-16": 20,
    "2026-11-23": 32,
    "2026-11-30": 22,
-   "2026-12-07": 24,
+   "2026-12-07": 25,
    "2026-12-14": 24
   },
   "por_fuente": {
    "Google News": 131,
-   "Get on Board": 96,
-   "LatamList": 21,
+   "Get on Board": 97,
+   "LatamList": 20,
    "Startups Latam": 13,
    "Y Combinator": 6,
    "Contxto": 2,
    "Techla Media": 1
   },
   "por_pais": {
-   "Chile": 98,
-   "?": 79,
+   "Chile": 99,
+   "?": 80,
    "México": 19,
    "Argentina": 17,
-   "Colombia": 15,
+   "Colombia": 14,
    "Uruguay": 4,
    "Perú": 4,
    "Venezuela": 3,
@@ -19904,84 +20186,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-19T13:27:56+00:00",
-    "fin": "2026-11-19T13:29:41+00:00",
-    "senales_crudas": 252,
-    "descartadas_prefiltro": 92,
-    "procesadas": 29,
-    "deals_nuevos": 5,
-    "calificados_nuevos": 3,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 15,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 163,
-      "error": "1 consultas fallaron"
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 3,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 42,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-20T13:23:49+00:00",
     "fin": "2026-11-20T13:25:02+00:00",
@@ -22240,6 +22444,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 49,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-20T17:20:19+00:00",
+    "fin": "2026-12-20T17:21:32+00:00",
+    "senales_crudas": 339,
+    "descartadas_prefiltro": 134,
+    "procesadas": 14,
+    "deals_nuevos": 6,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 15,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 237,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 50,
       "error": null
      }
     ]

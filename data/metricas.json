@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-19T17:03:42+00:00",
+ "actualizado": "2026-12-20T17:21:32+00:00",
  "baseline_mes": 60,
  "meta_incremental_mes": 6,
- "calificados_30d": 105,
- "prioridad_a_30d": 13,
- "incremento_vs_baseline": 1.75,
- "cumplimiento_meta": 17.5,
- "total_deals": 415,
- "total_calificados": 245,
+ "calificados_30d": 103,
+ "prioridad_a_30d": 11,
+ "incremento_vs_baseline": 1.717,
+ "cumplimiento_meta": 17.17,
+ "total_deals": 421,
+ "total_calificados": 246,
  "conocidos_detectados": 2,
  "por_semana": {
   "2026-09-14": 1,
@@ -20,24 +20,24 @@
   "2026-11-16": 20,
   "2026-11-23": 32,
   "2026-11-30": 22,
-  "2026-12-07": 24,
+  "2026-12-07": 25,
   "2026-12-14": 24
  },
  "por_fuente": {
   "Google News": 131,
-  "Get on Board": 96,
-  "LatamList": 21,
+  "Get on Board": 97,
+  "LatamList": 20,
   "Startups Latam": 13,
   "Y Combinator": 6,
   "Contxto": 2,
   "Techla Media": 1
  },
  "por_pais": {
-  "Chile": 98,
-  "?": 79,
+  "Chile": 99,
+  "?": 80,
   "México": 19,
   "Argentina": 17,
-  "Colombia": 15,
+  "Colombia": 14,
   "Uruguay": 4,
   "Perú": 4,
   "Venezuela": 3,
@@ -48,84 +48,6 @@
   "Ecuador": 1
  },
  "corridas": [
-  {
-   "inicio": "2026-11-19T13:27:56+00:00",
-   "fin": "2026-11-19T13:29:41+00:00",
-   "senales_crudas": 252,
-   "descartadas_prefiltro": 92,
-   "procesadas": 29,
-   "deals_nuevos": 5,
-   "calificados_nuevos": 3,
-   "motor": "llm",
-   "fuentes": [
-    {
-     "fuente": "LatamList",
-     "ok": true,
-     "senales": 10,
-     "error": null
-    },
-    {
-     "fuente": "Contxto",
-     "ok": true,
-     "senales": 15,
-     "error": null
-    },
-    {
-     "fuente": "Startupeable",
-     "ok": false,
-     "senales": 0,
-     "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-    },
-    {
-     "fuente": "TechCrunch LatAm",
-     "ok": true,
-     "senales": 0,
-     "error": null
-    },
-    {
-     "fuente": "Pulso Social",
-     "ok": false,
-     "senales": 0,
-     "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-    },
-    {
-     "fuente": "Startups Latam",
-     "ok": true,
-     "senales": 10,
-     "error": null
-    },
-    {
-     "fuente": "Techla Media",
-     "ok": true,
-     "senales": 5,
-     "error": null
-    },
-    {
-     "fuente": "Google News",
-     "ok": true,
-     "senales": 163,
-     "error": "1 consultas fallaron"
-    },
-    {
-     "fuente": "Y Combinator",
-     "ok": true,
-     "senales": 4,
-     "error": null
-    },
-    {
-     "fuente": "Hacker News",
-     "ok": true,
-     "senales": 3,
-     "error": null
-    },
-    {
-     "fuente": "Get on Board",
-     "ok": true,
-     "senales": 42,
-     "error": null
-    }
-   ]
-  },
   {
    "inicio": "2026-11-20T13:23:49+00:00",
    "fin": "2026-11-20T13:25:02+00:00",
@@ -2384,6 +2306,84 @@
      "fuente": "Get on Board",
      "ok": true,
      "senales": 49,
+     "error": null
+    }
+   ]
+  },
+  {
+   "inicio": "2026-12-20T17:20:19+00:00",
+   "fin": "2026-12-20T17:21:32+00:00",
+   "senales_crudas": 339,
+   "descartadas_prefiltro": 134,
+   "procesadas": 14,
+   "deals_nuevos": 6,
+   "calificados_nuevos": 2,
+   "motor": "llm",
+   "fuentes": [
+    {
+     "fuente": "LatamList",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Contxto",
+     "ok": true,
+     "senales": 15,
+     "error": null
+    },
+    {
+     "fuente": "Startupeable",
+     "ok": false,
+     "senales": 0,
+     "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+    },
+    {
+     "fuente": "TechCrunch LatAm",
+     "ok": true,
+     "senales": 0,
+     "error": null
+    },
+    {
+     "fuente": "Pulso Social",
+     "ok": false,
+     "senales": 0,
+     "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+    },
+    {
+     "fuente": "Startups Latam",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Techla Media",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Google News",
+     "ok": true,
+     "senales": 237,
+     "error": null
+    },
+    {
+     "fuente": "Y Combinator",
+     "ok": true,
+     "senales": 2,
+     "error": null
+    },
+    {
+     "fuente": "Hacker News",
+     "ok": true,
+     "senales": 5,
+     "error": null
+    },
+    {
+     "fuente": "Get on Board",
+     "ok": true,
+     "senales": 50,
      "error": null
     }
    ]
