@@ -885,12 +885,12 @@
   "ultima_senal": "2026-12-07T20:20:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 85,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -1146,6 +1146,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-a-devops-postgresql-y-monitoreo-lisit-santiago",
     "fecha": "2026-12-10T21:01:38+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Lisit está contratando: Analista TI – Desarrollo Web, Ingeniero/a de Datos Cloud, Especialista Power Platform, Ingeniero/a DevOps (PostgreSQL y Monitoreo), Ingeniero de Infraestructura",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-de-infraestructura-windows-lisit-santiago",
+    "fecha": "2026-12-21T20:36:08+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1160,7 +1168,7 @@
   "resumen": "Creamos, desarrollamos e implementamos servicios de software capaces de proporcionar herramientas de automatización y optimización requeridos manteniendo constante el foco de innovación y pasión por los desafíos.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-20T19:46:35+00:00",
-  "ultima_senal": "2026-12-10T21:01:38+00:00",
+  "ultima_senal": "2026-12-21T20:36:08+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -2301,12 +2309,12 @@
   "ultima_senal": "2026-12-07T20:35:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7202,12 +7210,12 @@
   "ultima_senal": "2026-12-07T17:33:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 73,
+  "score": 72,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 12.0
   },
   "prioridad": "B",
@@ -7266,12 +7274,12 @@
   "ultima_senal": "2026-12-07T14:42:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -11309,15 +11317,15 @@
   "ultima_senal": "2026-12-07T11:32:56+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:humyn": {
@@ -11905,12 +11913,12 @@
   "ultima_senal": "2026-12-07T18:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12030,12 +12038,12 @@
   "ultima_senal": "2026-12-07T16:59:59+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 88,
+  "score": 87,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -12631,6 +12639,14 @@
     "titulo": "ARKHO está contratando: Cloud Technical Lead, Data Engineer, QA Automation Engineer",
     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
     "fecha": "2026-12-11T17:29:24+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ARKHO está contratando: Cloud Technical Lead",
+    "url": "https://www.getonbrd.com/jobs/technical-lead-cloud-arkho-santiago",
+    "fecha": "2026-12-10T22:19:25+00:00",
     "medio": null
    }
   ],
@@ -14029,12 +14045,12 @@
   "ultima_senal": "2026-12-07T13:31:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 71,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14430,12 +14446,12 @@
   "ultima_senal": "2026-12-07T13:52:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14722,12 +14738,12 @@
   "ultima_senal": "2026-12-07T20:54:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14758,12 +14774,12 @@
   "ultima_senal": "2026-12-07T14:11:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14795,12 +14811,12 @@
   "ultima_senal": "2026-12-07T07:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 61,
+  "score": 60,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14915,12 +14931,12 @@
   "ultima_senal": "2026-12-07T16:22:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14959,12 +14975,12 @@
   "ultima_senal": "2026-12-07T08:06:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -14997,12 +15013,12 @@
   "ultima_senal": "2026-12-07T14:55:22+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15035,12 +15051,12 @@
   "ultima_senal": "2026-12-07T07:43:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15080,12 +15096,12 @@
   "ultima_senal": "2026-12-07T11:27:05+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15154,12 +15170,12 @@
   "ultima_senal": "2026-12-07T14:57:37+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15227,12 +15243,12 @@
   "ultima_senal": "2026-12-07T12:25:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15341,15 +15357,15 @@
   "ultima_senal": "2026-12-07T09:41:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:proto": {
@@ -15451,12 +15467,12 @@
   "ultima_senal": "2026-12-07T15:17:38+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -18147,12 +18163,12 @@
   "ultima_senal": "2026-12-07T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -18269,5 +18285,195 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "d:tybor.co": {
+  "key": "d:tybor.co",
+  "primera_vista": "2026-12-21T21:03:51+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Tybor está contratando: Ingeniero Desarrollo Videojuego Móvil iOS",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-desarrollo-videojuego-movil-ios-tybor-remote",
+    "fecha": "2026-12-20T23:04:27+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Tybor",
+  "sitio_web": "http://tybor.co",
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "Tybor es un grupo empresarial en formación, concebido para impulsar, desarrollar y materializar proyectos innovadores con potencial de generar un impacto significativo a escala global.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-20T23:04:27+00:00",
+  "ultima_senal": "2026-12-20T23:04:27+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:kinzbio": {
+  "key": "n:kinzbio",
+  "primera_vista": "2026-12-21T21:03:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "La startup Kinzbio cierra una ronda de inversión de US$ 3 millones en Uruguay y abre otra de US$ 30 millones en Europa para 2027: su estrategia para llegar a más pacientes con su alternativa a los antibióticos",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdGF3a0tsVEduUURRR3R0Rm9scEJmNG5XVFBHdjRVMXhyeWFzMFVIQTJJdTRCUWFId3JaSmdPQUtJdEs1bWUwQzVNekNFS2tGcFh6Y1QxSEZvSkp0Sk0ySWdBQUVoVjV2b21ERUdzT3BjdnR5S2ZGWDdlTVg2ZTM1OFMtVFNyTE1JcmJzNVlvT01Ic01TakQwVXFRUFpRdHI2ekhtb2lrWTJkZnd4Zl9OdWUwU2U0QlRQa3hMZ1g5OHlNbkx1ZTk5cHZPSmpYS3FGbzNIdzJxZm1BYkw3U2lrU1J4YzZvQ1RlQXhXVHQwaFh4dy0xbGhUc0lIeGVsbVZ4MTVuWmxvZno0MUpkc2F4SzMyQTdaTUtGMm0xQi1tZVRYckFmSGhGVFM0OGw3SnZBc2hDRnB6bDBjTlhodkJrWDU4VkFWVm9LRTBwY0xKa9IB1AJBVV95cUxPUGwwNlloR2JWSFVBZzNaUGw1ZW0wZDdKTUdZbzNldW1oR19ydWtickZid3Y0SXdsZnpENFdyREtnU3lUR1dLQXlVQVJnekVSRVpzNnFWNml3YjhmLWdKaUg1N2p4YWxyc1hJNVBwMTE2bHpEd3pwUkd0c29zY00yYXdaMDY1ejBjNDdmckNhdUNrMFJFci1zOGllSTRWd2tRcUF4bFFCOG1CNTZHSVVzX2lFbGJXQnJiTFZ2YkhtY1BxcjBqSk1hTWxleFlMcm5nMGY0LS1HWm5mTWFkVkpkd1RPbEhIbU44NnFxd2pSREI1TEMtYmd6R0habm5pYk50YU16cVAtVVJQbE83X2pteHBQRXdWNlhnZENfZjFiMmpfYUpsTzNGSVBBUXpTNGRCdlB4ekI0MmVnSHlBbzVJWHFtNUNqM05CNjBpY1Z5Xzg3VTZz?oc=5",
+    "fecha": "2026-12-21T08:00:00+00:00",
+    "medio": "El Observador"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kinzbio",
+  "pais": "Uruguay",
+  "etapa": "seed",
+  "monto_usd": 3000000.0,
+  "resumen": "La startup Kinzbio cierra una ronda de inversión de US$ 3 millones en Uruguay y abre otra de US$ 30 millones en Europa para 2027: su estrategia para llegar a más pacientes con su alternativa a los antibióticos El Observador",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T08:00:00+00:00",
+  "ultima_senal": "2026-12-21T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 78,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:desertant": {
+  "key": "n:desertant",
+  "primera_vista": "2026-12-21T21:03:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Desert Ant Labs levanta US$23M para IA local en móviles",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzdnSkk2VS1ZYjVtZFhRb2JkcTlyZjlJQWxXcEVRSU9YR0RyaDc4MWZRYUtsTlU3UnFSYzJsTXpSRlYtS0IxUXZrYnVTRHZkWVZyY0hJS3hJV2lwTkJWMUNZeVhaUERzdXlxODNUNWhkbXhsNXBCcktFaGxoS1VmVTlBN2JCNGVvYXNINWZR?oc=5",
+    "fecha": "2026-12-21T09:27:29+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Desert Ant Labs",
+  "etapa": "serie-b+",
+  "monto_usd": 23000000.0,
+  "tecnologia": true,
+  "resumen": "Desert Ant Labs levanta US$23M para IA local en móviles El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T09:27:29+00:00",
+  "ultima_senal": "2026-12-21T09:27:29+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:colombiasmotai": {
+  "key": "n:colombiasmotai",
+  "primera_vista": "2026-12-21T21:03:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Colombia's Motai raises $110M seed round for motorcycle finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGFQWlg4N3NzMnhfa0lTR2lpX20tb0F0RVIwVmVuQUdGLVVKbTJGUXNqbVlGRXdJN2ZoNFBBa1AxX2RtWms2Z2stYmR2eWtOR1hiNFJrRnowNlVtUzVCamFta2p3QXdXZjFqX0FYS205SUtqdWVqTV9oM2swVUZNdTE5SVlqejZyWklxNjhGMGNwNTRiV0ltZ1dTWVM?oc=5",
+    "fecha": "2026-12-21T14:25:47+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Colombia's Motai",
+  "pais": "Colombia",
+  "etapa": "seed",
+  "monto_usd": 110000000.0,
+  "resumen": "Colombia's Motai raises $110M seed round for motorcycle finance Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T14:25:47+00:00",
+  "ultima_senal": "2026-12-21T14:25:47+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 78,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:databricks": {
+  "key": "n:databricks",
+  "primera_vista": "2026-12-21T21:03:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Databricks levanta US$4.000M y vale US$236.000M",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEE4elFObTU4dTdaeUVDbFFyRVR4aUs0U2xQeTluUW9ySjFjMTV4bDY0Q2NFZFc2QzJqRTUxX1NvV3ZSRXNidkdzR3ZpLXdDbDNFXzRCQzNUTHpaa25qZTJnNWtFc25ZbDdHdHloRDdMWHlmenl1NWFKR1MzSm5wWm1B?oc=5",
+    "fecha": "2026-12-21T09:18:26+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Databricks",
+  "etapa": "serie-a",
+  "monto_usd": 4000000.0,
+  "tecnologia": true,
+  "resumen": "Databricks levanta US$4.000M y vale US$236.000M El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T09:18:26+00:00",
+  "ultima_senal": "2026-12-21T09:18:26+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
  }
 }
