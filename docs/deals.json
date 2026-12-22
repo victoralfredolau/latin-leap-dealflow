@@ -1385,6 +1385,97 @@
    "motor": "reglas"
   },
   {
+   "key": "n:motai",
+   "empresa": "Motai",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 110000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 88,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
+   "ultima_senal": "2026-12-22T00:40:19+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+     "fecha": "2026-12-18T15:36:56+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
+     "fecha": "2026-12-19T02:12:16+00:00",
+     "medio": "contxto.com"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
+     "fecha": "2026-12-18T19:18:24+00:00",
+     "medio": "Mundo Ejecutivo"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+     "fecha": "2026-12-18T19:24:51+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Contxto",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
+     "fecha": "2026-12-18T19:01:32+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta US$110M para financiar motos de trabajo",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
+     "fecha": "2026-12-19T19:03:30+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110m in seed round",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHhmUGZZSi1hN3ctRVNGRWJGN0xORkRiTnZXODJCYWl1anllMmt5RHBvaS1fcHlrcXkyLWhENlY3RzNjWUdCVDktYmZXVlZCV3RxZk5fczRMb29YQUM0eTFMWWo1bVhlaE1ydkdfNDZtb29zWnRHNVRmZk1NeU1lSkJiRWJ5Sjg?oc=5",
+     "fecha": "2026-12-22T00:40:19+00:00",
+     "medio": "LatinFinance"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:pokerclubhub.com",
    "empresa": "PokerClubHub",
    "sitio_web": "https://www.pokerclubhub.com",
@@ -3626,6 +3717,14 @@
      "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-factor-it-remote",
      "fecha": "2026-12-11T22:52:27+00:00",
      "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Arquitecto/a de Integraciones – GCP",
+     "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago",
+     "fecha": "2026-12-10T15:38:43+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -3925,6 +4024,73 @@
      "titulo": "ITSMART está contratando: Desarrollador/a Mobile Senior",
      "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-itsmart-santiago",
      "fecha": "2026-12-09T18:17:02+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:bicevida.cl",
+   "empresa": "BICE VIDA",
+   "sitio_web": "http://www.bicevida.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
+   "ultima_senal": "2026-12-21T23:02:20+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Developer Java, Developer Front-end, Ingeniero de Datos Middle, Ingeniero de Datos Senior",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-de-datos-senior-bice-vida-santiago-cde7",
+     "fecha": "2026-10-15T21:07:12+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Developer Full-Stack, Ingeniero de Datos Middle, Ingeniero de Datos Senior, Product Designer",
+     "url": "https://www.getonbrd.com/jobs/product-designer-bice-vida-santiago-137c",
+     "fecha": "2026-11-03T19:13:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Analista Senior de Riesgos Técnicos, Product Designer Beliv",
+     "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
+     "fecha": "2026-11-17T15:54:57+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "BICE VIDA está contratando: Administrador de Sistemas",
+     "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+     "fecha": "2026-12-21T23:02:20+00:00",
      "medio": null
     }
    ],
@@ -6456,65 +6622,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:bicevida.cl",
-   "empresa": "BICE VIDA",
-   "sitio_web": "http://www.bicevida.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
-   "ultima_senal": "2026-11-17T15:54:57+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Developer Java, Developer Front-end, Ingeniero de Datos Middle, Ingeniero de Datos Senior",
-     "url": "https://www.getonbrd.com/jobs/ingeniero-de-datos-senior-bice-vida-santiago-cde7",
-     "fecha": "2026-10-15T21:07:12+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Developer Full-Stack, Ingeniero de Datos Middle, Ingeniero de Datos Senior, Product Designer",
-     "url": "https://www.getonbrd.com/jobs/product-designer-bice-vida-santiago-137c",
-     "fecha": "2026-11-03T19:13:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "BICE VIDA está contratando: Analista Senior de Riesgos Técnicos, Product Designer Beliv",
-     "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
-     "fecha": "2026-11-17T15:54:57+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:codeable.la",
    "empresa": "Codeable",
    "sitio_web": "https://www.codeable.la/",
@@ -8311,57 +8418,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:stablecoininfrastructurestartupozav",
-   "empresa": "Stablecoin infrastructure startup OZAV",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": 18000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups CryptoRank",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T01:59:33+00:00",
-   "fecha_evidencia": "2026-12-04T08:00:00+00:00",
-   "ultima_senal": "2026-12-08T10:59:09+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5id3dRcU1FRmd0bXlDOVRRd01rNUpNVjdDdmJkUThNcjFrZFhBOFdFZnYtZUxneGdVSHVYUkVYYy1jbmtKallSd1NzTWJkZzA1VzhXYVRGaU11NVpCUlUxNEFzQVY1YmtQOFVYVUpn?oc=5",
-     "fecha": "2026-12-04T08:00:00+00:00",
-     "medio": "CryptoRank"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMjNudTljZ0dWaHBIc0dCcU1KU0Z4bGxKWV9mNW9NbkFoa0hkYzBSOWhmc1hRZmJpZzl6ZHVXTmpuQVJGUks1enN5TzJVcTZtbjVrVHctcHM?oc=5",
-     "fecha": "2026-12-08T10:59:09+00:00",
-     "medio": "Cryptonews.net"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:concept",
    "empresa": "Concept",
    "sitio_web": null,
@@ -8400,49 +8456,6 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmI0STNSMWxnUklpMGFaVFNlQ1NnRlF0WDNjQlE4VmRtaTlQRmtvMmlEZEVic3lpRWx6X2ZxeXBxU0ZMX29VMUxZdkJIMjZRNFJiTWtweE85dTNDMnBGMnRvbzJzS21YMVFwa3dfcGF1WGpuWnFHeVFKVm9zVTNISUJidUtYdWs3ZDZxUzM4MEZPYnFUWVNGS2tNdmRlN2dhQ2oyVmYtVHdHVEgzeUtR?oc=5",
      "fecha": "2026-12-08T20:40:42+00:00",
      "medio": "Traders Union"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:brainhealthbiotech",
-   "empresa": "Brain health biotech",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": 1300000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Brain health biotech raises $1.3 million pre-seed Startup Daily",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T23:32:54+00:00",
-   "fecha_evidencia": "2026-12-08T02:06:23+00:00",
-   "ultima_senal": "2026-12-08T02:06:23+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Brain health biotech raises $1.3 million pre-seed",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWhhMDgxNUl1TFY5S0R1TGR0R05wZUMtSUM3NkxqMkw0WGozUGFiQlpSSmk5LUR3ZUtxQlN4Q3pWVmxjZ2dGZWFYbE9qZDdsV3pPemdwVlF4R1pEZFN2UmdRS1NlRjl1TFMzTlkwY05ob0FYczU5YkZaQ2ptZ1FhQnpmdjl1bmgyNlBTMGFSZ2xLU3A5cW9B?oc=5",
-     "fecha": "2026-12-08T02:06:23+00:00",
-     "medio": "Startup Daily"
     }
    ],
    "motor": "reglas"
@@ -8579,49 +8592,6 @@
      "titulo": "Nairobi Insurtech Agrails Raises $3.2 Million Seed to Build Embedded Climate Insurance",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3psYW9qTHQ0RW9nY2dJSWlxVjBIS25FdkxoWXl4Rnh4SFVlYTZvd1YwS1N3cWN4S2s4ZU4tNVkxdmVteXg2MVFmTm5hb19KcXBmUnNQNE50dDE0X0hlOFliR0pfZm9qU3Y1RUxmdU16YU1seHROSGV3Zl80OVJFaFBPZEYzQ3hrYUpiMg?oc=5",
      "fecha": "2026-12-10T05:24:00+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:zeafarer",
-   "empresa": "ZeaFarer",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": 2000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-14T03:48:34+00:00",
-   "fecha_evidencia": "2026-12-08T11:30:00+00:00",
-   "ultima_senal": "2026-12-08T11:30:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3dwQ2FhS0QxTV9zbWM0SkFucklIRDgyMjVISnVNT3d3TDBKOGVWM2pTbFZQRENyUXpuT2ZlLXRRUVV1bmVfbWVUOFBIcFFfcFduVXRnaHVocy1aWU0wMmI0NmtEX3NCRXBpZjctTjJOZFk0N3NYZEttY1VmY1N5X0dMN3hkZjdyX0FB?oc=5",
-     "fecha": "2026-12-08T11:30:00+00:00",
      "medio": "Wisevoter"
     }
    ],
@@ -10382,6 +10352,57 @@
    "motor": "reglas"
   },
   {
+   "key": "n:stablecoininfrastructurestartupozav",
+   "empresa": "Stablecoin infrastructure startup OZAV",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 18000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups CryptoRank",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T01:59:33+00:00",
+   "fecha_evidencia": "2026-12-04T08:00:00+00:00",
+   "ultima_senal": "2026-12-08T10:59:09+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5id3dRcU1FRmd0bXlDOVRRd01rNUpNVjdDdmJkUThNcjFrZFhBOFdFZnYtZUxneGdVSHVYUkVYYy1jbmtKallSd1NzTWJkZzA1VzhXYVRGaU11NVpCUlUxNEFzQVY1YmtQOFVYVUpn?oc=5",
+     "fecha": "2026-12-04T08:00:00+00:00",
+     "medio": "CryptoRank"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Startups",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMjNudTljZ0dWaHBIc0dCcU1KU0Z4bGxKWV9mNW9NbkFoa0hkYzBSOWhmc1hRZmJpZzl6ZHVXTmpuQVJGUks1enN5TzJVcTZtbjVrVHctcHM?oc=5",
+     "fecha": "2026-12-08T10:59:09+00:00",
+     "medio": "Cryptonews.net"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:cognition",
    "empresa": "Cognition",
    "sitio_web": null,
@@ -10420,6 +10441,92 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGJzRVJvZUJtOHBsZzFCMHM0aExTZ3FNdW9BeFlhZ0VHekhwcGM4NGx0NVZqS1IyaUdLTVo1NzZMLUVVSmMyT3BMZWNfbkZiaXk4aDc3RzVrQV9wTTBkU0thT2FXOHdDSDQ3YUhvRGdOc2NaX2N4WTZQcnRKQll5bFAtWGp5LVpPakRhcFpWWDR5dGl0ZzBqeG1NZFJsVnZnNURncDlzWmxKdGRsR2cydmYtb2RaaEZ6Mjkw?oc=5",
      "fecha": "2026-12-07T07:43:40+00:00",
      "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:brainhealthbiotech",
+   "empresa": "Brain health biotech",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 1300000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Brain health biotech raises $1.3 million pre-seed Startup Daily",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T23:32:54+00:00",
+   "fecha_evidencia": "2026-12-08T02:06:23+00:00",
+   "ultima_senal": "2026-12-08T02:06:23+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Brain health biotech raises $1.3 million pre-seed",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWhhMDgxNUl1TFY5S0R1TGR0R05wZUMtSUM3NkxqMkw0WGozUGFiQlpSSmk5LUR3ZUtxQlN4Q3pWVmxjZ2dGZWFYbE9qZDdsV3pPemdwVlF4R1pEZFN2UmdRS1NlRjl1TFMzTlkwY05ob0FYczU5YkZaQ2ptZ1FhQnpmdjl1bmgyNlBTMGFSZ2xLU3A5cW9B?oc=5",
+     "fecha": "2026-12-08T02:06:23+00:00",
+     "medio": "Startup Daily"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:zeafarer",
+   "empresa": "ZeaFarer",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 2000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-14T03:48:34+00:00",
+   "fecha_evidencia": "2026-12-08T11:30:00+00:00",
+   "ultima_senal": "2026-12-08T11:30:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "ZeaFarer Raises $2M Pre-Seed to Expand Yacht Tech",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3dwQ2FhS0QxTV9zbWM0SkFucklIRDgyMjVISnVNT3d3TDBKOGVWM2pTbFZQRENyUXpuT2ZlLXRRUVV1bmVfbWVUOFBIcFFfcFduVXRnaHVocy1aWU0wMmI0NmtEX3NCRXBpZjctTjJOZFk0N3NYZEttY1VmY1N5X0dMN3hkZjdyX0FB?oc=5",
+     "fecha": "2026-12-08T11:30:00+00:00",
+     "medio": "Wisevoter"
     }
    ],
    "motor": "reglas"
@@ -10549,6 +10656,49 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWhkcEhZUHZBaUxCZmstNkNBa0Z5YVNkcE5mZ1NKcGZGQm5LMFRjdWJfNEdRMlRyMFhwR2lJRld2X1BYUUpZNHdGQWZyaXdUUzlRRDVOY29DRVY3RXVGSEhmU2dSQlE0N2pBblR2WENpTG9UdFBnRjhFWW5zZXFzZ1NzMkJ1d0J6dXRyR1plVDNSMTVycU1EZWUxN3MzUGlHMnRIVmxKT21WQ3p5ajE2UQ?oc=5",
      "fecha": "2026-12-15T02:54:00+00:00",
      "medio": "Superpower Daily"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:petrichor",
+   "empresa": "Petrichor",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round EU-Startups",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-22T19:19:51+00:00",
+   "fecha_evidencia": "2026-12-22T15:39:21+00:00",
+   "ultima_senal": "2026-12-22T15:39:21+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
+     "fecha": "2026-12-22T15:39:21+00:00",
+     "medio": "EU-Startups"
     }
    ],
    "motor": "reglas"
@@ -11747,92 +11897,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:beaconphotonics",
-   "empresa": "Beacon Photonics",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 20000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Beacon Photonics Raises $20M in Seed Funding Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T23:32:54+00:00",
-   "fecha_evidencia": "2026-12-08T13:20:00+00:00",
-   "ultima_senal": "2026-12-08T13:20:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Beacon Photonics Raises $20M in Seed Funding",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3QwV0FmdXdVc1lxbWloaXB1X2xYT1F0dDl4ZWZPWHhjWmVZUU5ValVrWTBrZWFvWmRVeDg4ZVd5Xzdjek5UNzNmQk1jQ0hsVmstdmJTMDhRZThJSkJRaTZYcjBvc1pTdlRfMXRqaEFjLU1sM0hpcmM4Ym9vMHpBUUpNSQ?oc=5",
-     "fecha": "2026-12-08T13:20:00+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:irishstartupgemell",
-   "empresa": "Irish startup Gemell",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1400000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Irish startup Gemell raises $1.4m to digitise global textile production Just Style",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-10T03:01:51+00:00",
-   "fecha_evidencia": "2026-12-08T10:39:26+00:00",
-   "ultima_senal": "2026-12-08T10:39:26+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Irish startup Gemell raises $1.4m to digitise global textile production",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaWRFR1VwSk9iVW9ldXItRlNIaE52OHZNTkY2cUFsNjRRa0JkcU1UbUhTWmRMOXFEWE9NeHR6c2w1dlQzUnNfcWRsSFhpVlBIemRBZ1FIZzJiWjJUdXlFdGw2NGkxcjlpSnBlXzg3eFNibG4y?oc=5",
-     "fecha": "2026-12-08T10:39:26+00:00",
-     "medio": "Just Style"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:perimetercompute",
    "empresa": "Perimeter Compute",
    "sitio_web": null,
@@ -12177,6 +12241,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:earendil",
+   "empresa": "Earendil",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 25000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Earendil raises $25 million in seed funding and launches Pi Roam Traders Union",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-22T19:19:51+00:00",
+   "fecha_evidencia": "2026-12-21T17:10:58+00:00",
+   "ultima_senal": "2026-12-21T17:10:58+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Earendil raises $25 million in seed funding and launches Pi Roam",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHhyVm9TMHNtMHVGbXd0SUR6a3hUbVpqLVpBeUlGNkhxcW5mY2t1RFdVSF94SDFxTGJQUVZKWDZkYndvWmZtaE1PQTZGQkhiSnVabFA3ZHZhMGItYjdPbU52U2Q4clhHUGtjakF0MFYxZ3RzQmIwRWFuaVN5QkFJYnVIMnZvam9jdkxNa2VGMG9XSGllQVNxbHRR?oc=5",
+     "fecha": "2026-12-21T17:10:58+00:00",
+     "medio": "Traders Union"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:giraffebio",
    "empresa": "Giraffe Bio",
    "sitio_web": null,
@@ -12502,89 +12609,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "n:motai",
-   "empresa": "Motai",
-   "sitio_web": null,
-   "pais": "Colombia",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 110000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 64,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-   "ultima_senal": "2026-12-19T19:03:30+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
-     "fecha": "2026-12-18T15:36:56+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
-     "fecha": "2026-12-19T02:12:16+00:00",
-     "medio": "contxto.com"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
-     "fecha": "2026-12-18T19:18:24+00:00",
-     "medio": "Mundo Ejecutivo"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
-     "fecha": "2026-12-18T19:24:51+00:00",
-     "medio": "LatamList"
-    },
-    {
-     "fuente": "Contxto",
-     "tipo": "noticia",
-     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
-     "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
-     "fecha": "2026-12-18T19:01:32+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai levanta US$110M para financiar motos de trabajo",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
-     "fecha": "2026-12-19T19:03:30+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "n:matria",
@@ -13941,6 +13965,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:beaconphotonics",
+   "empresa": "Beacon Photonics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 20000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Beacon Photonics Raises $20M in Seed Funding Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T23:32:54+00:00",
+   "fecha_evidencia": "2026-12-08T13:20:00+00:00",
+   "ultima_senal": "2026-12-08T13:20:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Beacon Photonics Raises $20M in Seed Funding",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3QwV0FmdXdVc1lxbWloaXB1X2xYT1F0dDl4ZWZPWHhjWmVZUU5ValVrWTBrZWFvWmRVeDg4ZVd5Xzdjek5UNzNmQk1jQ0hsVmstdmJTMDhRZThJSkJRaTZYcjBvc1pTdlRfMXRqaEFjLU1sM0hpcmM4Ym9vMHpBUUpNSQ?oc=5",
+     "fecha": "2026-12-08T13:20:00+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:irishstartupgemell",
+   "empresa": "Irish startup Gemell",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1400000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Irish startup Gemell raises $1.4m to digitise global textile production Just Style",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-10T03:01:51+00:00",
+   "fecha_evidencia": "2026-12-08T10:39:26+00:00",
+   "ultima_senal": "2026-12-08T10:39:26+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Irish startup Gemell raises $1.4m to digitise global textile production",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xaWRFR1VwSk9iVW9ldXItRlNIaE52OHZNTkY2cUFsNjRRa0JkcU1UbUhTWmRMOXFEWE9NeHR6c2w1dlQzUnNfcWRsSFhpVlBIemRBZ1FIZzJiWjJUdXlFdGw2NGkxcjlpSnBlXzg3eFNibG4y?oc=5",
+     "fecha": "2026-12-08T10:39:26+00:00",
+     "medio": "Just Style"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:fluxnium",
    "empresa": "Fluxnium",
    "sitio_web": null,
@@ -14135,49 +14245,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "n:proto",
-   "empresa": "Proto",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Proto raises seed funding for leveraged prediction markets on Solana Traders Union",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T23:32:54+00:00",
-   "fecha_evidencia": "2026-12-08T18:32:02+00:00",
-   "ultima_senal": "2026-12-08T18:32:02+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Proto raises seed funding for leveraged prediction markets on Solana",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnZUWDVzZ214REZGYWlqMGVSRzRJOWlzeVk3SVV4TXF5V3JiZFFWa0k3dFRZWEhfeHNqc1pJSU0xdHlJUC11Z3RCYi1xSl9RWEFkeC04czl4OTVwQnNWZTBIWVRwMWJuTUR4ZUoyV2M1OVIxY1ZzTlZpV3Y0OEZ0azFxU1JvMFhRZXVlWkpTRzhOVnZrb084OHhqanI4NFJhZmw2NndXRE4?oc=5",
-     "fecha": "2026-12-08T18:32:02+00:00",
-     "medio": "Traders Union"
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "n:jewellerystartupcleora",
@@ -14857,6 +14924,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:proto",
+   "empresa": "Proto",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Proto raises seed funding for leveraged prediction markets on Solana Traders Union",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T23:32:54+00:00",
+   "fecha_evidencia": "2026-12-08T18:32:02+00:00",
+   "ultima_senal": "2026-12-08T18:32:02+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Proto raises seed funding for leveraged prediction markets on Solana",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnZUWDVzZ214REZGYWlqMGVSRzRJOWlzeVk3SVV4TXF5V3JiZFFWa0k3dFRZWEhfeHNqc1pJSU0xdHlJUC11Z3RCYi1xSl9RWEFkeC04czl4OTVwQnNWZTBIWVRwMWJuTUR4ZUoyV2M1OVIxY1ZzTlZpV3Y0OEZ0azFxU1JvMFhRZXVlWkpTRzhOVnZrb084OHhqanI4NFJhZmw2NndXRE4?oc=5",
+     "fecha": "2026-12-08T18:32:02+00:00",
+     "medio": "Traders Union"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:japanschart",
    "empresa": "Japan's Chart",
    "sitio_web": null,
@@ -14949,6 +15059,49 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "n:startupsdemedellin",
+   "empresa": "Startups de Medellín",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 340000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Startups de Medellín levantan US$340M en 2026 El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 53,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 0.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-22T19:19:51+00:00",
+   "fecha_evidencia": "2026-12-22T02:36:27+00:00",
+   "ultima_senal": "2026-12-22T02:36:27+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Startups de Medellín levantan US$340M en 2026",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjhPc1owa3Vka19PSG1NaDhOaVdoWTJKa1Y3YTBkUW90VjltOXktRmZ1c2JKTFg3Q2owMVJLQmxtLXdXN3QwaW42MVhoZFVHa0pvd0E3aV9YR19FUFppMFZBZnpfZTR2V2p2UEJDbFhTZi0zVlhXdFlIVVBjV2tDMg?oc=5",
+     "fecha": "2026-12-22T02:36:27+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "n:neopausia",
@@ -15711,6 +15864,49 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEE4elFObTU4dTdaeUVDbFFyRVR4aUs0U2xQeTluUW9ySjFjMTV4bDY0Q2NFZFc2QzJqRTUxX1NvV3ZSRXNidkdzR3ZpLXdDbDNFXzRCQzNUTHpaa25qZTJnNWtFc25ZbDdHdHloRDdMWHlmenl1NWFKR1MzSm5wWm1B?oc=5",
      "fecha": "2026-12-21T09:18:26+00:00",
      "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:byzanlink",
+   "empresa": "Byzanlink",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 4700000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Byzanlink secures $4.7 million to automate digital asset management Wamda",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 50,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-22T19:19:51+00:00",
+   "fecha_evidencia": "2026-12-22T13:23:57+00:00",
+   "ultima_senal": "2026-12-22T13:23:57+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Byzanlink secures $4.7 million to automate digital asset management",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1VfTXhYOU14NExvaHkxS3FnWUJhWUJNajhfZHJNaktOMnp1M213SFJ5SEJGNzFNZE95U0d2MW9ScGstQkh5WnJqNm5XZUlTNGplb0lwZF9jVGkyaEZoSkxmelhEa2NpZHRORkNHdFp4WUcwZklKU1JnMW9JVnF0MUxqMzM1eWp5YW5lWkZIOXRibWIxendqag?oc=5",
+     "fecha": "2026-12-22T13:23:57+00:00",
+     "medio": "Wamda"
     }
    ],
    "motor": "reglas"
@@ -16954,49 +17150,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:korasecurity",
-   "empresa": "Kora Security",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 20000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Kora Security Raises $20M to Build Enterprise AI Security Agents Ventureburn",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-08T23:32:54+00:00",
-   "fecha_evidencia": "2026-12-08T04:40:41+00:00",
-   "ultima_senal": "2026-12-08T04:40:41+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Kora Security Raises $20M to Build Enterprise AI Security Agents",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QdIBhgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QQ?oc=5",
-     "fecha": "2026-12-08T04:40:41+00:00",
-     "medio": "Ventureburn"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:paloaltostartupastrocade",
    "empresa": "Palo Alto startup Astrocade",
    "sitio_web": null,
@@ -17508,6 +17661,49 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzdnSkk2VS1ZYjVtZFhRb2JkcTlyZjlJQWxXcEVRSU9YR0RyaDc4MWZRYUtsTlU3UnFSYzJsTXpSRlYtS0IxUXZrYnVTRHZkWVZyY0hJS3hJV2lwTkJWMUNZeVhaUERzdXlxODNUNWhkbXhsNXBCcktFaGxoS1VmVTlBN2JCNGVvYXNINWZR?oc=5",
      "fecha": "2026-12-21T09:27:29+00:00",
      "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:saudifoodtechspice",
+   "empresa": "Saudi foodtech SPICE",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 10000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight Wamda",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-22T19:19:51+00:00",
+   "fecha_evidencia": "2026-12-22T10:38:05+00:00",
+   "ultima_senal": "2026-12-22T10:38:05+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUF0N0MyY2IzSDJYZ0laVWJ0NnFMMkZWaG9RTHhaRS1MTHdTTXZYcHcwNnNxTWZkWHJYTUVrMVk3bjhfLTdOS0drcmduREJ4ZTVLMDFvS1owVERhYjlQRlJibW1SOTBwS1BjelctTUViMmFLQXVjUFhMZTZ3ZmlCc0U1Z0FndDRCbUNkOXVUUzY3eGI4SFE?oc=5",
+     "fecha": "2026-12-22T10:38:05+00:00",
+     "medio": "Wamda"
     }
    ],
    "motor": "reglas"
@@ -19456,6 +19652,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:korasecurity",
+   "empresa": "Kora Security",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 20000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Kora Security Raises $20M to Build Enterprise AI Security Agents Ventureburn",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-08T23:32:54+00:00",
+   "fecha_evidencia": "2026-12-08T04:40:41+00:00",
+   "ultima_senal": "2026-12-08T04:40:41+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Kora Security Raises $20M to Build Enterprise AI Security Agents",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QdIBhgFBVV95cUxONnVuLVBpZ2Nvd0l3NE5MNTJySGp1SmxSTFMtWno5cnV2STFNYlJzcG1qc19lbmIwbERQSHJSRTVEMUVRMWl0a1NKdXhvMHplQ3ZqRzRZSEVKc2JjRjVmZGVDZnQ4MFB1NkFxNnRwOFBRUTVGVXNNMFU0aHlMZUFXYk9pVWN2QQ?oc=5",
+     "fecha": "2026-12-08T04:40:41+00:00",
+     "medio": "Ventureburn"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:egyptiangamingstudioeldera",
    "empresa": "Egyptian gaming studio Eldera",
    "sitio_web": null,
@@ -20368,15 +20607,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-21T21:03:51+00:00",
+  "actualizado": "2026-12-22T19:19:51+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 104,
-  "prioridad_a_30d": 13,
-  "incremento_vs_baseline": 1.733,
-  "cumplimiento_meta": 17.33,
-  "total_deals": 426,
-  "total_calificados": 247,
+  "calificados_30d": 105,
+  "prioridad_a_30d": 14,
+  "incremento_vs_baseline": 1.75,
+  "cumplimiento_meta": 17.5,
+  "total_deals": 431,
+  "total_calificados": 248,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-10-05": 8,
@@ -20388,17 +20627,17 @@
    "2026-11-16": 20,
    "2026-11-23": 31,
    "2026-11-30": 22,
-   "2026-12-07": 24,
-   "2026-12-14": 25,
-   "2026-12-21": 2
+   "2026-12-07": 22,
+   "2026-12-14": 26,
+   "2026-12-21": 4
   },
   "por_fuente": {
-   "Google News": 131,
+   "Google News": 132,
    "Get on Board": 98,
-   "LatamList": 20,
+   "LatamList": 21,
    "Startups Latam": 13,
    "Y Combinator": 6,
-   "Contxto": 2,
+   "Contxto": 3,
    "Techla Media": 1
   },
   "por_pais": {
@@ -20406,7 +20645,7 @@
    "?": 78,
    "México": 19,
    "Argentina": 17,
-   "Colombia": 15,
+   "Colombia": 16,
    "Uruguay": 5,
    "Perú": 4,
    "Venezuela": 3,
@@ -20417,84 +20656,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-21T13:06:20+00:00",
-    "fin": "2026-11-21T13:07:24+00:00",
-    "senales_crudas": 244,
-    "descartadas_prefiltro": 94,
-    "procesadas": 16,
-    "deals_nuevos": 3,
-    "calificados_nuevos": 1,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 13,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 5,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 163,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 3,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 36,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-22T13:04:29+00:00",
     "fin": "2026-11-22T13:05:20+00:00",
@@ -22735,6 +22896,84 @@
       "fuente": "Google News",
       "ok": true,
       "senales": 225,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 49,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-22T19:19:08+00:00",
+    "fin": "2026-12-22T19:19:51+00:00",
+    "senales_crudas": 304,
+    "descartadas_prefiltro": 127,
+    "procesadas": 17,
+    "deals_nuevos": 5,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 15,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 203,
       "error": null
      },
      {

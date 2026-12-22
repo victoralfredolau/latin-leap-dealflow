@@ -931,6 +931,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-factor-it-remote",
     "fecha": "2026-12-11T22:52:27+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Arquitecto/a de Integraciones – GCP",
+    "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago",
+    "fecha": "2026-12-10T15:38:43+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1773,6 +1781,14 @@
     "url": "https://www.getonbrd.com/jobs/digital-product-designer-ux-ui-salud-y-bienestar-bice-vida-santiago",
     "fecha": "2026-11-17T15:54:57+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "BICE VIDA está contratando: Administrador de Sistemas",
+    "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+    "fecha": "2026-12-21T23:02:20+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1787,15 +1803,15 @@
   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
-  "ultima_senal": "2026-11-17T15:54:57+00:00",
+  "ultima_senal": "2026-12-21T23:02:20+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14895,12 +14911,12 @@
   "ultima_senal": "2026-12-08T10:59:09+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15393,12 +15409,12 @@
   "ultima_senal": "2026-12-08T18:32:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15431,12 +15447,12 @@
   "ultima_senal": "2026-12-08T04:40:41+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -15505,12 +15521,12 @@
   "ultima_senal": "2026-12-08T02:06:23+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15542,15 +15558,15 @@
   "ultima_senal": "2026-12-08T13:20:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "d:vrgroup.cl": {
@@ -15778,15 +15794,15 @@
   "ultima_senal": "2026-12-08T10:39:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:jewellerystartupcleora": {
@@ -16563,12 +16579,12 @@
   "ultima_senal": "2026-12-08T11:30:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17805,6 +17821,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
     "fecha": "2026-12-19T19:03:30+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai raises $110m in seed round",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHhmUGZZSi1hN3ctRVNGRWJGN0xORkRiTnZXODJCYWl1anllMmt5RHBvaS1fcHlrcXkyLWhENlY3RzNjWUdCVDktYmZXVlZCV3RxZk5fczRMb29YQUM0eTFMWWo1bVhlaE1ydkdfNDZtb29zWnRHNVRmZk1NeU1lSkJiRWJ5Sjg?oc=5",
+    "fecha": "2026-12-22T00:40:19+00:00",
+    "medio": "LatinFinance"
    }
   ],
   "inversionistas": [],
@@ -17813,25 +17837,25 @@
   "motor": "reglas",
   "empresa": "Motai",
   "pais": "Colombia",
-  "etapa": "serie-b+",
+  "etapa": "seed",
   "monto_usd": 110000000.0,
   "tecnologia": true,
   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-  "ultima_senal": "2026-12-19T19:03:30+00:00",
+  "ultima_senal": "2026-12-22T00:40:19+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 88,
   "desglose": {
    "geografia": 25.0,
-   "etapa": 0.0,
+   "etapa": 25.0,
    "tecnologia": 15.0,
    "senal": 13.5,
    "calidad": 10.0
   },
-  "prioridad": "Fuera de tesis",
-  "en_tesis": false
+  "prioridad": "A",
+  "en_tesis": true
  },
  "n:oddness": {
   "key": "n:oddness",
@@ -18475,5 +18499,192 @@
   },
   "prioridad": "C",
   "en_tesis": true
+ },
+ "n:petrichor": {
+  "key": "n:petrichor",
+  "primera_vista": "2026-12-22T19:19:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
+    "fecha": "2026-12-22T15:39:21+00:00",
+    "medio": "EU-Startups"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Petrichor",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round EU-Startups",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T15:39:21+00:00",
+  "ultima_senal": "2026-12-22T15:39:21+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:earendil": {
+  "key": "n:earendil",
+  "primera_vista": "2026-12-22T19:19:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Earendil raises $25 million in seed funding and launches Pi Roam",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHhyVm9TMHNtMHVGbXd0SUR6a3hUbVpqLVpBeUlGNkhxcW5mY2t1RFdVSF94SDFxTGJQUVZKWDZkYndvWmZtaE1PQTZGQkhiSnVabFA3ZHZhMGItYjdPbU52U2Q4clhHUGtjakF0MFYxZ3RzQmIwRWFuaVN5QkFJYnVIMnZvam9jdkxNa2VGMG9XSGllQVNxbHRR?oc=5",
+    "fecha": "2026-12-21T17:10:58+00:00",
+    "medio": "Traders Union"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Earendil",
+  "etapa": "seed",
+  "monto_usd": 25000000.0,
+  "resumen": "Earendil raises $25 million in seed funding and launches Pi Roam Traders Union",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T17:10:58+00:00",
+  "ultima_senal": "2026-12-21T17:10:58+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:saudifoodtechspice": {
+  "key": "n:saudifoodtechspice",
+  "primera_vista": "2026-12-22T19:19:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUF0N0MyY2IzSDJYZ0laVWJ0NnFMMkZWaG9RTHhaRS1MTHdTTXZYcHcwNnNxTWZkWHJYTUVrMVk3bjhfLTdOS0drcmduREJ4ZTVLMDFvS1owVERhYjlQRlJibW1SOTBwS1BjelctTUViMmFLQXVjUFhMZTZ3ZmlCc0U1Z0FndDRCbUNkOXVUUzY3eGI4SFE?oc=5",
+    "fecha": "2026-12-22T10:38:05+00:00",
+    "medio": "Wamda"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Saudi foodtech SPICE",
+  "etapa": "serie-a",
+  "monto_usd": 10000000.0,
+  "resumen": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight Wamda",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T10:38:05+00:00",
+  "ultima_senal": "2026-12-22T10:38:05+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:byzanlink": {
+  "key": "n:byzanlink",
+  "primera_vista": "2026-12-22T19:19:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Byzanlink secures $4.7 million to automate digital asset management",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1VfTXhYOU14NExvaHkxS3FnWUJhWUJNajhfZHJNaktOMnp1M213SFJ5SEJGNzFNZE95U0d2MW9ScGstQkh5WnJqNm5XZUlTNGplb0lwZF9jVGkyaEZoSkxmelhEa2NpZHRORkNHdFp4WUcwZklKU1JnMW9JVnF0MUxqMzM1eWp5YW5lWkZIOXRibWIxendqag?oc=5",
+    "fecha": "2026-12-22T13:23:57+00:00",
+    "medio": "Wamda"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Byzanlink",
+  "etapa": "serie-a",
+  "monto_usd": 4700000.0,
+  "tecnologia": true,
+  "resumen": "Byzanlink secures $4.7 million to automate digital asset management Wamda",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T13:23:57+00:00",
+  "ultima_senal": "2026-12-22T13:23:57+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:startupsdemedellin": {
+  "key": "n:startupsdemedellin",
+  "primera_vista": "2026-12-22T19:19:51+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startups de Medellín levantan US$340M en 2026",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjhPc1owa3Vka19PSG1NaDhOaVdoWTJKa1Y3YTBkUW90VjltOXktRmZ1c2JKTFg3Q2owMVJLQmxtLXdXN3QwaW42MVhoZFVHa0pvd0E3aV9YR19FUFppMFZBZnpfZTR2V2p2UEJDbFhTZi0zVlhXdFlIVVBjV2tDMg?oc=5",
+    "fecha": "2026-12-22T02:36:27+00:00",
+    "medio": "El Ecosistema Startup"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Startups de Medellín",
+  "pais": "Colombia",
+  "etapa": "serie-b+",
+  "monto_usd": 340000000.0,
+  "resumen": "Startups de Medellín levantan US$340M en 2026 El Ecosistema Startup",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T02:36:27+00:00",
+  "ultima_senal": "2026-12-22T02:36:27+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 53,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 0.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  }
 }
