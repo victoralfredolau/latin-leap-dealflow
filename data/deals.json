@@ -1581,12 +1581,12 @@
   "ultima_senal": "2026-12-09T18:17:02+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2363,6 +2363,14 @@
     "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
     "fecha": "2026-12-18T12:45:02+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "23people está contratando: Semi Senior Developer Back-end Golang (Bilingüe), Semi Senior Java/Python Developer, Semi Senior Data Engineer (Python / Bigquery)",
+    "url": "https://www.getonbrd.com/jobs/semi-senior-data-engineer-python-bigquery-23people-remote",
+    "fecha": "2026-12-23T13:44:29+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2377,7 +2385,7 @@
   "resumen": "Básicamente, somos un grupo de geeks apasionados por lo que hacemos: programar y resolver problemas usando tecnología. 🤟",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T13:23:45+00:00",
-  "ultima_senal": "2026-12-18T12:45:02+00:00",
+  "ultima_senal": "2026-12-23T13:44:29+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -15298,12 +15306,12 @@
   "ultima_senal": "2026-12-08T21:38:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15336,12 +15344,12 @@
   "ultima_senal": "2026-12-08T20:40:42+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15720,12 +15728,12 @@
   "ultima_senal": "2026-12-09T16:48:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -15757,12 +15765,12 @@
   "ultima_senal": "2026-12-08T20:47:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15830,12 +15838,12 @@
   "ultima_senal": "2026-12-09T17:15:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16541,15 +16549,15 @@
   "ultima_senal": "2026-12-09T15:11:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:zeafarer": {
@@ -17548,6 +17556,14 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjB3LVlHaVRNRlM5eVpubmIwNHRyMTBhSDFFMUdSc1lYV2ZIamxHVlpSNmNLVjlkbGc3c3RqV0JnakRhNXFZS0xlRnA1U0gtME9KbHJSRWpyWWxZd09FVTlyaTJGWE9OMlE5ZERpM3Q5Tml2Skw4NlJMZGRtdFdHbERrdWhYTml6dEUtWWp4ZVc?oc=5",
     "fecha": "2026-12-18T17:30:36+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fonder levanta US$500.000 para tesorería de PyMES con IA",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaU01RWdWNjl0TENiT0JTeEpFandycGxpMzdNVEkzVzBHUS03QXA0ZGh0X3FfYThCdjJ4bVZXeVRxTXdCWnh0aEF1cWFtcnpPVG14S29sMGpUTmdYRGNRTElxb1RLMGtsT0Y1MkljZEl4MmpJNS0yTUIzVFd0T0g1SEV4NGFqY3V6b29EREV1QQ?oc=5",
+    "fecha": "2026-12-22T19:21:23+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -17556,12 +17572,12 @@
   "motor": "reglas",
   "empresa": "Fonder",
   "etapa": "seed",
-  "monto_usd": 500000.0,
+  "monto_usd": 500.0,
   "tecnologia": true,
   "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-  "ultima_senal": "2026-12-18T17:30:36+00:00",
+  "ultima_senal": "2026-12-22T19:21:23+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 88,
@@ -17907,6 +17923,22 @@
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUhveWRnQmwtMkwyZ09sdG9WR0EzZlFESkRhTUNqS3c2QWg3bTJPOGQ1ZG5MVGFxZm1PdE02eHh6VFZKT2FmZ2p0aENZeERGR2RqdTBwemZZcWJhZ3lkMnBfb2x1MG5zRE9XbnhOdFZDcFFMSDc0N1RSTjE1R29YY01HNVNRSFVyRmc?oc=5",
     "fecha": "2026-12-17T22:29:33+00:00",
     "medio": "Beinsure"
+   },
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Avla raises $47M to expand across the US and Latin America",
+    "url": "https://latamlist.com/avla-raises-47m-to-expand-across-the-us-and-latin-america/",
+    "fecha": "2026-12-21T20:14:52+00:00",
+    "medio": null
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Avla, aseguradora chilena de pymes, levanta US$47M",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWVRaTE5RWJoSWd0dlFKY05fdTJrTHE1X1FNR3pxMUJGQTdBUHZveVBtS3BzU1hzbHFyNGUydUt1WVVFRkZUVGo0OG5CVW5LdjZwNDdDUXROMmNhdGhwakJnQzhvLUdNRXQ2YkhHT1h3MF9oa3l5OWxRVGtTQmUzRzFoby0?oc=5",
+    "fecha": "2026-12-22T20:33:22+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -17914,24 +17946,26 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Avla",
-  "etapa": "seed",
-  "monto_usd": 47.0,
+  "etapa": "serie-b+",
+  "monto_usd": 47000000.0,
   "resumen": "Avla raises $47 mn to expand P&C insurance in Latin America and the US Beinsure",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T22:29:33+00:00",
-  "ultima_senal": "2026-12-17T22:29:33+00:00",
+  "ultima_senal": "2026-12-22T20:33:22+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 64,
   "desglose": {
-   "geografia": 7.5,
-   "etapa": 25.0,
-   "tecnologia": 7.5,
-   "senal": 10.5,
+   "geografia": 25.0,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 13.5,
    "calidad": 10.0
   },
-  "prioridad": "B",
-  "en_tesis": true
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false,
+  "pais": "Chile",
+  "tecnologia": true
  },
  "n:savitarenterprises": {
   "key": "n:savitarenterprises",
@@ -18225,12 +18259,12 @@
   "ultima_senal": "2026-12-09T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -18511,6 +18545,14 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
     "fecha": "2026-12-22T15:39:21+00:00",
     "medio": "EU-Startups"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5",
+    "fecha": "2026-12-22T15:39:21+00:00",
+    "medio": "EU-Startups"
    }
   ],
   "inversionistas": [],
@@ -18583,6 +18625,14 @@
     "tipo": "noticia",
     "titulo": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQUF0N0MyY2IzSDJYZ0laVWJ0NnFMMkZWaG9RTHhaRS1MTHdTTXZYcHcwNnNxTWZkWHJYTUVrMVk3bjhfLTdOS0drcmduREJ4ZTVLMDFvS1owVERhYjlQRlJibW1SOTBwS1BjelctTUViMmFLQXVjUFhMZTZ3ZmlCc0U1Z0FndDRCbUNkOXVUUzY3eGI4SFE?oc=5",
+    "fecha": "2026-12-22T10:38:05+00:00",
+    "medio": "Wamda"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLThXVVE1dTRtWHhCc0xLTDZjQVhUWlVwSm5FcHFZM0dXcXVJXzdXMWZxWml6T205LWNDcldzX0dFWGlZSF9Ba1dnLWtoZ2thU05TRkwzWm9zMlZyZTE2M2pkT0JaMUpNanhrQXc0cVVveFhMNVFJenBOQ1hqbXFHY2pleFFqcVRBTHRkOGZKOHl4TlFfZzVnOTR3?oc=5",
     "fecha": "2026-12-22T10:38:05+00:00",
     "medio": "Wamda"
    }
@@ -18686,5 +18736,342 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "n:metromuv": {
+  "key": "n:metromuv",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "MetroMuv está contratando: Ingeniero/a SRE",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-sre-metromuv-santiago",
+    "fecha": "2026-12-23T14:18:34+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "MetroMuv",
+  "sitio_web": null,
+  "pais": "Chile",
+  "etapa": "desconocida",
+  "resumen": "MetroPago S.A es una sociedad de giro exclusivo, el cual consiste en la emisión de sus propias tarjetas de pago con provisión de fondos, en los términos que autoriza la Ley N° 20.950 y las demás normas que regulan la emisión de tarjetas de ",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T14:18:34+00:00",
+  "ultima_senal": "2026-12-23T14:18:34+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 62,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 7.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:kapital": {
+  "key": "n:kapital",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "LatamList",
+    "tipo": "noticia",
+    "titulo": "Kapital secures $80M in debt financing from Fasanara Capital",
+    "url": "https://latamlist.com/kapital-secures-80m-in-debt-financing-from-fasanara-capital/",
+    "fecha": "2026-12-22T19:57:54+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kapital",
+  "pais": "México",
+  "etapa": "serie-b+",
+  "monto_usd": 80000000.0,
+  "tecnologia": true,
+  "resumen": "Mexican fintech Kapital secured an $80M debt facility from Fasanara Capital through its Colombian subsidiary. Founded in 2020… The post Kapital secures $80M in debt financing from Fasanara Capital appeared first on LatamList .",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T19:57:54+00:00",
+  "ultima_senal": "2026-12-22T19:57:54+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:ardent": {
+  "key": "n:ardent",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Ardent raises $6.6M pre-seed round and hovers uncrewed P-1 flying car prototype 82 days after funding",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nZlptTUhvYzdzTU1wdzJ6V0V6UDJGMjZ0R01Dc1BqdkdEYV9OYm96QU5idWt6LXlPYS10bnpIMDEzY0NUTm1aM19kaHhSRVB1WW50YnlHUTdKenF1UnREMjhjaVMwSlh6aXBZYW15aW42bHM?oc=5",
+    "fecha": "2026-12-22T10:40:55+00:00",
+    "medio": "Avi-Go"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Ardent",
+  "etapa": "pre-seed",
+  "monto_usd": 6600000.0,
+  "resumen": "Ardent raises $6.6M pre-seed round and hovers uncrewed P-1 flying car prototype 82 days after funding Avi-Go",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T10:40:55+00:00",
+  "ultima_senal": "2026-12-22T10:40:55+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:croatiansportsanalyticsstartup": {
+  "key": "n:croatiansportsanalyticsstartup",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Croatian Sports Analytics Startup Raises €1.5M to Expand Beyond US Sports",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHRiSXZLaWNLYkIwNlJVZldMSDNWLUhobUZ6Tk0zLS1mcGpRSFBXOVFSRDNsNThPa3RMRnBYelVoa2tWWVBodVNKUEpISC05RXBJUFQ0bVpmWHUweWRSUXF5aUQwaXJ3NHgwOU42eEl0cGpSUExQZWRNTEZCczQ5RjdKQ0xNNDR1MFNaMHBRcEhzaHIyYTNzUW5xTHRlaS1VU05SalNvdTY5eVlDOUxjVko5QnVnSzgzb2c?oc=5",
+    "fecha": "2026-12-22T13:59:16+00:00",
+    "medio": "The Recursive"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Croatian Sports Analytics Startup",
+  "etapa": "desconocida",
+  "resumen": "Croatian Sports Analytics Startup Raises €1.5M to Expand Beyond US Sports The Recursive",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T13:59:16+00:00",
+  "ultima_senal": "2026-12-22T13:59:16+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:startupminml": {
+  "key": "n:startupminml",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AI start-up MINML raises $9 million to hunt for critical minerals",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGlaLWR4Y3BVYm9LQjlDY3puTWFaUGZuUlNkb2FVaGNKdUs5UThTUnhpRU0zWkIwOG1VMjFzM2VLSWJVYTlCNXVQZDFZLThuNnlQUEZlblVvUF9Ha3gzbjhBTjVHcHdKSlhCbTlIM213bG92dDVNQm43cTZUeGpEdXlzVHQ5YlI4X25yYThWcURnUQ?oc=5",
+    "fecha": "2026-12-10T08:00:00+00:00",
+    "medio": "Mining.com"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "start-up MINML",
+  "etapa": "serie-a",
+  "monto_usd": 9000000.0,
+  "tecnologia": true,
+  "resumen": "AI start-up MINML raises $9 million to hunt for critical minerals Mining.com",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-10T08:00:00+00:00",
+  "ultima_senal": "2026-12-10T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:minoicintelligence": {
+  "key": "n:minoicintelligence",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHhwMEp2T1FBTzhXSlJZNjZ1YkxjSnVjMS1nbkIyRldWQlBia1Q4MFVMWkxmS0lTdHFVdDRvYUN6QlJwMnlHNDhwb3oxZmJaUmVXUlVZc3F3cVNqaldfZTBhbEs4ZnMtY2pmdFlKTlhlajdTSTNMRnVCNTRPSTM0ZXJXMUFOTVBNU3VDM2FXZHJFRlBfZkVuY1lMZXNZb2hRbDk1eTd2Z2Zwb0MyMVNJclBUUGpRamU4?oc=5",
+    "fecha": "2026-12-17T14:06:00+00:00",
+    "medio": "TradingView"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Minoic Intelligence",
+  "etapa": "pre-seed",
+  "monto_usd": 5900000.0,
+  "resumen": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding TradingView",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T14:06:00+00:00",
+  "ultima_senal": "2026-12-17T14:06:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:spacerelays": {
+  "key": "n:spacerelays",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5",
+    "fecha": "2026-12-16T13:38:04+00:00",
+    "medio": "Rediff.com"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "SpaceRelays",
+  "etapa": "pre-seed",
+  "resumen": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding Rediff.com",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-16T13:38:04+00:00",
+  "ultima_senal": "2026-12-16T13:38:04+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:chilesoddness": {
+  "key": "n:chilesoddness",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Chile's Oddness raises $1.8M to audit pallets with AI",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTdSVloyRG1LSHFzWExpa1FLX2tVVnNBS0JsVjZZMkdnZWhLc3Z5UF9hUHJvcUE2ellqYzZyeDJDUW5Fa3dNZGxsUWxlcmJwb1Nza0h3M24taHlJUnloR0NCXzBIWjN4MlJpcFhxOVBUcDdXODBZQnh1M190VTJPVmdyX0Y4SkVYZVhVb082MA?oc=5",
+    "fecha": "2026-12-10T23:31:19+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Chile's Oddness",
+  "pais": "Chile",
+  "etapa": "seed",
+  "monto_usd": 1800000.0,
+  "tecnologia": true,
+  "resumen": "Chile's Oddness raises $1.8M to audit pallets with AI Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-10T23:31:19+00:00",
+  "ultima_senal": "2026-12-10T23:31:19+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 86,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:galaxies": {
+  "key": "n:galaxies",
+  "primera_vista": "2026-12-23T19:00:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Galaxies raises $4M in a seed round",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6ZGdiTlRvSGcwUDJaQVppMzBCSzFwY0UyRVBmY0RvNzhOQkVOX0pYWG91QXYyQ2M5TU1vUlkzTHB5cjZtd1B0WlJ0aFM2eU9wYlh0S0s2VUd1a1p0aTJURDRrbW9UY1c40gFuQVVfeXFMTldfVVh4QnBISnZXRENWTVdsLU1aUWQ1dkZOMGlKck9UVlJISlVDZkdfMG9aT2FyZXg1ODdDd3dTdjRWRExZUHJSdjdLWEV6S193X25rWDFJMkJXOE9qSmVEN3ZzVldrUE0yQzJKTWc?oc=5",
+    "fecha": "2026-12-21T08:00:00+00:00",
+    "medio": "LatamList"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Galaxies",
+  "etapa": "seed",
+  "monto_usd": 4000000.0,
+  "resumen": "Galaxies raises $4M in a seed round LatamList",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-21T08:00:00+00:00",
+  "ultima_senal": "2026-12-21T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
  }
 }
