@@ -2083,12 +2083,12 @@
   "ultima_senal": "2026-12-10T14:55:53+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2176,6 +2176,14 @@
     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
     "fecha": "2026-12-02T23:06:51+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Grupo Mariposa está contratando: Site Reliability Engineer Jr, QA Automation Team Lead",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
+    "fecha": "2026-12-17T18:40:52+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2190,15 +2198,15 @@
   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-  "ultima_senal": "2026-12-02T23:06:51+00:00",
+  "ultima_senal": "2026-12-17T18:40:52+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -5053,6 +5061,14 @@
     "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago-13d8",
     "fecha": "2026-11-18T14:30:33+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Xintec está contratando: Salesforce Developer Senior",
+    "url": "https://www.getonbrd.com/jobs/salesforce-developer-senior-xintec-santiago",
+    "fecha": "2026-12-04T17:27:45+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -5067,7 +5083,7 @@
   "resumen": "Expertos en Integración e Innovación Tecnológica. Consultora de tecnología desde 2008, creemos en la innovación, en las relaciones a largo plazo, en las personas y su capacidad de conformar equipos de trabajo para alcanzar grandes objetivos",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-14T14:43:14+00:00",
-  "ultima_senal": "2026-11-18T14:30:33+00:00",
+  "ultima_senal": "2026-12-04T17:27:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -7069,12 +7085,12 @@
   "ultima_senal": "2026-12-09T21:57:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9017,6 +9033,14 @@
     "url": "https://www.getonbrd.com/jobs/data-engineer-neuralworks-santiago-dd32",
     "fecha": "2026-12-09T20:46:41+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "NeuralWorks está contratando: Data Engineer, Data Scientist, Applied Scientist, Practicante Software Engineer",
+    "url": "https://www.getonbrd.com/jobs/practicante-software-engineer-neuralworks-santiago-2e37",
+    "fecha": "2026-12-23T19:32:55+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -9034,7 +9058,7 @@
   "mensaje": "Hola NeuralWorks, notamos que están expandiendo el equipo de científicos. Nos impresiona el enfoque en IA aplicada. En Latin Leap financiamos deep tech y IA en LATAM; nos encantaría conocer vuestro roadmap y ver si hay oportunidades de colaborar.",
   "razon": "Foco en IA y machine learning aplicado; contratando Applied Scientists sugiere tracción técnica y crecimiento; sector de alto potencial y tesis clara.",
   "fecha_evidencia": "2026-11-17T18:18:59+00:00",
-  "ultima_senal": "2026-12-09T20:46:41+00:00",
+  "ultima_senal": "2026-12-23T19:32:55+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 86,
@@ -10134,6 +10158,14 @@
     "url": "https://www.getonbrd.com/jobs/senior-back-end-engineer-checkr-santiago",
     "fecha": "2026-12-02T15:46:26+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Checkr está contratando: Software Engineer Technical Lead",
+    "url": "https://www.getonbrd.com/jobs/software-engineer-technical-lead-checkr-santiago",
+    "fecha": "2026-12-24T17:08:09+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -10148,15 +10180,15 @@
   "resumen": "Checkr is a San Francisco–based tech company that modernizes verification checks with AI and automation. Founded in 2014, it helps over 100,000 employers make faster, fairer, and more compliant hiring decisions. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-24T14:54:05+00:00",
-  "ultima_senal": "2026-12-02T15:46:26+00:00",
+  "ultima_senal": "2026-12-24T17:08:09+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12446,12 +12478,12 @@
   "ultima_senal": "2026-12-10T04:27:08+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -14722,12 +14754,12 @@
   "ultima_senal": "2026-12-10T14:56:03+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15652,12 +15684,12 @@
   "ultima_senal": "2026-12-09T19:55:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15690,12 +15722,12 @@
   "ultima_senal": "2026-12-09T19:19:11+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15875,12 +15907,12 @@
   "ultima_senal": "2026-12-09T21:25:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -15914,12 +15946,12 @@
   "ultima_senal": "2026-12-10T16:14:54+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16042,12 +16074,12 @@
   "ultima_senal": "2026-12-10T12:55:43+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16080,12 +16112,12 @@
   "ultima_senal": "2026-12-10T05:24:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16217,12 +16249,12 @@
   "ultima_senal": "2026-12-10T14:30:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -16364,12 +16396,12 @@
   "ultima_senal": "2026-12-10T06:00:34+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -16438,12 +16470,12 @@
   "ultima_senal": "2026-12-09T21:29:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -16820,12 +16852,12 @@
   "ultima_senal": "2026-12-10T17:17:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -18914,12 +18946,12 @@
   "ultima_senal": "2026-12-10T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -19072,6 +19104,229 @@
    "calidad": 10.0
   },
   "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:epicurerobotics": {
+  "key": "n:epicurerobotics",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Epicure Robotics Raises $1 Million in Pre-Seed Funding to Scale Robotic Food and Beverage Kiosks",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQkRpNXh3SWhtUWszRFVwamdWbnkwSWRKTVNBVTFvbkFCREJaSmN3alRRU0tySGFoZ2R4TmlYMXNNdzJ6V3hlOGNnMU5OOHVHRll6N1Zhck5WRVc2X0VQT29yVlBWTFVyb3paMzJnalA2emZUYkFTSFgxczBPTnJtUDRvWmoyaVJDQ3ZlNndsMWI4ZlNhYkd2VkN3VEV5VFdZazVCZGx1SEZ4V0pRTm94enNCWlpZYVZ6R2puVW9UQmhqVFBvT29iWGY2a0ZBZF81M2JZR3huc3NrY3c?oc=5",
+    "fecha": "2026-12-23T06:06:31+00:00",
+    "medio": "NUFFOODS Spectrum ASIA"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Epicure Robotics",
+  "etapa": "pre-seed",
+  "monto_usd": 1000000.0,
+  "tecnologia": true,
+  "resumen": "Epicure Robotics Raises $1 Million in Pre-Seed Funding to Scale Robotic Food and Beverage Kiosks NUFFOODS Spectrum ASIA",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T06:06:31+00:00",
+  "ultima_senal": "2026-12-23T06:06:31+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:thisstartup": {
+  "key": "n:thisstartup",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2tvOS1pbzJGSlE3eXgtWGkyTHFqTFhSQjJVTnJxNGhhSTRjZTRCWDk2ZTBHaE5Oa3h4ZjU3dnd0YXladmJqTG1MY0dGTGxZMGI5dkZDbDhmSVRnN3RobmJUNGxxSWNSUFoyOUFyM1B1VElPMHBQVTBIZjV3c0dHcDFGTEpyR3lCZHdnNkVRSWp0MTZJTGw4Qg?oc=5",
+    "fecha": "2026-12-14T08:00:00+00:00",
+    "medio": "Inc.com"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "This AI Startup",
+  "etapa": "serie-b+",
+  "monto_usd": 70000000.0,
+  "tecnologia": true,
+  "resumen": "This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced Inc.com",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-14T08:00:00+00:00",
+  "ultima_senal": "2026-12-14T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:canadianinsurtechpolicybook": {
+  "key": "n:canadianinsurtechpolicybook",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Canadian insurtech PolicyBook raises C$3.5 mn in seed funding led by Diagram",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rNTJhc3BSNVB0cUdYOC1zdEExOW8ya3Fua3JMNFZsOV9MUkZtNmlVbVlVbDBBRThFMkJVYUNObzdidVVmeFFRa0VFLTlZWk5vazNscTZGTlFNbnZvMUNCcEdldG12UVdpam1IQ2l5elZjWER4N0YwLUlB?oc=5",
+    "fecha": "2026-12-23T21:47:10+00:00",
+    "medio": "Beinsure"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Canadian insurtech PolicyBook",
+  "etapa": "seed",
+  "monto_usd": 3.5,
+  "tecnologia": true,
+  "resumen": "Canadian insurtech PolicyBook raises C$3.5 mn in seed funding led by Diagram Beinsure",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T21:47:10+00:00",
+  "ultima_senal": "2026-12-23T21:47:10+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:tbilisisgza": {
+  "key": "n:tbilisisgza",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Tbilisi's Gza raises pre-seed to swap ride commissions for flat fees",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnJ6Z1psRk8zbVFYZl9lbDhMbkp3YkZNYnpMWFdQUXpILUg2aVViYUVaMGdvRmRrUkhqSExBRmx1OGZRc3psT0kwSDIwaTJMSUJMTWZxOXI4Q0FfSkplTm9qNGQxNkI0N1BpenQ5QTd3UzBQTEJiNDBxdGlVSHEyZnV1cjIyVjd0V0dDNFFFbDA3QWJjSDhIcnB1OWZQU1F4TXRBUw?oc=5",
+    "fecha": "2026-12-24T09:57:18+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Tbilisi's Gza",
+  "etapa": "pre-seed",
+  "resumen": "Tbilisi's Gza raises pre-seed to swap ride commissions for flat fees Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-24T09:57:18+00:00",
+  "ultima_senal": "2026-12-24T09:57:18+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:ledig": {
+  "key": "n:ledig",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Ledig Raises Pre-Seed Round to Bring Currency Hedging Onchain",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUXNQMWs3WnJHZHJXT2RBc1RZeE16Q3p6UEhENTBuVFdSeE1xZDlYdEFPa1pUelVIWW5aa2tDOWozU3RPUzRnOS0td1poOG1pR2xGZlJ0LUs2akg1UmFsUG56UlJ2d09mMUdtenBockFyaFVkRDNobE84aGlDRGM4YzlvcEtnNE1mcUhneUotalRnb2UyLWc?oc=5",
+    "fecha": "2026-12-23T20:00:51+00:00",
+    "medio": "Tech In Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Ledig",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Ledig Raises Pre-Seed Round to Bring Currency Hedging Onchain Tech In Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T20:00:51+00:00",
+  "ultima_senal": "2026-12-23T20:00:51+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:propsmadness": {
+  "key": "n:propsmadness",
+  "primera_vista": "2026-12-24T18:44:47+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "PropsMadness raises €1.5M seed for player analytics",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVkpGSXl2SDNDeEFlcnhrcVdBV1BEMHExMUdnMHV5cHMzcHBhZnd0aXFNVkZmbGUzTm5Pa1lYWVFGZWlJUGVWVXNLMHZ4dVJKMTIydE1GLThCWG9uSE16cXlGZFlmeEdISF9jTVVqbkRrQTNHaHpmYw?oc=5",
+    "fecha": "2026-12-24T18:06:36+00:00",
+    "medio": "Betting Startups"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "PropsMadness",
+  "etapa": "seed",
+  "resumen": "PropsMadness raises €1.5M seed for player analytics Betting Startups",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-24T18:06:36+00:00",
+  "ultima_senal": "2026-12-24T18:06:36+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
   "en_tesis": true
  }
 }
