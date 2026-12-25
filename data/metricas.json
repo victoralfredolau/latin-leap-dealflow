@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-24T18:44:47+00:00",
+ "actualizado": "2026-12-25T18:44:14+00:00",
  "baseline_mes": 60,
  "meta_incremental_mes": 6,
- "calificados_30d": 100,
+ "calificados_30d": 91,
  "prioridad_a_30d": 13,
- "incremento_vs_baseline": 1.667,
- "cumplimiento_meta": 16.67,
- "total_deals": 446,
- "total_calificados": 254,
+ "incremento_vs_baseline": 1.517,
+ "cumplimiento_meta": 15.17,
+ "total_deals": 447,
+ "total_calificados": 252,
  "conocidos_detectados": 2,
  "por_semana": {
   "2026-10-05": 8,
@@ -19,12 +19,12 @@
   "2026-11-16": 20,
   "2026-11-23": 31,
   "2026-11-30": 22,
-  "2026-12-07": 22,
+  "2026-12-07": 20,
   "2026-12-14": 26,
   "2026-12-21": 10
  },
  "por_fuente": {
-  "Google News": 137,
+  "Google News": 135,
   "Get on Board": 99,
   "LatamList": 21,
   "Startups Latam": 13,
@@ -34,7 +34,7 @@
  },
  "por_pais": {
   "Chile": 102,
-  "?": 82,
+  "?": 80,
   "México": 19,
   "Argentina": 17,
   "Colombia": 16,
@@ -48,84 +48,6 @@
   "Ecuador": 1
  },
  "corridas": [
-  {
-   "inicio": "2026-11-24T22:25:52+00:00",
-   "fin": "2026-11-24T22:26:28+00:00",
-   "senales_crudas": 291,
-   "descartadas_prefiltro": 115,
-   "procesadas": 56,
-   "deals_nuevos": 20,
-   "calificados_nuevos": 11,
-   "motor": "llm",
-   "fuentes": [
-    {
-     "fuente": "LatamList",
-     "ok": true,
-     "senales": 10,
-     "error": null
-    },
-    {
-     "fuente": "Contxto",
-     "ok": true,
-     "senales": 13,
-     "error": null
-    },
-    {
-     "fuente": "Startupeable",
-     "ok": false,
-     "senales": 0,
-     "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-    },
-    {
-     "fuente": "TechCrunch LatAm",
-     "ok": true,
-     "senales": 0,
-     "error": null
-    },
-    {
-     "fuente": "Pulso Social",
-     "ok": false,
-     "senales": 0,
-     "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-    },
-    {
-     "fuente": "Startups Latam",
-     "ok": true,
-     "senales": 10,
-     "error": null
-    },
-    {
-     "fuente": "Techla Media",
-     "ok": true,
-     "senales": 8,
-     "error": null
-    },
-    {
-     "fuente": "Google News",
-     "ok": true,
-     "senales": 200,
-     "error": null
-    },
-    {
-     "fuente": "Y Combinator",
-     "ok": true,
-     "senales": 4,
-     "error": null
-    },
-    {
-     "fuente": "Hacker News",
-     "ok": true,
-     "senales": 4,
-     "error": null
-    },
-    {
-     "fuente": "Get on Board",
-     "ok": true,
-     "senales": 42,
-     "error": null
-    }
-   ]
-  },
   {
    "inicio": "2026-11-25T21:40:40+00:00",
    "fin": "2026-11-25T21:41:18+00:00",
@@ -2385,6 +2307,84 @@
      "ok": true,
      "senales": 44,
      "error": null
+    }
+   ]
+  },
+  {
+   "inicio": "2026-12-25T18:43:07+00:00",
+   "fin": "2026-12-25T18:44:14+00:00",
+   "senales_crudas": 190,
+   "descartadas_prefiltro": 90,
+   "procesadas": 5,
+   "deals_nuevos": 1,
+   "calificados_nuevos": 0,
+   "motor": "llm",
+   "fuentes": [
+    {
+     "fuente": "LatamList",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Contxto",
+     "ok": true,
+     "senales": 13,
+     "error": null
+    },
+    {
+     "fuente": "Startupeable",
+     "ok": false,
+     "senales": 0,
+     "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+    },
+    {
+     "fuente": "TechCrunch LatAm",
+     "ok": true,
+     "senales": 0,
+     "error": null
+    },
+    {
+     "fuente": "Pulso Social",
+     "ok": false,
+     "senales": 0,
+     "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+    },
+    {
+     "fuente": "Startups Latam",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Techla Media",
+     "ok": true,
+     "senales": 10,
+     "error": null
+    },
+    {
+     "fuente": "Google News",
+     "ok": true,
+     "senales": 140,
+     "error": null
+    },
+    {
+     "fuente": "Y Combinator",
+     "ok": true,
+     "senales": 1,
+     "error": null
+    },
+    {
+     "fuente": "Hacker News",
+     "ok": true,
+     "senales": 6,
+     "error": null
+    },
+    {
+     "fuente": "Get on Board",
+     "ok": false,
+     "senales": 0,
+     "error": "programming: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=100&page=1&expand=%5B%22company%22%5D; data-science-analytics: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=1"
     }
    ]
   }

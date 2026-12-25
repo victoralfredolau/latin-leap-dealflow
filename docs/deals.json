@@ -1347,7 +1347,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-17T17:56:34+00:00",
    "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-   "ultima_senal": "2026-12-22T19:21:23+00:00",
+   "ultima_senal": "2026-12-24T16:46:48+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -1388,6 +1388,14 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaU01RWdWNjl0TENiT0JTeEpFandycGxpMzdNVEkzVzBHUS03QXA0ZGh0X3FfYThCdjJ4bVZXeVRxTXdCWnh0aEF1cWFtcnpPVG14S29sMGpUTmdYRGNRTElxb1RLMGtsT0Y1MkljZEl4MmpJNS0yTUIzVFd0T0g1SEV4NGFqY3V6b29EREV1QQ?oc=5",
      "fecha": "2026-12-22T19:21:23+00:00",
      "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ1FYeUltd2RnbS1OUWpQWmhiWVVfM1M1SEpKNnRhenZhX2NfekIyUFNNNHUxRmVYNDFnSllZRnZ0VXVGTjVmcUpXaTJlRWhtYTBES0NITWFSM2FMNVZXWU1kQUc5ZHpWX1A0dmw3Q1pCSDlhNEtwa3hFbjBIei1FZjlTeVV3NldPWDFzWXhmTkgxVjRlYXZBaF8xMi1Jc21fWU9CRnRtMEZMVTcxYlRJVC1fWm9kaDlFT0JSTFBkcVl0OV85OEVnaGxCQTVRZw?oc=5",
+     "fecha": "2026-12-24T16:46:48+00:00",
+     "medio": "NewsBreak: Local News & Alerts"
     }
    ],
    "motor": "reglas"
@@ -2218,49 +2226,6 @@
    "motor": "llm"
   },
   {
-   "key": "n:chilesoddness",
-   "empresa": "Chile's Oddness",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1800000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Chile's Oddness raises $1.8M to audit pallets with AI Dealroom",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 86,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-23T19:00:04+00:00",
-   "fecha_evidencia": "2026-12-10T23:31:19+00:00",
-   "ultima_senal": "2026-12-10T23:31:19+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Chile's Oddness raises $1.8M to audit pallets with AI",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTdSVloyRG1LSHFzWExpa1FLX2tVVnNBS0JsVjZZMkdnZWhLc3Z5UF9hUHJvcUE2ellqYzZyeDJDUW5Fa3dNZGxsUWxlcmJwb1Nza0h3M24taHlJUnloR0NCXzBIWjN4MlJpcFhxOVBUcDdXODBZQnh1M190VTJPVmdyX0Y4SkVYZVhVb082MA?oc=5",
-     "fecha": "2026-12-10T23:31:19+00:00",
-     "medio": "Dealroom"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:dsac.ai",
    "empresa": "DSAC Chile",
    "sitio_web": "https://dsac.ai/",
@@ -2777,6 +2742,49 @@
      "url": "https://latamlist.com/c1do1-raises-2-5m-to-expand-ai-training-platform/",
      "fecha": "2026-12-10T17:17:33+00:00",
      "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:chilesoddness",
+   "empresa": "Chile's Oddness",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1800000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chile's Oddness raises $1.8M to audit pallets with AI Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 84,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-23T19:00:04+00:00",
+   "fecha_evidencia": "2026-12-10T23:31:19+00:00",
+   "ultima_senal": "2026-12-10T23:31:19+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Chile's Oddness raises $1.8M to audit pallets with AI",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTdSVloyRG1LSHFzWExpa1FLX2tVVnNBS0JsVjZZMkdnZWhLc3Z5UF9hUHJvcUE2ellqYzZyeDJDUW5Fa3dNZGxsUWxlcmJwb1Nza0h3M24taHlJUnloR0NCXzBIWjN4MlJpcFhxOVBUcDdXODBZQnh1M190VTJPVmdyX0Y4SkVYZVhVb082MA?oc=5",
+     "fecha": "2026-12-10T23:31:19+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -4330,57 +4338,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:leytonmedia.com",
-   "empresa": "LeytonMedia",
-   "sitio_web": "http://leytonmedia.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Ayudamos a las empresas con su transformación digital, Creamos experiencias  para conectar a las marcas con sus usuarios desde 1994",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-19T19:51:14+00:00",
-   "ultima_senal": "2026-12-10T22:00:18+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "LeytonMedia está contratando: Diseñador Digital",
-     "url": "https://www.getonbrd.com/jobs/disenador-digital-leytonmedia-santiago-481e",
-     "fecha": "2026-10-19T19:51:14+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
-     "fecha": "2026-12-10T22:00:18+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:23people.io",
    "empresa": "23people",
    "sitio_web": "https://www.23people.io",
@@ -5515,65 +5472,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:arkho.io",
-   "empresa": "ARKHO",
-   "sitio_web": "http://www.arkho.io",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Somos una consultora experta en tecnologías de la información, que ofrece servicios de consultoría en el marco de la buena arquitectura, modernización de aplicaciones y analítica de datos. ",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-01T02:03:13+00:00",
-   "fecha_evidencia": "2026-11-30T17:17:57+00:00",
-   "ultima_senal": "2026-12-11T17:29:24+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ARKHO está contratando: Java Back-end Developer, Data Engineer",
-     "url": "https://www.getonbrd.com/jobs/data-engineer-arkho-remote-0384",
-     "fecha": "2026-11-30T17:17:57+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ARKHO está contratando: Cloud Technical Lead, Data Engineer, QA Automation Engineer",
-     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
-     "fecha": "2026-12-11T17:29:24+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "ARKHO está contratando: Cloud Technical Lead",
-     "url": "https://www.getonbrd.com/jobs/technical-lead-cloud-arkho-santiago",
-     "fecha": "2026-12-10T22:19:25+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:justoken",
    "empresa": "JusToken",
    "sitio_web": null,
@@ -5635,57 +5533,6 @@
      "titulo": "JusToken levanta US$10 millones en Serie A con Ripple y Vox Capital para triplicar sus activos tokenizados en América Latina",
      "url": "https://startupslatam.com/justoken-levanta-us10-millones-en-serie-a-con-ripple-y-vox-capital-para-triplicar-sus-activos-tokenizados-en-america-latina/",
      "fecha": "2026-12-07T13:31:35+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:vrgroup.cl",
-   "empresa": "VR Group",
-   "sitio_web": "http://www.vrgroup.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-10T03:01:51+00:00",
-   "fecha_evidencia": "2026-12-09T16:34:48+00:00",
-   "ultima_senal": "2026-12-10T22:23:22+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "VR Group está contratando: Desarrollador/a Web",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
-     "fecha": "2026-12-09T16:34:48+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "VR Group está contratando: Data Engineer GCP",
-     "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-vr-group-santiago",
-     "fecha": "2026-12-10T22:23:22+00:00",
      "medio": null
     }
    ],
@@ -6637,6 +6484,57 @@
      "titulo": "Unholster está contratando: Data Scientist Semi Senior, Data Scientist Junior, Encargado de Redes e Infraestructura TI",
      "url": "https://www.getonbrd.com/jobs/encargado-de-redes-e-infraestructura-ti-unholster-santiago",
      "fecha": "2026-10-14T19:57:26+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:leytonmedia.com",
+   "empresa": "LeytonMedia",
+   "sitio_web": "http://leytonmedia.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Ayudamos a las empresas con su transformación digital, Creamos experiencias  para conectar a las marcas con sus usuarios desde 1994",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-19T19:51:14+00:00",
+   "ultima_senal": "2026-12-10T22:00:18+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "LeytonMedia está contratando: Diseñador Digital",
+     "url": "https://www.getonbrd.com/jobs/disenador-digital-leytonmedia-santiago-481e",
+     "fecha": "2026-10-19T19:51:14+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
+     "fecha": "2026-12-10T22:00:18+00:00",
      "medio": null
     }
    ],
@@ -8071,6 +7969,65 @@
    "motor": "reglas"
   },
   {
+   "key": "d:arkho.io",
+   "empresa": "ARKHO",
+   "sitio_web": "http://www.arkho.io",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Somos una consultora experta en tecnologías de la información, que ofrece servicios de consultoría en el marco de la buena arquitectura, modernización de aplicaciones y analítica de datos. ",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-01T02:03:13+00:00",
+   "fecha_evidencia": "2026-11-30T17:17:57+00:00",
+   "ultima_senal": "2026-12-11T17:29:24+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ARKHO está contratando: Java Back-end Developer, Data Engineer",
+     "url": "https://www.getonbrd.com/jobs/data-engineer-arkho-remote-0384",
+     "fecha": "2026-11-30T17:17:57+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ARKHO está contratando: Cloud Technical Lead, Data Engineer, QA Automation Engineer",
+     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
+     "fecha": "2026-12-11T17:29:24+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "ARKHO está contratando: Cloud Technical Lead",
+     "url": "https://www.getonbrd.com/jobs/technical-lead-cloud-arkho-santiago",
+     "fecha": "2026-12-10T22:19:25+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:alluxi.com",
    "empresa": "Alluxi",
    "sitio_web": "https://alluxi.com",
@@ -8423,6 +8380,57 @@
    "motor": "reglas"
   },
   {
+   "key": "d:vrgroup.cl",
+   "empresa": "VR Group",
+   "sitio_web": "http://www.vrgroup.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-10T03:01:51+00:00",
+   "fecha_evidencia": "2026-12-09T16:34:48+00:00",
+   "ultima_senal": "2026-12-10T22:23:22+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "VR Group está contratando: Desarrollador/a Web",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
+     "fecha": "2026-12-09T16:34:48+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "VR Group está contratando: Data Engineer GCP",
+     "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-vr-group-santiago",
+     "fecha": "2026-12-10T22:23:22+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:inexoos.com",
    "empresa": "Inexoos",
    "sitio_web": "https://www.inexoos.com/",
@@ -8509,49 +8517,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:busca",
-   "empresa": "busca",
-   "sitio_web": null,
-   "pais": "Perú",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Fintech peruana busca levantar capital para expandirse: la mira en Argentina y España en 2027 Gestión",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-10T19:28:39+00:00",
-   "ultima_senal": "2026-12-10T19:28:39+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Fintech peruana busca levantar capital para expandirse: la mira en Argentina y España en 2027",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEpldllnUUpFR1dYZnF1Q1YyMjVqV3Z4dUhlNnlKNEx2TmMwT0FuRkpHRlh0a1RTcTVicGdRX2lWTVZpTmZzRE1BaENLMkVSVHd6MzZBT2Jka3VGWlZ0ZkFPTUJzd3djNkRUR3lrTFBjZWNYM2RQVUVIOU8wbG9CUE5UTWM2S0dlZlpIaTUycWtkVFBtM2QxMDBaUEpJU1hyQkF5RnZ5cElPWWhGOGQzTmNYSGMyWDd5WVl4UkpzWE9TbElXcDA4YmlB?oc=5",
-     "fecha": "2026-12-10T19:28:39+00:00",
-     "medio": "Gestión"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:decreditos",
    "empresa": "de créditos",
    "sitio_web": null,
@@ -8589,49 +8554,6 @@
      "titulo": "Fintech chilena de créditos, levanta US$14 millones en deuda y capital para profundizar su entrada al mercado hipotecario",
      "url": "https://startupslatam.com/fintech-chilena-de-creditos-levanta-us14-millones-en-deuda-y-capital-para-profundizar-su-entrada-al-mercado-hipotecario/",
      "fecha": "2026-12-14T14:00:00+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:equitylink",
-   "empresa": "Equity Link",
-   "sitio_web": null,
-   "pais": "México",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 14000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Mexican fintech Equity Link secured $14M in debt financing from Accial Capital. Equity Link provides working capital solutions… The post Equity Link secures $14M in debt financing from Accial Capital appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-16T05:57:18+00:00",
-   "fecha_evidencia": "2026-12-11T18:07:49+00:00",
-   "ultima_senal": "2026-12-11T18:07:49+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Equity Link secures $14M in debt financing from Accial Capital",
-     "url": "https://latamlist.com/equity-link-secures-14m-in-debt-financing-from-accial-capital/",
-     "fecha": "2026-12-11T18:07:49+00:00",
      "medio": null
     }
    ],
@@ -8985,6 +8907,49 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUtrM3RfWnRzeUpZZXRvUEFIdjVvMXVYMkpJNzI3TnB6a1dJOFdMOE5Ua0Q5dVlBUUtBSGNXb0xiTmgwU050eFFYOGhjalNqcmNBeTNjSy1lUWMzQ1UyQmRPQ3YzbTlKanJRbHBEbWhsMElmN3hZQlFPTDFCNTVKNTMzTzhpSzYtVlFNanFFVkFoczVnR3VFVnUzQ18tN3h1enpVZ3F3UjktQU9OYmZvUXcwRUhuWjdwMTNONg?oc=5",
      "fecha": "2026-11-26T12:11:00+00:00",
      "medio": "Diario Financiero"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:busca",
+   "empresa": "busca",
+   "sitio_web": null,
+   "pais": "Perú",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Fintech peruana busca levantar capital para expandirse: la mira en Argentina y España en 2027 Gestión",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 67,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-12-10T19:28:39+00:00",
+   "ultima_senal": "2026-12-10T19:28:39+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Fintech peruana busca levantar capital para expandirse: la mira en Argentina y España en 2027",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEpldllnUUpFR1dYZnF1Q1YyMjVqV3Z4dUhlNnlKNEx2TmMwT0FuRkpHRlh0a1RTcTVicGdRX2lWTVZpTmZzRE1BaENLMkVSVHd6MzZBT2Jka3VGWlZ0ZkFPTUJzd3djNkRUR3lrTFBjZWNYM2RQVUVIOU8wbG9CUE5UTWM2S0dlZlpIaTUycWtkVFBtM2QxMDBaUEpJU1hyQkF5RnZ5cElPWWhGOGQzTmNYSGMyWDd5WVl4UkpzWE9TbElXcDA4YmlB?oc=5",
+     "fecha": "2026-12-10T19:28:39+00:00",
+     "medio": "Gestión"
     }
    ],
    "motor": "reglas"
@@ -10666,6 +10631,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:equitylink",
+   "empresa": "Equity Link",
+   "sitio_web": null,
+   "pais": "México",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 14000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Mexican fintech Equity Link secured $14M in debt financing from Accial Capital. Equity Link provides working capital solutions… The post Equity Link secures $14M in debt financing from Accial Capital appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-16T05:57:18+00:00",
+   "fecha_evidencia": "2026-12-11T18:07:49+00:00",
+   "ultima_senal": "2026-12-11T18:07:49+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Equity Link secures $14M in debt financing from Accial Capital",
+     "url": "https://latamlist.com/equity-link-secures-14m-in-debt-financing-from-accial-capital/",
+     "fecha": "2026-12-11T18:07:49+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:adstartupbigged",
    "empresa": "Ad Startup Bigged",
    "sitio_web": null,
@@ -12163,92 +12171,6 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYS1KWTRCck5GTVQ5SFhYMDEtR0hWMjkzeWd6RDNwNXVpZ3BZNFB6NGVBZTA5bENPWlY2WDVMbmhuQWFiX29SOUVhM2xDODN2NG1OQWpBVFFwNGdLSzdPbWtfemtTWnpOc3V0TEdnbHJPYUNzYnFCdUtBNFBWY1NNTG14cUFzdVA3Q2Y4NFBPdUlyLU5jLV9YWmdiMDhHQTZENHpVcEtfcXQxM3hIeHpXRkFjWnJaellZMUhDQk1R?oc=5",
      "fecha": "2026-12-07T07:00:00+00:00",
      "medio": "Diario Financiero"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:perimetercompute",
-   "empresa": "Perimeter Compute",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 41000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Perimeter Compute Raises $41 Million Seed Round Led by Prelude Ventures Wisevoter",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-10T23:46:00+00:00",
-   "ultima_senal": "2026-12-10T23:46:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Perimeter Compute Raises $41 Million Seed Round Led by Prelude Ventures",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmtVN3k0d2V5MlVsT3NySFlqS0pqcGN2OC1hNXZqOVgydVh6bUYtM3FQQ0JuekdJQzctdWYzYk5jeDNEYWUtcFY4VTJTT2lNZElkMEpiNTRDUjRDa2t3RUJHdlViTkp2QzhjaWhOQkRxWFV0ME1lZlFuRXR4TE5fcnFuUks4R2J6aS1ybTBSdHRRdw?oc=5",
-     "fecha": "2026-12-10T23:46:00+00:00",
-     "medio": "Wisevoter"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:lebanesefoundedburgerindex",
-   "empresa": "Lebanese-founded Burger Index",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 4000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Lebanese-founded Burger Index raises $4 million in seed funding Wamda",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-11T00:05:32+00:00",
-   "ultima_senal": "2026-12-11T00:05:32+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Lebanese-founded Burger Index raises $4 million in seed funding",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTNMQnlCMnpQdlBwOEgxU1FreFlWTjd3bEdPWG1MM0ZsRnN0dk94UU9OOVNzR1J5QjZ3VVJhdHVGS1B3UHhnTmNtY2FHcEhjY2NFNU9Uc0FrVkU3S2xELW9velotUG5YM0N6ZWp0dFdKcjZ6TEdWM3hoX0RuRm9NS0M4a2xlQjdRZXJ4YmI4dllPb3c?oc=5",
-     "fecha": "2026-12-11T00:05:32+00:00",
-     "medio": "Wamda"
     }
    ],
    "motor": "reglas"
@@ -14467,6 +14389,92 @@
    "motor": "reglas"
   },
   {
+   "key": "n:perimetercompute",
+   "empresa": "Perimeter Compute",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 41000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Perimeter Compute Raises $41 Million Seed Round Led by Prelude Ventures Wisevoter",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-12-10T23:46:00+00:00",
+   "ultima_senal": "2026-12-10T23:46:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Perimeter Compute Raises $41 Million Seed Round Led by Prelude Ventures",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmtVN3k0d2V5MlVsT3NySFlqS0pqcGN2OC1hNXZqOVgydVh6bUYtM3FQQ0JuekdJQzctdWYzYk5jeDNEYWUtcFY4VTJTT2lNZElkMEpiNTRDUjRDa2t3RUJHdlViTkp2QzhjaWhOQkRxWFV0ME1lZlFuRXR4TE5fcnFuUks4R2J6aS1ybTBSdHRRdw?oc=5",
+     "fecha": "2026-12-10T23:46:00+00:00",
+     "medio": "Wisevoter"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:lebanesefoundedburgerindex",
+   "empresa": "Lebanese-founded Burger Index",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 4000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Lebanese-founded Burger Index raises $4 million in seed funding Wamda",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-12-11T00:05:32+00:00",
+   "ultima_senal": "2026-12-11T00:05:32+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Lebanese-founded Burger Index raises $4 million in seed funding",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTNMQnlCMnpQdlBwOEgxU1FreFlWTjd3bEdPWG1MM0ZsRnN0dk94UU9OOVNzR1J5QjZ3VVJhdHVGS1B3UHhnTmNtY2FHcEhjY2NFNU9Uc0FrVkU3S2xELW9velotUG5YM0N6ZWp0dFdKcjZ6TEdWM3hoX0RuRm9NS0M4a2xlQjdRZXJ4YmI4dllPb3c?oc=5",
+     "fecha": "2026-12-11T00:05:32+00:00",
+     "medio": "Wamda"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:cprtherapeutics",
    "empresa": "CPR Therapeutics",
    "sitio_web": null,
@@ -14704,100 +14712,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "n:atomcrest",
-   "empresa": "AtomCrest",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing https://ascendants.in/",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-10T08:15:48+00:00",
-   "ultima_senal": "2026-12-11T08:00:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRS1HYWNDYnU3QnhhcmJVR3hWdnFxc2pITXJQREx4dGdfUXpNSWlDd2lBNVhRN0pHVGwwV3ZrUGt3VG9aV0o3cTFraTRGMUdaU1RQMWJZUGJiVkxEeFJmWUtxTjNkVlBYMFZrQ3dUY0xZLUFQc2Y0V3ZEYzdBNDRKWThQVENJa3g4R0t2dzB3UnlFRy13VWNkTzVnbDVHVnJqMndzTGdFMWFqVmlx?oc=5",
-     "fecha": "2026-12-10T08:15:48+00:00",
-     "medio": "https://ascendants.in/"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1BvZ0ZfWGVCenFLdHVadkVRVktfdXFKR1M3ZFFCMTVpMEdkYXZaMHE4cDN6YTB5NGE2dERNSE42Q1NkczhtUXlsdkpJV1I0Z0Z0THVES0pyOUtkZXkyUk5nYWlKbmtnSk5aRHRFX2N0NVF6TE9TaWc4WHJVUHN1bUV4TkdNNXVaa3I1N2REdnNsMmNHQWZJWGRtRXlwU0xRemhpbWZHRk9BamZHOG85ejNJUDRnVnlDYTROeWhjbTZOUlNMNEtQNGptLTU5eXpCdXEwOWJvTnEwY1ktQ0RBVEFJONIB6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ?oc=5",
-     "fecha": "2026-12-11T08:00:00+00:00",
-     "medio": "electronics.economictimes.indiatimes.com"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:sandbase",
-   "empresa": "SandBase",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost PR Newswire",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 56,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-12T05:53:13+00:00",
-   "fecha_evidencia": "2026-12-11T17:00:00+00:00",
-   "ultima_senal": "2026-12-11T17:00:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPemo0M3FyQzBIeEplYmJ1ank4T0RDODdXVE1BTlUtQkFIUWI2SzhsdnNoVDNLODRJVEV3T1g3Nm1pc25RTlpSUjdfR25lQWcyVWJBT0JmZEpQV185Qnl5cnlqeDViNGw1b3VzMTBtanNGUUhZZlpENmF4aklKbWdtYXp1MkVyVDd4VmdXWUlHN0I2SWtCdUZYMEtSeHNfZDJVR080WnhZM2s1MldwbXpqaUNreFJOUTJkSXVpdXk2ZUtVMDZVdFlxUnVoQ1lvV0tLTWpSZXdURXZoRjRDV2tMZEJlOHZ4bE52RUFYZkNLVHhxaEFQS1AyLUcwZXdROUhPcUFZUl83VW5pcldxSUN6c2JyOEJpdmcxdGhBaTZBS3M2WkprWktZZjI4VXVxeEJrVkFPQTk2R3dmYWU1b3hReA?oc=5",
-     "fecha": "2026-12-11T17:00:00+00:00",
-     "medio": "PR Newswire"
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "n:dutchphotonicmemorystartup",
@@ -15555,6 +15469,57 @@
    "motor": "reglas"
   },
   {
+   "key": "n:atomcrest",
+   "empresa": "AtomCrest",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing https://ascendants.in/",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-12-10T08:15:48+00:00",
+   "ultima_senal": "2026-12-11T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "AtomCrest Raises Rs 10 Crore to Spot Microscopic Material Variations During Manufacturing",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRS1HYWNDYnU3QnhhcmJVR3hWdnFxc2pITXJQREx4dGdfUXpNSWlDd2lBNVhRN0pHVGwwV3ZrUGt3VG9aV0o3cTFraTRGMUdaU1RQMWJZUGJiVkxEeFJmWUtxTjNkVlBYMFZrQ3dUY0xZLUFQc2Y0V3ZEYzdBNDRKWThQVENJa3g4R0t2dzB3UnlFRy13VWNkTzVnbDVHVnJqMndzTGdFMWFqVmlx?oc=5",
+     "fecha": "2026-12-10T08:15:48+00:00",
+     "medio": "https://ascendants.in/"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1BvZ0ZfWGVCenFLdHVadkVRVktfdXFKR1M3ZFFCMTVpMEdkYXZaMHE4cDN6YTB5NGE2dERNSE42Q1NkczhtUXlsdkpJV1I0Z0Z0THVES0pyOUtkZXkyUk5nYWlKbmtnSk5aRHRFX2N0NVF6TE9TaWc4WHJVUHN1bUV4TkdNNXVaa3I1N2REdnNsMmNHQWZJWGRtRXlwU0xRemhpbWZHRk9BamZHOG85ejNJUDRnVnlDYTROeWhjbTZOUlNMNEtQNGptLTU5eXpCdXEwOWJvTnEwY1ktQ0RBVEFJONIB6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ?oc=5",
+     "fecha": "2026-12-11T08:00:00+00:00",
+     "medio": "electronics.economictimes.indiatimes.com"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:japanschart",
    "empresa": "Japan's Chart",
    "sitio_web": null,
@@ -15593,6 +15558,49 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUxfLWdPeVZnb2k2ZU1wZnJwTXFLNVIzbUZTNi1BNDkyVmNwWHJIb09OOE05dnQ3Q0hTeTNySXpROFNDYXdKVFJXM0tZWWhKaGVwTjVaa3doVnJDdmlhOTZlcFp6V1NiMHk3NkM4Um0xcnpLREgtZGZBWDJ5MFFTMVI4ejlxNHVOS1FDWllPQ3dscVd6bFA4MDhB?oc=5",
      "fecha": "2026-11-28T07:08:15+00:00",
      "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:sandbase",
+   "empresa": "SandBase",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost PR Newswire",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 54,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-12T05:53:13+00:00",
+   "fecha_evidencia": "2026-12-11T17:00:00+00:00",
+   "ultima_senal": "2026-12-11T17:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPemo0M3FyQzBIeEplYmJ1ank4T0RDODdXVE1BTlUtQkFIUWI2SzhsdnNoVDNLODRJVEV3T1g3Nm1pc25RTlpSUjdfR25lQWcyVWJBT0JmZEpQV185Qnl5cnlqeDViNGw1b3VzMTBtanNGUUhZZlpENmF4aklKbWdtYXp1MkVyVDd4VmdXWUlHN0I2SWtCdUZYMEtSeHNfZDJVR080WnhZM2s1MldwbXpqaUNreFJOUTJkSXVpdXk2ZUtVMDZVdFlxUnVoQ1lvV0tLTWpSZXdURXZoRjRDV2tMZEJlOHZ4bE52RUFYZkNLVHhxaEFQS1AyLUcwZXdROUhPcUFZUl83VW5pcldxSUN6c2JyOEJpdmcxdGhBaTZBS3M2WkprWktZZjI4VXVxeEJrVkFPQTk2R3dmYWU1b3hReA?oc=5",
+     "fecha": "2026-12-11T17:00:00+00:00",
+     "medio": "PR Newswire"
     }
    ],
    "motor": "reglas"
@@ -17824,44 +17832,44 @@
    "motor": "reglas"
   },
   {
-   "key": "n:fouraussiestartupsthat",
-   "empresa": "Four Aussie startups that",
+   "key": "n:specialtychemicalsstartupatomgrid",
+   "empresa": "Specialty chemicals startup Atomgrid",
    "sitio_web": null,
    "pais": null,
    "ciudad": null,
    "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 14300000.0,
+   "etapa": "desconocida",
+   "monto_usd": null,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": null,
    "calidad": 5.0,
-   "resumen": "Four Aussie startups that raised $14.3 million this week SmartCompany",
+   "resumen": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital Indian Startup News",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
-   "score": 43,
+   "score": 44,
    "desglose": {
     "geografia": 7.5,
-    "etapa": 7.5,
+    "etapa": 12.5,
     "tecnologia": 7.5,
-    "senal": 10.5,
+    "senal": 6.0,
     "calidad": 10.0
    },
    "prioridad": "C",
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-12-11T05:52:53+00:00",
-   "fecha_evidencia": "2026-12-11T01:12:10+00:00",
-   "ultima_senal": "2026-12-11T01:12:10+00:00",
+   "primera_vista": "2026-12-25T18:44:14+00:00",
+   "fecha_evidencia": "2026-12-24T11:53:18+00:00",
+   "ultima_senal": "2026-12-24T11:53:18+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Four Aussie startups that raised $14.3 million this week",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkR5bW5sRU9FOUNUYkQ1YWsyWUxNZ25tWlhGRXpQUGRYc1dJVGdPV0MyUWM3VFY4SllMelV1eVM4bnFZZkJMTGlnSVFsY21fckdaVWdXUk8tNGFfUzNCc0ZpaFFsNG1aRDR5ZEZ5X2g1YjNsaExPUmVDZXBYVkN6akdTakVjVEZieDZqd0Q0d1B1aHRkQXdEQjVkNU8?oc=5",
-     "fecha": "2026-12-11T01:12:10+00:00",
-     "medio": "SmartCompany"
+     "titulo": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5",
+     "fecha": "2026-12-24T11:53:18+00:00",
+     "medio": "Indian Startup News"
     }
    ],
    "motor": "reglas"
@@ -18034,49 +18042,6 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUJ1ZS1qLUV6VnhNaGlaQjNPMWJfN3NsUVlqRkJhR2ZDR3VHaXJqdDlRV0hCQ29xSHhiQXNCNUlFWTRodUQwN05LN2o5UHpETUh6bklBVXNSMFBIS05UN004ZVJjMWdJVWJNaDZLMURNOGx3QVp5bUZtaTBiOUJXeFczdEVaa3g0MFhicE80UDZrel9sdkc5TE1XZUg0TmlEUGQzQVh5YU52YjVPQnBXRHFUUTlGRk5HYUV0NWFR?oc=5",
      "fecha": "2026-12-20T08:30:17+00:00",
      "medio": "n24.com.tr"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:sliprobotics",
-   "empresa": "Slip Robotics",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 60000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation AI Insider",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-20T17:21:32+00:00",
-   "fecha_evidencia": "2026-12-11T10:17:10+00:00",
-   "ultima_senal": "2026-12-11T10:17:10+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
-     "fecha": "2026-12-11T10:17:10+00:00",
-     "medio": "AI Insider"
     }
    ],
    "motor": "reglas"
@@ -20420,6 +20385,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:fouraussiestartupsthat",
+   "empresa": "Four Aussie startups that",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 14300000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Four Aussie startups that raised $14.3 million this week SmartCompany",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-11T05:52:53+00:00",
+   "fecha_evidencia": "2026-12-11T01:12:10+00:00",
+   "ultima_senal": "2026-12-11T01:12:10+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Four Aussie startups that raised $14.3 million this week",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkR5bW5sRU9FOUNUYkQ1YWsyWUxNZ25tWlhGRXpQUGRYc1dJVGdPV0MyUWM3VFY4SllMelV1eVM4bnFZZkJMTGlnSVFsY21fckdaVWdXUk8tNGFfUzNCc0ZpaFFsNG1aRDR5ZEZ5X2g1YjNsaExPUmVDZXBYVkN6akdTakVjVEZieDZqd0Q0d1B1aHRkQXdEQjVkNU8?oc=5",
+     "fecha": "2026-12-11T01:12:10+00:00",
+     "medio": "SmartCompany"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:worldmechanicsstartup",
    "empresa": "World Mechanics startup",
    "sitio_web": null,
@@ -20501,6 +20509,49 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUw3ZXVwLVNYN240OTVtX24xbE0wY2ZCS1NDaHJnUUxSaTNpdnFiWFJVbnFSbVFaY0NSa1hJZFlKSXhCRUZHcjI3N1BxUjNub2s2M3lSTm5XUUdzRkdBLXJobVQzUjFTVzZmOFJKdl9FUU1iOExxaXF3allwWTVPdC1JRU1wMWpHa0dSSEI1WnJYcEVQbkZ1RWhjcVlxcjlvOVF2MWxfRmhSQWVoWnBwNVUxOXhnRHJOQWJzOVJyVUlQNEFHU1RJNkN6RVhqbm93?oc=5",
      "fecha": "2026-12-07T08:00:00+00:00",
      "medio": "Hydrogen Insight"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:sliprobotics",
+   "empresa": "Slip Robotics",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 60000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-11T10:17:10+00:00",
+   "ultima_senal": "2026-12-11T10:17:10+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
+     "fecha": "2026-12-11T10:17:10+00:00",
+     "medio": "AI Insider"
     }
    ],
    "motor": "reglas"
@@ -21332,15 +21383,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-24T18:44:47+00:00",
+  "actualizado": "2026-12-25T18:44:14+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 100,
+  "calificados_30d": 91,
   "prioridad_a_30d": 13,
-  "incremento_vs_baseline": 1.667,
-  "cumplimiento_meta": 16.67,
-  "total_deals": 446,
-  "total_calificados": 254,
+  "incremento_vs_baseline": 1.517,
+  "cumplimiento_meta": 15.17,
+  "total_deals": 447,
+  "total_calificados": 252,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-10-05": 8,
@@ -21352,12 +21403,12 @@
    "2026-11-16": 20,
    "2026-11-23": 31,
    "2026-11-30": 22,
-   "2026-12-07": 22,
+   "2026-12-07": 20,
    "2026-12-14": 26,
    "2026-12-21": 10
   },
   "por_fuente": {
-   "Google News": 137,
+   "Google News": 135,
    "Get on Board": 99,
    "LatamList": 21,
    "Startups Latam": 13,
@@ -21367,7 +21418,7 @@
   },
   "por_pais": {
    "Chile": 102,
-   "?": 82,
+   "?": 80,
    "México": 19,
    "Argentina": 17,
    "Colombia": 16,
@@ -21381,84 +21432,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-24T22:25:52+00:00",
-    "fin": "2026-11-24T22:26:28+00:00",
-    "senales_crudas": 291,
-    "descartadas_prefiltro": 115,
-    "procesadas": 56,
-    "deals_nuevos": 20,
-    "calificados_nuevos": 11,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 13,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 8,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 200,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 42,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-25T21:40:40+00:00",
     "fin": "2026-11-25T21:41:18+00:00",
@@ -23718,6 +23691,84 @@
       "ok": true,
       "senales": 44,
       "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-25T18:43:07+00:00",
+    "fin": "2026-12-25T18:44:14+00:00",
+    "senales_crudas": 190,
+    "descartadas_prefiltro": 90,
+    "procesadas": 5,
+    "deals_nuevos": 1,
+    "calificados_nuevos": 0,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 13,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 140,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 1,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": false,
+      "senales": 0,
+      "error": "programming: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=100&page=1&expand=%5B%22company%22%5D; data-science-analytics: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=1"
      }
     ]
    }

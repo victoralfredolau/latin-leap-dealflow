@@ -2248,12 +2248,12 @@
   "ultima_senal": "2026-12-10T22:00:18+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12721,12 +12721,12 @@
   "ultima_senal": "2026-12-11T17:29:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15645,12 +15645,12 @@
   "ultima_senal": "2026-12-10T22:23:22+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15990,12 +15990,12 @@
   "ultima_senal": "2026-12-11T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16028,12 +16028,12 @@
   "ultima_senal": "2026-12-10T19:28:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 67,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16149,15 +16149,15 @@
   "ultima_senal": "2026-12-10T23:46:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:agentphone": {
@@ -16286,12 +16286,12 @@
   "ultima_senal": "2026-12-11T01:12:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16323,15 +16323,15 @@
   "ultima_senal": "2026-12-11T00:05:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:japanschart": {
@@ -16432,12 +16432,12 @@
   "ultima_senal": "2026-12-11T17:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16813,12 +16813,12 @@
   "ultima_senal": "2026-12-11T18:07:49+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17596,6 +17596,14 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaU01RWdWNjl0TENiT0JTeEpFandycGxpMzdNVEkzVzBHUS03QXA0ZGh0X3FfYThCdjJ4bVZXeVRxTXdCWnh0aEF1cWFtcnpPVG14S29sMGpUTmdYRGNRTElxb1RLMGtsT0Y1MkljZEl4MmpJNS0yTUIzVFd0T0g1SEV4NGFqY3V6b29EREV1QQ?oc=5",
     "fecha": "2026-12-22T19:21:23+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Fonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ1FYeUltd2RnbS1OUWpQWmhiWVVfM1M1SEpKNnRhenZhX2NfekIyUFNNNHUxRmVYNDFnSllZRnZ0VXVGTjVmcUpXaTJlRWhtYTBES0NITWFSM2FMNVZXWU1kQUc5ZHpWX1A0dmw3Q1pCSDlhNEtwa3hFbjBIei1FZjlTeVV3NldPWDFzWXhmTkgxVjRlYXZBaF8xMi1Jc21fWU9CRnRtMEZMVTcxYlRJVC1fWm9kaDlFT0JSTFBkcVl0OV85OEVnaGxCQTVRZw?oc=5",
+    "fecha": "2026-12-24T16:46:48+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
    }
   ],
   "inversionistas": [],
@@ -17609,7 +17617,7 @@
   "resumen": "Fonder levanta US$500K para vigilar la caja con IA El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T11:33:35+00:00",
-  "ultima_senal": "2026-12-22T19:21:23+00:00",
+  "ultima_senal": "2026-12-24T16:46:48+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 88,
@@ -18365,12 +18373,12 @@
   "ultima_senal": "2026-12-11T10:17:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -19058,12 +19066,12 @@
   "ultima_senal": "2026-12-10T23:31:19+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 86,
+  "score": 84,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "A",
@@ -19322,6 +19330,42 @@
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:specialtychemicalsstartupatomgrid": {
+  "key": "n:specialtychemicalsstartupatomgrid",
+  "primera_vista": "2026-12-25T18:44:14+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5",
+    "fecha": "2026-12-24T11:53:18+00:00",
+    "medio": "Indian Startup News"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Specialty chemicals startup Atomgrid",
+  "etapa": "desconocida",
+  "resumen": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital Indian Startup News",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-24T11:53:18+00:00",
+  "ultima_senal": "2026-12-24T11:53:18+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
    "tecnologia": 7.5,
    "senal": 6.0,
    "calidad": 10.0
