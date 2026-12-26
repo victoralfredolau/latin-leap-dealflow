@@ -3722,81 +3722,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:factorit.com",
-   "empresa": "Factor IT",
-   "sitio_web": "http://www.factorit.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-   "ultima_senal": "2026-12-11T22:52:27+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Factor IT está contratando: Technical Lead Senior, Back-end Java Developer Semisenior, Desarrollador/a Back-end Semi Senior – GCP, Desarrollador/a Full-Stack Senior, Engineering Manager Se",
-     "url": "https://www.getonbrd.com/jobs/qa-funcional-manual-y-automatizacion-factor-it-santiago",
-     "fecha": "2026-10-22T21:22:44+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Factor IT está contratando: Desarrollador SAP ABAP Senior, Desarrollador Back-end Senior, Tech Lead Senior – Riesgo GCP, Desarrollador SAP ABAP Senior, DBA Oracle Middle Bilingüe, SRE Engi",
-     "url": "https://www.getonbrd.com/jobs/sre-engineer-site-reliability-engineer-factor-it-bogota",
-     "fecha": "2026-11-27T21:07:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Factor IT está contratando: Líder Técnico Senior (Tech Lead), Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Tech Lead Senior – Riesgo GCP, Desarrollador Back-end",
-     "url": "https://www.getonbrd.com/jobs/dba-oracle-middle-factor-it-bogota",
-     "fecha": "2026-12-03T21:21:53+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Desarrollador Back-end Senior, Desarrollador SAP ABAP Senior, Arquitecto/a de Integraci",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-factor-it-remote",
-     "fecha": "2026-12-11T22:52:27+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Arquitecto/a de Integraciones – GCP",
-     "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago",
-     "fecha": "2026-12-10T15:38:43+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:lisit.cl",
    "empresa": "Lisit",
    "sitio_web": "https://www.lisit.cl/",
@@ -4877,6 +4802,65 @@
    "motor": "reglas"
   },
   {
+   "key": "d:dynamicdevs.io",
+   "empresa": "Dynamic Devs",
+   "sitio_web": "https://www.dynamicdevs.io",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Desarrollo de software: Auténtico entendimiento y habilitación de la innovación tecnológica",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-11T13:21:52+00:00",
+   "fecha_evidencia": "2026-11-03T14:25:53+00:00",
+   "ultima_senal": "2026-12-24T20:00:50+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Dynamic Devs está contratando: Full-Stack Engineer (TypeScript/React), Full-Stack Engineer (TypeScript/React), QA Automation Engineer",
+     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-remote-cc99",
+     "fecha": "2026-11-03T14:25:53+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Dynamic Devs está contratando: Full-Stack Engineer (TypeScript/React), QA Funcional",
+     "url": "https://www.getonbrd.com/jobs/qa-funcional-dynamic-devs-santiago-0e78",
+     "fecha": "2026-11-12T19:43:53+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Dynamic Devs está contratando: Desarrollador/a Back-end (Java/Python), Desarrollador/a Front-end (React/angular), QA Automation Engineer",
+     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+     "fecha": "2026-12-24T20:00:50+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:albeeware",
    "empresa": "albeeware",
    "sitio_web": null,
@@ -5228,65 +5212,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:magnet.cl",
-   "empresa": "Magnet",
-   "sitio_web": "http://www.magnet.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Magnet es una empresa de ingeniería enfocada en usar software para entregar soluciones de alta calidad a  los problemas de nuestros clientes.  Nos gusta entender sus procesos y necesidades para así entregarles el máximo valor posible.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-24T22:26:28+00:00",
-   "fecha_evidencia": "2026-11-23T21:24:17+00:00",
-   "ultima_senal": "2026-12-12T04:11:17+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React)",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
-     "fecha": "2026-11-23T21:24:17+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Arquitecto / Ingeniero Senior de Infraestructura y Migración",
-     "url": "https://www.getonbrd.com/jobs/arquitecto-ingeniero-senior-de-infraestructura-y-migracion-magnet-santiago",
-     "fecha": "2026-11-27T12:56:13+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Senior Azure DevOps Engineer",
-     "url": "https://www.getonbrd.com/jobs/devops-azure-senior-magnet-santiago",
-     "fecha": "2026-12-12T04:11:17+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:checkr.com",
    "empresa": "Checkr",
    "sitio_web": "https://checkr.com/",
@@ -5399,73 +5324,6 @@
      "titulo": "Apside está contratando: Software Developer con Agentes de IA",
      "url": "https://www.getonbrd.com/jobs/software-developer-con-agentes-de-ia-apside-santiago",
      "fecha": "2026-12-18T20:33:36+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:witi.cl",
-   "empresa": "WiTi",
-   "sitio_web": "http://www.witi.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "WiTi, Tecnología para innovar.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-27T21:16:45+00:00",
-   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-   "ultima_senal": "2026-12-11T21:20:52+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Desarrollador/a Back-end (NestJS / TypeScript), B",
-     "url": "https://www.getonbrd.com/jobs/product-designer-ai-first-mercado-usa-ingles-avanzado-witi-santiago-montevideo",
-     "fecha": "2026-11-25T21:05:58+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce)",
-     "url": "https://www.getonbrd.com/jobs/ui-designer-ai-first-cross-witi-montevideo-santiago",
-     "fecha": "2026-11-30T12:47:50+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "WiTi está contratando: Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce), Ingeniero/a DevOps – Plataforma de Datos (AWS), Ingenier",
-     "url": "https://www.getonbrd.com/jobs/ui-designer-senior-browse-e-commerce-witi-remote",
-     "fecha": "2026-12-09T20:07:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "WiTi está contratando: Desarrollador/a Front-end Senior (Next.JS · React), Desarrollador/a Full-Stack (TypeScript · NestJS · React), Desarrollador/a Full-Stack (NestJS + Angular/React",
-     "url": "https://www.getonbrd.com/jobs/product-owner-ingles-e-commerce-mobile-witi-santiago-montevideo-6843",
-     "fecha": "2026-12-11T21:20:52+00:00",
      "medio": null
     }
    ],
@@ -5697,7 +5555,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-18T17:43:37+00:00",
    "fecha_evidencia": "2026-12-17T03:22:36+00:00",
-   "ultima_senal": "2026-12-17T03:22:36+00:00",
+   "ultima_senal": "2026-12-24T19:55:10+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -5705,6 +5563,14 @@
      "titulo": "CoyanServices está contratando: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo), Data Scientist Senior – AWS / SageMaker / Python, DevOps Senior",
      "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
      "fecha": "2026-12-17T03:22:36+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "CoyanServices está contratando: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo), Data Scientist Senior – AWS / SageMaker / Python, DevOps Senior, Desarrollador Full-Stack – Node.js, R",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-node-js-react-native-y-aws-coyanservices-remote-7b04",
+     "fecha": "2026-12-24T19:55:10+00:00",
      "medio": null
     }
    ],
@@ -6010,6 +5876,81 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "d:factorit.com",
+   "empresa": "Factor IT",
+   "sitio_web": "http://www.factorit.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
+   "ultima_senal": "2026-12-11T22:52:27+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Technical Lead Senior, Back-end Java Developer Semisenior, Desarrollador/a Back-end Semi Senior – GCP, Desarrollador/a Full-Stack Senior, Engineering Manager Se",
+     "url": "https://www.getonbrd.com/jobs/qa-funcional-manual-y-automatizacion-factor-it-santiago",
+     "fecha": "2026-10-22T21:22:44+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Desarrollador SAP ABAP Senior, Desarrollador Back-end Senior, Tech Lead Senior – Riesgo GCP, Desarrollador SAP ABAP Senior, DBA Oracle Middle Bilingüe, SRE Engi",
+     "url": "https://www.getonbrd.com/jobs/sre-engineer-site-reliability-engineer-factor-it-bogota",
+     "fecha": "2026-11-27T21:07:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Líder Técnico Senior (Tech Lead), Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Tech Lead Senior – Riesgo GCP, Desarrollador Back-end",
+     "url": "https://www.getonbrd.com/jobs/dba-oracle-middle-factor-it-bogota",
+     "fecha": "2026-12-03T21:21:53+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Desarrollador Back-end Senior, Desarrollador SAP ABAP Senior, Arquitecto/a de Integraci",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-factor-it-remote",
+     "fecha": "2026-12-11T22:52:27+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Factor IT está contratando: Desarrollador Full-Stack Senior, Desarrollador/a Full-Stack Semi Senior, Arquitecto/a de Integraciones – GCP",
+     "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago",
+     "fecha": "2026-12-10T15:38:43+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "d:rankmi.com",
@@ -7421,57 +7362,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:dynamicdevs.io",
-   "empresa": "Dynamic Devs",
-   "sitio_web": "https://www.dynamicdevs.io",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Desarrollo de software: Auténtico entendimiento y habilitación de la innovación tecnológica",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-11-11T13:21:52+00:00",
-   "fecha_evidencia": "2026-11-03T14:25:53+00:00",
-   "ultima_senal": "2026-11-12T19:43:53+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Dynamic Devs está contratando: Full-Stack Engineer (TypeScript/React), Full-Stack Engineer (TypeScript/React), QA Automation Engineer",
-     "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-remote-cc99",
-     "fecha": "2026-11-03T14:25:53+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Dynamic Devs está contratando: Full-Stack Engineer (TypeScript/React), QA Funcional",
-     "url": "https://www.getonbrd.com/jobs/qa-funcional-dynamic-devs-santiago-0e78",
-     "fecha": "2026-11-12T19:43:53+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:bctecnologia.com",
    "empresa": "BC Tecnología",
    "sitio_web": "http://www.bctecnologia.com",
@@ -7687,6 +7577,65 @@
    "motor": "reglas"
   },
   {
+   "key": "d:magnet.cl",
+   "empresa": "Magnet",
+   "sitio_web": "http://www.magnet.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Magnet es una empresa de ingeniería enfocada en usar software para entregar soluciones de alta calidad a  los problemas de nuestros clientes.  Nos gusta entender sus procesos y necesidades para así entregarles el máximo valor posible.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-24T22:26:28+00:00",
+   "fecha_evidencia": "2026-11-23T21:24:17+00:00",
+   "ultima_senal": "2026-12-12T04:11:17+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React)",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
+     "fecha": "2026-11-23T21:24:17+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Arquitecto / Ingeniero Senior de Infraestructura y Migración",
+     "url": "https://www.getonbrd.com/jobs/arquitecto-ingeniero-senior-de-infraestructura-y-migracion-magnet-santiago",
+     "fecha": "2026-11-27T12:56:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Magnet está contratando: Desarrollador Full-Stack Junior (Python, Django, React), Senior Azure DevOps Engineer",
+     "url": "https://www.getonbrd.com/jobs/devops-azure-senior-magnet-santiago",
+     "fecha": "2026-12-12T04:11:17+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:sonda.com",
    "empresa": "SONDA",
    "sitio_web": "http://sonda.com",
@@ -7869,6 +7818,73 @@
      "titulo": "PS GRUPO HUNTING está contratando: Full-Stack Senior | Java y AngularJS Legacy, Ingeniero/a de Desarrollo de Software .NET",
      "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-b699",
      "fecha": "2026-12-07T18:00:00+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:witi.cl",
+   "empresa": "WiTi",
+   "sitio_web": "http://www.witi.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "WiTi, Tecnología para innovar.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-11-27T21:16:45+00:00",
+   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
+   "ultima_senal": "2026-12-11T21:20:52+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Desarrollador/a Back-end (NestJS / TypeScript), B",
+     "url": "https://www.getonbrd.com/jobs/product-designer-ai-first-mercado-usa-ingles-avanzado-witi-santiago-montevideo",
+     "fecha": "2026-11-25T21:05:58+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "WiTi está contratando: Desarrollador/a Front-end (Angular o React · TypeScript), Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce)",
+     "url": "https://www.getonbrd.com/jobs/ui-designer-ai-first-cross-witi-montevideo-santiago",
+     "fecha": "2026-11-30T12:47:50+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "WiTi está contratando: Desarrollador/a Full-Stack (NestJS + Angular/React), Business Analyst – Digital Analytics (E-commerce), Ingeniero/a DevOps – Plataforma de Datos (AWS), Ingenier",
+     "url": "https://www.getonbrd.com/jobs/ui-designer-senior-browse-e-commerce-witi-remote",
+     "fecha": "2026-12-09T20:07:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "WiTi está contratando: Desarrollador/a Front-end Senior (Next.JS · React), Desarrollador/a Full-Stack (TypeScript · NestJS · React), Desarrollador/a Full-Stack (NestJS + Angular/React",
+     "url": "https://www.getonbrd.com/jobs/product-owner-ingles-e-commerce-mobile-witi-santiago-montevideo-6843",
+     "fecha": "2026-12-11T21:20:52+00:00",
      "medio": null
     }
    ],
@@ -10935,6 +10951,92 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUXNQMWs3WnJHZHJXT2RBc1RZeE16Q3p6UEhENTBuVFdSeE1xZDlYdEFPa1pUelVIWW5aa2tDOWozU3RPUzRnOS0td1poOG1pR2xGZlJ0LUs2akg1UmFsUG56UlJ2d09mMUdtenBockFyaFVkRDNobE84aGlDRGM4YzlvcEtnNE1mcUhneUotalRnb2UyLWc?oc=5",
      "fecha": "2026-12-23T20:00:51+00:00",
      "medio": "Tech In Africa"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:belgradestartuppetrichor",
+   "empresa": "Belgrade AI Start-Up Petrichor",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round www.trendingtopics.eu",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-26T17:42:15+00:00",
+   "fecha_evidencia": "2026-12-23T06:45:00+00:00",
+   "ultima_senal": "2026-12-23T06:45:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QTRJdUplNGx1T1ZvYVY1R2tiSUlkdEtaNjNNbzA4WmdncUVOcmFuekNRRDB0MnhNbzgzaFYwNVV0Yi1XcUh6a3VqMTJyLUwwaWFkdVRDdFZkUC1URDVDV0cxMDloQXpWZmJHOWptblh4bXlmRHc?oc=5",
+     "fecha": "2026-12-23T06:45:00+00:00",
+     "medio": "www.trendingtopics.eu"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:aokefu",
+   "empresa": "Aokefu",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Aokefu raises tens of millions of yuan seed round for climbing robots Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-26T17:42:15+00:00",
+   "fecha_evidencia": "2026-12-25T11:11:17+00:00",
+   "ultima_senal": "2026-12-25T11:11:17+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Aokefu raises tens of millions of yuan seed round for climbing robots",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5",
+     "fecha": "2026-12-25T11:11:17+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -17875,49 +17977,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:blueorigin",
-   "empresa": "Blue Origin",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 10000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Blue Origin levanta US$10.000 millones en su primera ronda El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-12T05:53:13+00:00",
-   "fecha_evidencia": "2026-12-11T19:24:35+00:00",
-   "ultima_senal": "2026-12-11T19:24:35+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Blue Origin levanta US$10.000 millones en su primera ronda",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmx0Vi1DM2hCRjNjbmE0anowdU51SEZTSUJxdzNQa1JQbXJMZHo3bHlzVC0xYXNRcTVhcUEtR0Vwci1jcmhtVnhMMEVUcEpRbjJaLTlDNU1RV3V5TS1GQkI0N0dsNXE4ZUM2RzNTYndoMzlnMnFKWHQ3RDQzOGF1Y05LNmNDVmdxanJVX3p4WGpxUQ?oc=5",
-     "fecha": "2026-12-11T19:24:35+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:runlayer",
    "empresa": "Runlayer",
    "sitio_web": null,
@@ -20471,6 +20530,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:blueorigin",
+   "empresa": "Blue Origin",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 10000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Blue Origin levanta US$10.000 millones en su primera ronda El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-12T05:53:13+00:00",
+   "fecha_evidencia": "2026-12-11T19:24:35+00:00",
+   "ultima_senal": "2026-12-11T19:24:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Blue Origin levanta US$10.000 millones en su primera ronda",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmx0Vi1DM2hCRjNjbmE0anowdU51SEZTSUJxdzNQa1JQbXJMZHo3bHlzVC0xYXNRcTVhcUEtR0Vwci1jcmhtVnhMMEVUcEpRbjJaLTlDNU1RV3V5TS1GQkI0N0dsNXE4ZUM2RzNTYndoMzlnMnFKWHQ3RDQzOGF1Y05LNmNDVmdxanJVX3p4WGpxUQ?oc=5",
+     "fecha": "2026-12-11T19:24:35+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:ukgreenhydrogenstartup",
    "empresa": "UK green hydrogen start-up",
    "sitio_web": null,
@@ -21383,15 +21485,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-25T18:44:14+00:00",
+  "actualizado": "2026-12-26T17:42:15+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 91,
+  "calificados_30d": 88,
   "prioridad_a_30d": 13,
-  "incremento_vs_baseline": 1.517,
-  "cumplimiento_meta": 15.17,
-  "total_deals": 447,
-  "total_calificados": 252,
+  "incremento_vs_baseline": 1.467,
+  "cumplimiento_meta": 14.67,
+  "total_deals": 449,
+  "total_calificados": 254,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-10-05": 8,
@@ -21405,10 +21507,10 @@
    "2026-11-30": 22,
    "2026-12-07": 20,
    "2026-12-14": 26,
-   "2026-12-21": 10
+   "2026-12-21": 12
   },
   "por_fuente": {
-   "Google News": 135,
+   "Google News": 137,
    "Get on Board": 99,
    "LatamList": 21,
    "Startups Latam": 13,
@@ -21418,7 +21520,7 @@
   },
   "por_pais": {
    "Chile": 102,
-   "?": 80,
+   "?": 82,
    "México": 19,
    "Argentina": 17,
    "Colombia": 16,
@@ -21432,84 +21534,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-25T21:40:40+00:00",
-    "fin": "2026-11-25T21:41:18+00:00",
-    "senales_crudas": 284,
-    "descartadas_prefiltro": 114,
-    "procesadas": 34,
-    "deals_nuevos": 16,
-    "calificados_nuevos": 8,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 14,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 8,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 188,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 46,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-26T21:30:18+00:00",
     "fin": "2026-11-26T21:32:10+00:00",
@@ -23769,6 +23793,84 @@
       "ok": false,
       "senales": 0,
       "error": "programming: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=100&page=1&expand=%5B%22company%22%5D; data-science-analytics: 403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=1"
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-26T17:40:18+00:00",
+    "fin": "2026-12-26T17:42:15+00:00",
+    "senales_crudas": 226,
+    "descartadas_prefiltro": 90,
+    "procesadas": 5,
+    "deals_nuevos": 2,
+    "calificados_nuevos": 2,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 13,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": false,
+      "senales": 0,
+      "error": "HTTPSConnectionPool(host='techla.pro', port=443): Read timed out. (read timeout=25)"
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 143,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 1,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 43,
+      "error": null
      }
     ]
    }

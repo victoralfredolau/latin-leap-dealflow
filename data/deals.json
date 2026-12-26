@@ -956,12 +956,12 @@
   "ultima_senal": "2026-12-11T22:52:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7828,6 +7828,14 @@
     "url": "https://www.getonbrd.com/jobs/qa-funcional-dynamic-devs-santiago-0e78",
     "fecha": "2026-11-12T19:43:53+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Dynamic Devs está contratando: Desarrollador/a Back-end (Java/Python), Desarrollador/a Front-end (React/angular), QA Automation Engineer",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+    "fecha": "2026-12-24T20:00:50+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -7842,15 +7850,15 @@
   "resumen": "Desarrollo de software: Auténtico entendimiento y habilitación de la innovación tecnológica",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-03T14:25:53+00:00",
-  "ultima_senal": "2026-11-12T19:43:53+00:00",
+  "ultima_senal": "2026-12-24T20:00:50+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -10120,12 +10128,12 @@
   "ultima_senal": "2026-12-12T04:11:17+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12032,12 +12040,12 @@
   "ultima_senal": "2026-12-11T21:20:52+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16507,12 +16515,12 @@
   "ultima_senal": "2026-12-11T19:24:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17643,6 +17651,14 @@
     "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
     "fecha": "2026-12-17T03:22:36+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "CoyanServices está contratando: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo), Data Scientist Senior – AWS / SageMaker / Python, DevOps Senior, Desarrollador Full-Stack – Node.js, R",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-node-js-react-native-y-aws-coyanservices-remote-7b04",
+    "fecha": "2026-12-24T19:55:10+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -17657,7 +17673,7 @@
   "resumen": "Somos una empresa de desarrollo y consultoría tecnológica especializada en nube, datos e inteligencia artificial. Diseñamos y ejecutamos soluciones que modernizan procesos, optimizan operaciones y aceleran la transformación digital de las o",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T03:22:36+00:00",
-  "ultima_senal": "2026-12-17T03:22:36+00:00",
+  "ultima_senal": "2026-12-24T19:55:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -19371,6 +19387,80 @@
    "calidad": 10.0
   },
   "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:belgradestartuppetrichor": {
+  "key": "n:belgradestartuppetrichor",
+  "primera_vista": "2026-12-26T17:42:15+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QTRJdUplNGx1T1ZvYVY1R2tiSUlkdEtaNjNNbzA4WmdncUVOcmFuekNRRDB0MnhNbzgzaFYwNVV0Yi1XcUh6a3VqMTJyLUwwaWFkdVRDdFZkUC1URDVDV0cxMDloQXpWZmJHOWptblh4bXlmRHc?oc=5",
+    "fecha": "2026-12-23T06:45:00+00:00",
+    "medio": "www.trendingtopics.eu"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Belgrade AI Start-Up Petrichor",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round www.trendingtopics.eu",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T06:45:00+00:00",
+  "ultima_senal": "2026-12-23T06:45:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:aokefu": {
+  "key": "n:aokefu",
+  "primera_vista": "2026-12-26T17:42:15+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Aokefu raises tens of millions of yuan seed round for climbing robots",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5",
+    "fecha": "2026-12-25T11:11:17+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Aokefu",
+  "etapa": "seed",
+  "tecnologia": true,
+  "resumen": "Aokefu raises tens of millions of yuan seed round for climbing robots Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-25T11:11:17+00:00",
+  "ultima_senal": "2026-12-25T11:11:17+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 64,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }
