@@ -17995,6 +17995,14 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWVRaTE5RWJoSWd0dlFKY05fdTJrTHE1X1FNR3pxMUJGQTdBUHZveVBtS3BzU1hzbHFyNGUydUt1WVVFRkZUVGo0OG5CVW5LdjZwNDdDUXROMmNhdGhwakJnQzhvLUdNRXQ2YkhHT1h3MF9oa3l5OWxRVGtTQmUzRzFoby0?oc=5",
     "fecha": "2026-12-22T20:33:22+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Avla, aseguradora chilena, levanta US$47M para ir a EEUU",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOExraHpKSkhfOFFzRTZUM21hd2xybzJfa1Z1bUpTMlJxUzJTdDM2M0RUSk5vamtBMWRXMHo0VUV4Ykh6cGVrSGhLWEVJMmp6TGI1WXRESkhlRXpwcVQwTXFSSEx3VXVXMmp5SjlpRlRid1ktXzJDVWZqMkg5UUlmemZlc0phZUNCclE4Yg?oc=5",
+    "fecha": "2026-12-27T06:06:24+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -18007,7 +18015,7 @@
   "resumen": "Avla raises $47 mn to expand P&C insurance in Latin America and the US Beinsure",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-17T22:29:33+00:00",
-  "ultima_senal": "2026-12-22T20:33:22+00:00",
+  "ultima_senal": "2026-12-27T06:06:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 64,
@@ -19462,5 +19470,79 @@
   },
   "prioridad": "B",
   "en_tesis": true
+ },
+ "n:airwayshield": {
+  "key": "n:airwayshield",
+  "primera_vista": "2026-12-27T18:05:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Airway Shield cierra 350.000 € en una ronda medtech en España para lanzar su dispositivo de intubación",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW9waXl4d1BJSWx3alJicE1hTVl1OTduZy1TRVlGODY5OTZfekxaYXY3bGlsZWNNS20wbm5BZlZycDZELWJNREdrRV9YSDJWalBaa3lnOTFyeE4zYjZnQ1dOd2dyaTlKZ1BmNlVHU2dyaWF2Rl9tTDRkbUY2OHVHUEdR?oc=5",
+    "fecha": "2026-12-27T14:38:15+00:00",
+    "medio": "Merca2.es"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Airway Shield",
+  "etapa": "desconocida",
+  "resumen": "Airway Shield cierra 350.000 € en una ronda medtech en España para lanzar su dispositivo de intubación Merca2.es",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-27T14:38:15+00:00",
+  "ultima_senal": "2026-12-27T14:38:15+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:savitar": {
+  "key": "n:savitar",
+  "primera_vista": "2026-12-27T18:05:45+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Savitar Raises $45 Million to Build an AI Operating System for Energy Utilities",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkl6aTJ1NmIxdTMtblc0U0Zxd0xqNWhyckhMemhqczdMejFHajN2cXdXZWdwWE1sYUFkdDFhd043RU9ubFlTYzdvV094aU1jYjZleU50X2tKT2tpZ3NtckRReXdnNzdCYlJmTFlLd21ublpZd1N6Ti1OOU9IWWxPd0FaMDc4aElCaWtwYnN1cVROcC1DR1lkVmFJaVpkMmQ4azl5RDd4Q0JLZE9HRWZqS1hrNWdnUFZwaWM4cUN1TVFYaU1zNnhVakhyNXAwU2Q5WV9ZX1lLVm9Hdw?oc=5",
+    "fecha": "2026-12-24T16:48:19+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Savitar",
+  "etapa": "serie-b+",
+  "monto_usd": 45000000.0,
+  "tecnologia": true,
+  "resumen": "Savitar Raises $45 Million to Build an AI Operating System for Energy Utilities NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-24T16:48:19+00:00",
+  "ultima_senal": "2026-12-24T16:48:19+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  }
 }

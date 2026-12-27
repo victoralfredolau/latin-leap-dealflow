@@ -12978,7 +12978,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-18T17:43:37+00:00",
    "fecha_evidencia": "2026-12-17T22:29:33+00:00",
-   "ultima_senal": "2026-12-22T20:33:22+00:00",
+   "ultima_senal": "2026-12-27T06:06:24+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -13002,6 +13002,14 @@
      "titulo": "Avla, aseguradora chilena de pymes, levanta US$47M",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWVRaTE5RWJoSWd0dlFKY05fdTJrTHE1X1FNR3pxMUJGQTdBUHZveVBtS3BzU1hzbHFyNGUydUt1WVVFRkZUVGo0OG5CVW5LdjZwNDdDUXROMmNhdGhwakJnQzhvLUdNRXQ2YkhHT1h3MF9oa3l5OWxRVGtTQmUzRzFoby0?oc=5",
      "fecha": "2026-12-22T20:33:22+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Avla, aseguradora chilena, levanta US$47M para ir a EEUU",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOExraHpKSkhfOFFzRTZUM21hd2xybzJfa1Z1bUpTMlJxUzJTdDM2M0RUSk5vamtBMWRXMHo0VUV4Ykh6cGVrSGhLWEVJMmp6TGI1WXRESkhlRXpwcVQwTXFSSEx3VXVXMmp5SjlpRlRid1ktXzJDVWZqMkg5UUlmemZlc0phZUNCclE4Yg?oc=5",
+     "fecha": "2026-12-27T06:06:24+00:00",
      "medio": "El Ecosistema Startup"
     }
    ],
@@ -17977,6 +17985,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:airwayshield",
+   "empresa": "Airway Shield",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Airway Shield cierra 350.000 € en una ronda medtech en España para lanzar su dispositivo de intubación Merca2.es",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-27T18:05:45+00:00",
+   "fecha_evidencia": "2026-12-27T14:38:15+00:00",
+   "ultima_senal": "2026-12-27T14:38:15+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Airway Shield cierra 350.000 € en una ronda medtech en España para lanzar su dispositivo de intubación",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW9waXl4d1BJSWx3alJicE1hTVl1OTduZy1TRVlGODY5OTZfekxaYXY3bGlsZWNNS20wbm5BZlZycDZELWJNREdrRV9YSDJWalBaa3lnOTFyeE4zYjZnQ1dOd2dyaTlKZ1BmNlVHU2dyaWF2Rl9tTDRkbUY2OHVHUEdR?oc=5",
+     "fecha": "2026-12-27T14:38:15+00:00",
+     "medio": "Merca2.es"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:runlayer",
    "empresa": "Runlayer",
    "sitio_web": null,
@@ -18238,6 +18289,49 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2tvOS1pbzJGSlE3eXgtWGkyTHFqTFhSQjJVTnJxNGhhSTRjZTRCWDk2ZTBHaE5Oa3h4ZjU3dnd0YXladmJqTG1MY0dGTGxZMGI5dkZDbDhmSVRnN3RobmJUNGxxSWNSUFoyOUFyM1B1VElPMHBQVTBIZjV3c0dHcDFGTEpyR3lCZHdnNkVRSWp0MTZJTGw4Qg?oc=5",
      "fecha": "2026-12-14T08:00:00+00:00",
      "medio": "Inc.com"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:savitar",
+   "empresa": "Savitar",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 45000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Savitar Raises $45 Million to Build an AI Operating System for Energy Utilities NewsBreak: Local News & Alerts",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 43,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-27T18:05:45+00:00",
+   "fecha_evidencia": "2026-12-24T16:48:19+00:00",
+   "ultima_senal": "2026-12-24T16:48:19+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Savitar Raises $45 Million to Build an AI Operating System for Energy Utilities",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkl6aTJ1NmIxdTMtblc0U0Zxd0xqNWhyckhMemhqczdMejFHajN2cXdXZWdwWE1sYUFkdDFhd043RU9ubFlTYzdvV094aU1jYjZleU50X2tKT2tpZ3NtckRReXdnNzdCYlJmTFlLd21ublpZd1N6Ti1OOU9IWWxPd0FaMDc4aElCaWtwYnN1cVROcC1DR1lkVmFJaVpkMmQ4azl5RDd4Q0JLZE9HRWZqS1hrNWdnUFZwaWM4cUN1TVFYaU1zNnhVakhyNXAwU2Q5WV9ZX1lLVm9Hdw?oc=5",
+     "fecha": "2026-12-24T16:48:19+00:00",
+     "medio": "NewsBreak: Local News & Alerts"
     }
    ],
    "motor": "reglas"
@@ -21485,14 +21579,14 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-26T17:42:15+00:00",
+  "actualizado": "2026-12-27T18:05:45+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 88,
-  "prioridad_a_30d": 13,
-  "incremento_vs_baseline": 1.467,
-  "cumplimiento_meta": 14.67,
-  "total_deals": 449,
+  "calificados_30d": 85,
+  "prioridad_a_30d": 12,
+  "incremento_vs_baseline": 1.417,
+  "cumplimiento_meta": 14.17,
+  "total_deals": 451,
   "total_calificados": 254,
   "conocidos_detectados": 2,
   "por_semana": {
@@ -21534,84 +21628,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-11-26T21:30:18+00:00",
-    "fin": "2026-11-26T21:32:10+00:00",
-    "senales_crudas": 318,
-    "descartadas_prefiltro": 139,
-    "procesadas": 26,
-    "deals_nuevos": 8,
-    "calificados_nuevos": 6,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 12,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 8,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 227,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 3,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 44,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-11-27T21:16:09+00:00",
     "fin": "2026-11-27T21:16:45+00:00",
@@ -23864,6 +23880,84 @@
       "fuente": "Hacker News",
       "ok": true,
       "senales": 6,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 43,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-27T18:03:38+00:00",
+    "fin": "2026-12-27T18:05:45+00:00",
+    "senales_crudas": 232,
+    "descartadas_prefiltro": 90,
+    "procesadas": 9,
+    "deals_nuevos": 2,
+    "calificados_nuevos": 0,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": true,
+      "senales": 13,
+      "error": null
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 141,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 1,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 4,
       "error": null
      },
      {
