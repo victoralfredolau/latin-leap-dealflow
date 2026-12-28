@@ -865,6 +865,14 @@
     "url": "https://www.getonbrd.com/jobs/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526",
     "fecha": "2026-12-07T20:20:14+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "DSAC Chile está contratando: Desarrollador/a Front-end React (Performance), Desarrollador/a Front-end React (Performance), Desenvolvedor(a) Front-end React (Performance), Desarrollador/a Fr",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-front-end-seo-core-web-vitals-dsac-chile-santiago",
+    "fecha": "2026-12-23T14:31:50+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -882,15 +890,15 @@
   "mensaje": "Nos atrae el enfoque de DSAC Chile en IA y automatización para empresas en LATAM. Vemos que están contratando talento senior, lo que sugiere momentum. Nos gustaría conocer la tracción actual y visión de scaling. ¿Disponibles para una conversación en el próximo mes?",
   "razon": "Startup tecnológica chilena con foco en IA, ciberseguridad y automatización; equipo creciente; temas de alto impacto para empresas LATAM.",
   "fecha_evidencia": "2026-10-07T17:08:06+00:00",
-  "ultima_senal": "2026-12-07T20:20:14+00:00",
+  "ultima_senal": "2026-12-23T14:31:50+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 85,
+  "score": 86,
   "desglose": {
    "geografia": 25.0,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 14.0
   },
   "prioridad": "A",
@@ -939,6 +947,14 @@
     "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago",
     "fecha": "2026-12-10T15:38:43+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Full-Stack Senior – Java, Desarrollador/a Salesforce Senior – Financial Services Cloud, Back-end Senior Java / Node.js, Arquitecto/a de Integraciones – GCP, Dev",
+    "url": "https://www.getonbrd.com/jobs/devops-engineer-semi-senior-factor-it-santiago",
+    "fecha": "2026-12-28T22:22:40+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -953,15 +969,15 @@
   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-  "ultima_senal": "2026-12-11T22:52:27+00:00",
+  "ultima_senal": "2026-12-28T22:22:40+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7297,6 +7313,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-mobile-3it-santiago",
     "fecha": "2026-12-07T14:42:11+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "3IT está contratando: Desarrollador Back-end, Desarrollador Full-Stack IA, Desarrollador Full-Stack, Desarrollador Full-Stack Java + AngularJS, QA Funcional (Remplazo), Ingeniero QA",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-qa-3it-santiago-b745",
+    "fecha": "2026-12-24T13:12:28+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -7311,15 +7335,15 @@
   "resumen": "Empresa especializada en desarrollo de software a medida, hunting, ciberseguridad y outsourcing TI estratégico. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-05T18:41:38+00:00",
-  "ultima_senal": "2026-12-07T14:42:11+00:00",
+  "ultima_senal": "2026-12-24T13:12:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7875,6 +7899,14 @@
     "url": "https://www.getonbrd.com/jobs/administrador-servicenow-itsm-itom-bc-tecnologia-santiago",
     "fecha": "2026-11-10T21:38:58+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "BC Tecnología está contratando: Líder Técnico – Node.js / Arquitectura Cloud / IA, Analista Técnico Funcional Oracle Cloud ERP, Analista Técnico Funcional Oracle Cloud ERP, Tech Lead (Full-Sta",
+    "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-sap-bc-tecnologia-santiago",
+    "fecha": "2026-12-21T22:25:44+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -7889,15 +7921,15 @@
   "resumen": "Somos una consultora de TI con personal experto en diferentes áreas de tecnología.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-10T21:38:58+00:00",
-  "ultima_senal": "2026-11-10T21:38:58+00:00",
+  "ultima_senal": "2026-12-21T22:25:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -9687,12 +9719,12 @@
   "ultima_senal": "2026-12-14T20:18:12+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16666,12 +16698,12 @@
   "ultima_senal": "2026-12-14T20:33:10+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16704,12 +16736,12 @@
   "ultima_senal": "2026-12-14T14:48:32+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 62,
+  "score": 61,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16743,12 +16775,12 @@
   "ultima_senal": "2026-12-14T20:29:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -16782,12 +16814,12 @@
   "ultima_senal": "2026-12-14T14:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -19203,12 +19235,12 @@
   "ultima_senal": "2026-12-14T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -19544,5 +19576,193 @@
   },
   "prioridad": "Fuera de tesis",
   "en_tesis": false
+ },
+ "n:beihanglinkeddragonflywingdynamics": {
+  "key": "n:beihanglinkeddragonflywingdynamics",
+  "primera_vista": "2026-12-28T22:29:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Beihang-Linked Dragonfly Wing Dynamics Raises Tens of Millions of RMB in Pre-A+ Round for QT2000 Full-Tilt eVTOL",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tQlExbllWY0s1OURzSk5odEcxb1NuSHFnNzlxa3A4NGh0ejRwMF9nYUVfWVZFVU85dXdwV0dFQlM5WTkwLUxvanhLUGQ4MkxaaEJOSVFIQWRNVFFpSWdubzM3cUE1N0dBem9lX0p0TjJvYTQ?oc=5",
+    "fecha": "2026-12-28T05:00:22+00:00",
+    "medio": "Avi-Go"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Beihang-Linked Dragonfly Wing Dynamics",
+  "etapa": "desconocida",
+  "resumen": "Beihang-Linked Dragonfly Wing Dynamics Raises Tens of Millions of RMB in Pre-A+ Round for QT2000 Full-Tilt eVTOL Avi-Go",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-28T05:00:22+00:00",
+  "ultima_senal": "2026-12-28T05:00:22+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:goodfire": {
+  "key": "n:goodfire",
+  "primera_vista": "2026-12-28T22:29:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Goodfire Raises $200 Million Series C at $2.1 Billion Valuation for AI Interpretability",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHgwQlZlcm55UnlKbnE1T1Vlakl5dkZZMWF3OERQMmtCRW9SdHBvT3Z2dE1PYXpzWXg1QmI3ZEZ6TEt0azRielY3SFF6ZEZiZUZFaEZJYlFqbkVDT0VUUnNHZVNEWWJJcGNhRHRQSDFBQmJvT0lGbXhPRHVwTEtMaERDS2NZOFNJQ3IxZlgzVkVscGRoMEpINllwekx2cUNWY09oeGRYUzVqUkowenNubFQxd3FGQ2dTOTNyTVlULVlIUElXTW9zWHNDN3FrVVhIMWxCVUJMbTl1WmExalgzUmhncw?oc=5",
+    "fecha": "2026-12-25T04:11:32+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Goodfire",
+  "etapa": "serie-b+",
+  "monto_usd": 200000000.0,
+  "tecnologia": true,
+  "resumen": "Goodfire Raises $200 Million Series C at $2.1 Billion Valuation for AI Interpretability NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-25T04:11:32+00:00",
+  "ultima_senal": "2026-12-25T04:11:32+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:defencetechstartupunmannd": {
+  "key": "n:defencetechstartupunmannd",
+  "primera_vista": "2026-12-28T22:29:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5",
+    "fecha": "2026-12-28T08:31:42+00:00",
+    "medio": "https://ascendants.in/"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Defence-Tech Startup UNMANND",
+  "etapa": "seed",
+  "monto_usd": 5000000.0,
+  "tecnologia": true,
+  "resumen": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest https://ascendants.in/",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-28T08:31:42+00:00",
+  "ultima_senal": "2026-12-28T08:31:42+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:halter": {
+  "key": "n:halter",
+  "primera_vista": "2026-12-28T22:29:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Halter Raises $255 Million Series F at $5.3 Billion Valuation for AI Cow Collars",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTWp3OGkwUmVhWl91Uk1PSEIteWpWX2JrRldxaDNSM1c4ZWRvWV9yUGg5S0RySXNCNGlxVXdMcHlIdjBpbFNXNUhGRGY4dWs5QTk2UUdiZG5iRnc1T0t6YlhTV1ZCOUJwLTRmQ2o3MEdnc0dqSnBkdTNIcU4xb01HckE0MHJpUEx0TjlSTnZoQTlOVXB5YVMwLXlIMFdjaUVmd3VVTGlLR2R0NFJYY0JSbk12THp0T19QaTQ0MVcwLUNwTGRySUlBSE5FVXpzWlRibi1XQ3g4bndVZw?oc=5",
+    "fecha": "2026-12-25T03:40:47+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Halter",
+  "etapa": "serie-b+",
+  "monto_usd": 255000000.0,
+  "tecnologia": true,
+  "resumen": "Halter Raises $255 Million Series F at $5.3 Billion Valuation for AI Cow Collars NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-25T03:40:47+00:00",
+  "ultima_senal": "2026-12-25T03:40:47+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 43,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 0.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
+ },
+ "n:turnleafanalytics": {
+  "key": "n:turnleafanalytics",
+  "primera_vista": "2026-12-28T22:29:10+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Turnleaf Analytics Raises $5.1 Million to Forecast Inflation With AI",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdXZRNHBFLTV5aDRuSkM5c1V0Q0xkbnBwaVJON29VQ3RVQUpTQ08wNEF4NWdBenI3cWVIVVgxemNPalQ1VWdISDNGeTRNbWkwNEg0Sk9zXzViUGs5cVRZaDFUUzE2TjlRZUVtTXo1aGUzR1hoeVpzLVRYUmtEYmUtYXpXNVRTejVtcllZVHNfazVkM0lZdmdOR1BlYnZUN09zNWt3THhPakd1aEo4c1BXVHk3Vmp0N2loR0tyeXp6N21BOXBjM05VOHZ0bw?oc=5",
+    "fecha": "2026-12-25T04:10:42+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Turnleaf Analytics",
+  "etapa": "serie-a",
+  "monto_usd": 5100000.0,
+  "tecnologia": true,
+  "resumen": "Turnleaf Analytics Raises $5.1 Million to Forecast Inflation With AI NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-25T04:10:42+00:00",
+  "ultima_senal": "2026-12-25T04:10:42+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
  }
 }
