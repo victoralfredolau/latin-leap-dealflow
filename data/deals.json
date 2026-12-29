@@ -873,6 +873,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-front-end-seo-core-web-vitals-dsac-chile-santiago",
     "fecha": "2026-12-23T14:31:50+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "DSAC Chile está contratando: Desarrollador/a Front-end React (Performance), Desarrollador/a Front-end React (Performance), Desenvolvedor(a) Front-end React (Performance), Desarrollador/a Fr",
+    "url": "https://www.getonbrd.com/jobs/business-analyst-ecosistema-de-apis-dsac-chile-santiago",
+    "fecha": "2026-12-28T23:44:19+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -890,7 +898,7 @@
   "mensaje": "Nos atrae el enfoque de DSAC Chile en IA y automatización para empresas en LATAM. Vemos que están contratando talento senior, lo que sugiere momentum. Nos gustaría conocer la tracción actual y visión de scaling. ¿Disponibles para una conversación en el próximo mes?",
   "razon": "Startup tecnológica chilena con foco en IA, ciberseguridad y automatización; equipo creciente; temas de alto impacto para empresas LATAM.",
   "fecha_evidencia": "2026-10-07T17:08:06+00:00",
-  "ultima_senal": "2026-12-23T14:31:50+00:00",
+  "ultima_senal": "2026-12-28T23:44:19+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 86,
@@ -1363,12 +1371,12 @@
   "ultima_senal": "2026-12-15T06:46:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1959,12 +1967,12 @@
   "ultima_senal": "2026-12-15T13:48:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2395,6 +2403,14 @@
     "url": "https://www.getonbrd.com/jobs/semi-senior-data-engineer-python-bigquery-23people-remote",
     "fecha": "2026-12-23T13:44:29+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "23people está contratando: Semi Senior Java/Python Developer, Semi Senior Data Engineer (Python / Bigquery), Senior Data Scientist",
+    "url": "https://www.getonbrd.com/jobs/senior-data-scientist-23people-remote",
+    "fecha": "2026-12-29T17:03:51+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2409,7 +2425,7 @@
   "resumen": "Básicamente, somos un grupo de geeks apasionados por lo que hacemos: programar y resolver problemas usando tecnología. 🤟",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T13:23:45+00:00",
-  "ultima_senal": "2026-12-23T13:44:29+00:00",
+  "ultima_senal": "2026-12-29T17:03:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -5039,12 +5055,12 @@
   "ultima_senal": "2026-12-15T01:27:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -7805,6 +7821,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-mobile-y-web-react-agilistik-santiago",
     "fecha": "2026-12-15T18:56:09+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Agilistik está contratando: Desarrollador Full-Stack",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-agilistik-santiago-942f",
+    "fecha": "2026-12-29T15:22:47+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -7819,7 +7843,7 @@
   "resumen": "Agilistik Scaled Agile (SAFe) Bronze Partners y ICAgile Partners. Especialistas en agilidad y desarrollo de software. Trabajamos con los clientes más grandes de Chile y LATAM. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-10T15:57:51+00:00",
-  "ultima_senal": "2026-12-15T18:56:09+00:00",
+  "ultima_senal": "2026-12-29T15:22:47+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -12055,6 +12079,14 @@
     "url": "https://www.getonbrd.com/jobs/product-owner-ingles-e-commerce-mobile-witi-santiago-montevideo-6843",
     "fecha": "2026-12-11T21:20:52+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica), Desarrollador/a Back-end – Integraciones (APIs y Eventos), Desarrollador Front-end (Next.JS · Reac",
+    "url": "https://www.getonbrd.com/jobs/ingeniero-a-devops-plataforma-de-datos-aws-witi-santiago",
+    "fecha": "2026-12-29T19:26:47+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -12069,15 +12101,15 @@
   "resumen": "WiTi, Tecnología para innovar.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-25T21:05:58+00:00",
-  "ultima_senal": "2026-12-11T21:20:52+00:00",
+  "ultima_senal": "2026-12-29T19:26:47+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15361,6 +15393,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
     "fecha": "2026-12-08T21:38:16+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Boosmap está contratando: Full-Stack Engineer – Cloud & AI",
+    "url": "https://www.getonbrd.com/jobs/full-stack-engineer-cloud-ai-boosmap-ciudad-de-mexico-santiago",
+    "fecha": "2026-12-08T21:38:16+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -16251,12 +16291,12 @@
   "ultima_senal": "2026-12-15T08:10:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -16939,12 +16979,12 @@
   "ultima_senal": "2026-12-15T19:29:46+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 71,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 13.5,
+   "senal": 12.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17059,12 +17099,12 @@
   "ultima_senal": "2026-12-15T02:54:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 64,
+  "score": 62,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17095,12 +17135,12 @@
   "ultima_senal": "2026-12-15T13:37:01+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17170,15 +17210,15 @@
   "ultima_senal": "2026-12-15T14:43:31+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:ycbackedkara": {
@@ -17207,15 +17247,15 @@
   "ultima_senal": "2026-12-15T16:04:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:retaildatastartupcentercheck": {
@@ -17245,12 +17285,12 @@
   "ultima_senal": "2026-12-15T11:00:43+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17283,12 +17323,12 @@
   "ultima_senal": "2026-12-15T09:38:47+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -17320,12 +17360,12 @@
   "ultima_senal": "2026-12-15T19:02:22+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 36,
+  "score": 34,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -19760,6 +19800,81 @@
    "etapa": 7.5,
    "tecnologia": 15.0,
    "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:aetherquist": {
+  "key": "n:aetherquist",
+  "primera_vista": "2026-12-29T19:57:43+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "AetherQuist Raises Nearly $15 Million Seed to Speed Up AI Chip Connections",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdF9UYk95UUItSnQ1ZG43OHU4SjM3U1kta1hVRUVQSF8tYmh1c2xTcm9md1dKWHprTnhvaVUxUTRqdVFoYmJZdnUyQ0lMcGM4aGFtcUppZTRoUFZKX0FYYTUwNjdEOVQ2bXQxTmtjN3phclFuZFRWcnhwSHc3TWwtWk5lUGk2X05MZjFIcHJ0WVo3Z3VtYU4xLVAzeXNHMmxOOTd6UE5Md3h1NG0tbWRISGhMYkcxYWdlZGI3Qm14WGNWdExILUp4OHRuM2NCa21ZbDZr?oc=5",
+    "fecha": "2026-12-26T18:41:39+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "AetherQuist",
+  "etapa": "seed",
+  "monto_usd": 15000000.0,
+  "tecnologia": true,
+  "resumen": "AetherQuist Raises Nearly $15 Million Seed to Speed Up AI Chip Connections NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-26T18:41:39+00:00",
+  "ultima_senal": "2026-12-26T18:41:39+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:lyyli": {
+  "key": "n:lyyli",
+  "primera_vista": "2026-12-29T19:57:43+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Lyyli AI Raises €160K in Early Funding for Finland",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1od3lGUGZYdGtmSXNZNjU5WVNmN1FuNlBkQ2RtWFo4VlFQZ3hYdWZQNFUtamx3eVcwc0Y0eDR6SFYxcllNcy1LaGh6blZlU21YRmRlX1IxZUhmaWhpSHBNYUUyTkhPTkhjZVo4TmRQVTNiZ2Fx?oc=5",
+    "fecha": "2026-12-29T00:54:57+00:00",
+    "medio": "SaasRise"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Lyyli AI",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Lyyli AI Raises €160K in Early Funding for Finland SaasRise",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-29T00:54:57+00:00",
+  "ultima_senal": "2026-12-29T00:54:57+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "C",
