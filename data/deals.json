@@ -963,6 +963,14 @@
     "url": "https://www.getonbrd.com/jobs/devops-engineer-semi-senior-factor-it-santiago",
     "fecha": "2026-12-28T22:22:40+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Factor IT está contratando: Senior Technical Lead – Node.js, React & GCP, Full-Stack Senior – Java/ Salesforce Maketing Cloud, Desarrollador/a Salesforce Senior – Financial Services Cloud,",
+    "url": "https://www.getonbrd.com/jobs/qa-funcional-senior-microsoft-dynamics-factor-it-santiago",
+    "fecha": "2026-12-30T12:58:00+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -977,7 +985,7 @@
   "resumen": "FactorIT, líder en tecnología con presencia en 8 países, ofrece soluciones en Data y Analytics, Transformación Digital e IA. Únete a un equipo innovador y desafiante que impulsa la transformación tecnológica en grandes empresas.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:22:44+00:00",
-  "ultima_senal": "2026-12-28T22:22:40+00:00",
+  "ultima_senal": "2026-12-30T12:58:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -1442,12 +1450,12 @@
   "ultima_senal": "2026-12-16T18:26:30+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1588,6 +1596,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-mobile-senior-itsmart-santiago",
     "fecha": "2026-12-09T18:17:02+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "ITSMART está contratando: Especialista de Infraestructura (DevOps)",
+    "url": "https://www.getonbrd.com/jobs/especialista-de-infraestructura-devops-itsmart-santiago",
+    "fecha": "2026-12-28T17:34:44+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1602,15 +1618,15 @@
   "resumen": "Somos líderes en tecnología en la región latinoamericana y USA. Destacamos por ser un socio flexible y ágil, ofreciendo productos de calidad que impulsan el éxito de cada organización.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-23T17:08:04+00:00",
-  "ultima_senal": "2026-12-09T18:17:02+00:00",
+  "ultima_senal": "2026-12-28T17:34:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -1813,6 +1829,14 @@
     "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
     "fecha": "2026-12-21T23:02:20+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "BICE VIDA está contratando: Administrador de Sistemas, UI Designer",
+    "url": "https://www.getonbrd.com/jobs/ui-designer-bice-vida-santiago",
+    "fecha": "2026-12-30T21:57:44+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1827,7 +1851,7 @@
   "resumen": "Líderes en el negocio de las aseguradoras en Chile, somos una empresa enfocada en satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. ",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-15T21:07:12+00:00",
-  "ultima_senal": "2026-12-21T23:02:20+00:00",
+  "ultima_senal": "2026-12-30T21:57:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 70,
@@ -7062,12 +7086,12 @@
   "ultima_senal": "2026-12-16T13:02:58+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 74,
+  "score": 72,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 14.0
   },
   "prioridad": "B",
@@ -8847,6 +8871,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-a-devops-direccion-chilecompra-santiago-a4a3",
     "fecha": "2026-11-16T21:32:16+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Dirección ChileCompra está contratando: Desarrollador(a) Full-Stack Senior, Diseñador(a) de Servicios y UX",
+    "url": "https://www.getonbrd.com/jobs/disenador-a-de-servicios-y-ux-direccion-chilecompra-santiago-7b7c",
+    "fecha": "2026-12-30T19:27:16+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -8860,15 +8892,15 @@
   "resumen": "Innovación y Compromiso con impacto público.\n\n\n¡Sé parte de la modernización del Estado en ChileCompra!",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-16T21:32:16+00:00",
-  "ultima_senal": "2026-11-16T21:32:16+00:00",
+  "ultima_senal": "2026-12-30T19:27:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 61,
+  "score": 62,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -12087,6 +12119,14 @@
     "url": "https://www.getonbrd.com/jobs/ingeniero-a-devops-plataforma-de-datos-aws-witi-santiago",
     "fecha": "2026-12-29T19:26:47+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "WiTi está contratando: Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica), Desarrollador/a Back-end – Integraciones (APIs y Eventos), Desarrollador Front-end (Next.JS · Reac",
+    "url": "https://www.getonbrd.com/jobs/qa-mobile-automation-engineer-ios-android-witi-remote",
+    "fecha": "2026-12-29T19:26:47+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -12489,6 +12529,14 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFWcXF0bTFtZDNpR3JMSkNPQWtXU2NOZTVMblViUUc5V3Q3b1NDeEpjNU1mUHJzWmRLNDA0aXgtcnZZaVAzY2hGd2pwMDlGODRLR3hjRDFsemthOTBqVDhmVlRSX3F0S3ZFRjdUMEhXYjdKZW03YnZ5S0g4QXdjRnNHbFZQQQ?oc=5",
     "fecha": "2026-11-19T13:14:28+00:00",
     "medio": "Wamda"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Egypt's Connect Money raises $3.5 million pre-Series A to expand into Saudi Arabia and Morocco",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXZCcVc0aVVOQ1EyQ3BKNkJHRW5lM2pEbnRJbWNONlZlNHdyOXNDaVRIU0hUY2pSVm50Vzh5bG5YMEV1Tjg3Mm8ySHVqYmxveWhtWUpILTZIZnB6NmxsbXBGV0IzRmcwWjBmLWxRYTBtTzRFZFNReUUxc091VF9PT1o5WkNvdnVkcFczbjR4cVFrR1VuNUlMRkdCVzJYRWU4eFR6SEhVcWtibTBqQWJJdGVmWGo2X0w2OFFBTy1kTQ?oc=5",
+    "fecha": "2026-12-21T08:00:00+00:00",
+    "medio": "Tech In Africa"
    }
   ],
   "inversionistas": [],
@@ -12501,19 +12549,20 @@
   "resumen": "Egypt's Connect Money raises $3.5 million pre-Series A Wamda",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-11-19T13:14:28+00:00",
-  "ultima_senal": "2026-11-19T13:14:28+00:00",
+  "ultima_senal": "2026-12-21T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 42,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
-   "tecnologia": 7.5,
-   "senal": 9.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
    "calidad": 10.0
   },
   "prioridad": "C",
-  "en_tesis": true
+  "en_tesis": true,
+  "tecnologia": true
  },
  "d:cenacgroup.cl": {
   "key": "d:cenacgroup.cl",
@@ -17025,12 +17074,12 @@
   "ultima_senal": "2026-12-16T10:39:08+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17173,12 +17222,12 @@
   "ultima_senal": "2026-12-15T23:06:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17397,15 +17446,15 @@
   "ultima_senal": "2026-12-15T23:44:16+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "d:outliers.capital": {
@@ -17436,12 +17485,12 @@
   "ultima_senal": "2026-12-16T17:29:26+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17473,12 +17522,12 @@
   "ultima_senal": "2026-12-16T08:33:25+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17510,12 +17559,12 @@
   "ultima_senal": "2026-12-16T16:51:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 51,
+  "score": 50,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17546,12 +17595,12 @@
   "ultima_senal": "2026-12-16T08:59:44+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -18846,6 +18895,14 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjhPc1owa3Vka19PSG1NaDhOaVdoWTJKa1Y3YTBkUW90VjltOXktRmZ1c2JKTFg3Q2owMVJLQmxtLXdXN3QwaW42MVhoZFVHa0pvd0E3aV9YR19FUFppMFZBZnpfZTR2V2p2UEJDbFhTZi0zVlhXdFlIVVBjV2tDMg?oc=5",
     "fecha": "2026-12-22T02:36:27+00:00",
     "medio": "El Ecosistema Startup"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Startups de Medellín levantan US$340M en 2026",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHhCOWM4MTRPNW1tZkdTUlVZOXBRUEdMdHo1SExVZXE4VWNjTEhFSDdlbF9oTEY0VkVfOFZKd2hpemlMWko0MFcwZ3E0aC1tVVFmVlp4ZG5DQ1pQMWxoUWJTd2o4X0hqRjdHTHg0S0Q2Y1ozNE1zWkFIVFJXVy1WdWQzMA?oc=5",
+    "fecha": "2026-12-30T17:06:33+00:00",
+    "medio": "El Ecosistema Startup"
    }
   ],
   "inversionistas": [],
@@ -18859,7 +18916,7 @@
   "resumen": "Startups de Medellín levantan US$340M en 2026 El Ecosistema Startup",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-22T02:36:27+00:00",
-  "ultima_senal": "2026-12-22T02:36:27+00:00",
+  "ultima_senal": "2026-12-30T17:06:33+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 53,
@@ -19123,12 +19180,12 @@
   "ultima_senal": "2026-12-16T13:38:04+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 56,
+  "score": 54,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -19702,20 +19759,28 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5",
     "fecha": "2026-12-28T08:31:42+00:00",
     "medio": "https://ascendants.in/"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Defence tech startup Unmannd raises $5 million in seed round led by Accel",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbzQxZWp0anBwR3FCOXh1ZFhhZDR2UVBnNDRHMUZYVURLOW1RVzRaQnYxSUl5U2ZJYjJlbFZZTlpnbmJUdlBJLUJYVmpzaFB5eFNLdnJvRkpPa1lpU1VhX1YtNk96dVpucVBYbGh5M1NSWHkyeU5Bb0p0MkptdzN2cm9POHFsMjlISlB3em1FeTY0X09qcmMtZVJPVFVnN21RZ3cwSWhDQ3BEdjFycHVsMmZ6X05TYXFzNVBQMW80dXI3eURhTmxVWG1DWk5md2FsbnZtclhnTdIB3AFBVV95cUxQWk9jdFpxS3FSSFFBUk55Q3RpZTRRaXhVRWM2Sm90LUNsQmdZOE03RE51SDVTbGR2enZ1TjNTVldLRmdpV19FVFFLdko0blJONXVYOTQxNFVhQk1tWDNZWWN6ZWNwZlRXNV95c3U1Z09KVFdXRjNoamlQZVFMYTBhRFdyUXNNV0ljeUszM0dQa182cnM0Ym1xaU9keE5BcjF1YXpGVjMwNE1adExnS1llU1NoRXctUnNvLW9ERlYyb0tUME5MNmowS2VrN21hVjY3bEhvd2tuc0dPQ2ZN?oc=5",
+    "fecha": "2026-12-28T09:30:30+00:00",
+    "medio": "The Economic Times"
    }
   ],
   "inversionistas": [],
   "fundadores": [],
   "calidad": 5.0,
   "motor": "reglas",
-  "empresa": "Defence-Tech Startup UNMANND",
+  "empresa": "Defence tech startup Unmannd",
   "etapa": "seed",
   "monto_usd": 5000000.0,
   "tecnologia": true,
   "resumen": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest https://ascendants.in/",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-28T08:31:42+00:00",
-  "ultima_senal": "2026-12-28T08:31:42+00:00",
+  "ultima_senal": "2026-12-28T09:30:30+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -19867,6 +19932,266 @@
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-29T00:54:57+00:00",
   "ultima_senal": "2026-12-29T00:54:57+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 51,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 15.0,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:mainrose": {
+  "key": "n:mainrose",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Mainrōse Raises $1.6 Million Seed From Unilever Ventures for Fragrance-First Body Care",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdzZpTFJkTjdiRmlKX3VuM1k1UE5GekNMWV9mY19WbzhjT211cnNWa0lOdlVSVkE5U0cyZ1lWcUhxWGpzZXFWaUhkXzMyb2pSSllEVW9rVzU4Unk4bWtOeU8zdWhEeXRvTmZpQ0VzdWl1STJHY2pxTDltMFRhaGtTcWFtYUZWdUwwdmNCWk1TU1FFU0hDamgybWZESnNHREFfMlVkRTJEbi00SXltd081WmZ0Y2F0LWtWOFFiOFZsVFdxdkNyOHZGcmZWd2ktZWFkZVV4OVpuZjJrWFl1V1ZNRTQ2NA?oc=5",
+    "fecha": "2026-12-25T23:35:49+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Mainrōse",
+  "etapa": "seed",
+  "monto_usd": 1600000.0,
+  "resumen": "Mainrōse Raises $1.6 Million Seed From Unilever Ventures for Fragrance-First Body Care NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-25T23:35:49+00:00",
+  "ultima_senal": "2026-12-25T23:35:49+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:pakistanifoundedstartup": {
+  "key": "n:pakistanifoundedstartup",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Pakistani-founded AI startup secures $4 million in seed funding, plans over 50 tech jobs in Pakistan",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbTRsaDdLaVptdGlEMDAzQ01tNFN3VjlnWDZFdFFPZFpFUVlOcmkxbmxvbkduaERkaV9pN1M5d2dBWDRMYWJ2TmxOMk1QaUVwQm91T3pLTVRPdllqMDFvZ0lMTXVQajZObHBoa281RE5IOW9BLXRRUXk2NF9ialVXMnFDUVlRWXBDdloxcWJJOUZsdzAwOFhoV1JfNEdLTm5Idm5FeHB1bVozeGduZ0xTVnpiNzNfUHFRWHBEUURQSmZFc0hZYTRMajd3UUtmek5rZElyR3FR?oc=5",
+    "fecha": "2026-12-27T09:28:31+00:00",
+    "medio": "Arab News PK"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Pakistani-founded AI startup",
+  "etapa": "seed",
+  "monto_usd": 4000000.0,
+  "tecnologia": true,
+  "resumen": "Pakistani-founded AI startup secures $4 million in seed funding, plans over 50 tech jobs in Pakistan Arab News PK",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-27T09:28:31+00:00",
+  "ultima_senal": "2026-12-27T09:28:31+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:autofac": {
+  "key": "n:autofac",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eWlTdjlUZUVYeWdQZjdLeHN1dHRCdzM2VVljT01BUGZXNEMwYnJ6OVNmbThjWEVNbDBiNTZlRzNUUnY5ekx4ZGYyYUJNMndFVGxydzkyTjB6ZmlfOFlhVXZIcnlMem1FN09YZzNKTEhXbl90R2c?oc=5",
+    "fecha": "2026-12-17T08:00:00+00:00",
+    "medio": "BigGo Finance"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Autofac",
+  "etapa": "serie-a",
+  "monto_usd": 4500000.0,
+  "tecnologia": true,
+  "resumen": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers BigGo Finance",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-17T08:00:00+00:00",
+  "ultima_senal": "2026-12-17T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:oori": {
+  "key": "n:oori",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "OORI Raises Seven-Figure Round to Open Saudi Private Markets to More Investors",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmtEamwxTVRZZUctSlI5NWdXOHFGdXIyWFVibXNXRDE3MWhENmZmNGJmSTVkV3lyWGJTcW1JTlE5UHFfZV9VX0JkSmtMLW1aTzJ5dE9hN2FDNG5UUE5jRW5qU1ltRHk3cnY5Sm5CVE14bFMwY1BOdndKNldGRnY2dW03cXhJN0xSMUtrSzVnS3UwUjYzbzk4dlh0OGs0cDR2R3lnZ3lyYXU?oc=5",
+    "fecha": "2026-12-22T08:00:00+00:00",
+    "medio": "Arageek"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "OORI",
+  "etapa": "desconocida",
+  "resumen": "OORI Raises Seven-Figure Round to Open Saudi Private Markets to More Investors Arageek",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T08:00:00+00:00",
+  "ultima_senal": "2026-12-22T08:00:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:tunablebiosystems": {
+  "key": "n:tunablebiosystems",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Tunable Biosystems Raises Pre-Seed Funding Led by Kakao Ventures and Others",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iSE1TWmt2eEEzVksyQjRRNmFtT1VWLVl4TkN1LXEwNEtvZmt1b3RUSEQ3bU9Ja2JCdGlSWldQZDBtU3MwamdzdGVXMjB1MTlPM0J3?oc=5",
+    "fecha": "2026-12-30T00:53:40+00:00",
+    "medio": "매일경제"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Tunable Biosystems",
+  "etapa": "pre-seed",
+  "resumen": "Tunable Biosystems Raises Pre-Seed Funding Led by Kakao Ventures and Others 매일경제",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-30T00:53:40+00:00",
+  "ultima_senal": "2026-12-30T00:53:40+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 56,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:peptidus": {
+  "key": "n:peptidus",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Peptidus raises $1.5M seed to design animal-health peptides with AI",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjRFcENmckpmTF9FX29TWmp0WXJGUnNVbFpSZS0wb1lLclNQQTVxY3Q3Undieko2Y0xzdXBpckxWX0JwUjdNbHZmWkk5Z1pVbk5ZM1NqUnFXb1h5Zk0wNmluWktoQVV5R2xZM3VkY1VKSlgxX3pmVndycnhRalcwLTU5WTdwVS1qcllEaWo5bzgwdVZiRHM5azYwbEttNXk1VVE?oc=5",
+    "fecha": "2026-12-30T13:42:08+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Peptidus",
+  "etapa": "seed",
+  "monto_usd": 1500000.0,
+  "tecnologia": true,
+  "resumen": "Peptidus raises $1.5M seed to design animal-health peptides with AI Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-30T13:42:08+00:00",
+  "ultima_senal": "2026-12-30T13:42:08+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:vocals": {
+  "key": "n:vocals",
+  "primera_vista": "2026-12-30T23:44:04+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vocals raises €1.3M for its voice AI agent for maintenance techs",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXZYVHFxWG1xdjk4TkprRkVObHVkWk00Yy0tWTlNQjZzMVdXT0xwNGUtYWZHUUZNSEtOUVhEOE16VWptMG9lWlRWVWE4dFhiYVBUUXZvU2NsOUg1SndodnNjN2RHa04wLXd5N0RCSE42VnR4RFVzUWhNRWNkUGEwbGtRNXY5SmJWcEVKWUpRUkFxRUFsMkVmcGNqQlVmZw?oc=5",
+    "fecha": "2026-12-30T16:58:45+00:00",
+    "medio": "Dealroom"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Vocals",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Vocals raises €1.3M for its voice AI agent for maintenance techs Dealroom",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-30T16:58:45+00:00",
+  "ultima_senal": "2026-12-30T16:58:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 51,
