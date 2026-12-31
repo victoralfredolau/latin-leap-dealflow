@@ -1362,6 +1362,14 @@
     "url": "https://www.getonbrd.com/jobs/senior-frontend-developer-ux-growth-y-conversion-niuro-remote",
     "fecha": "2026-12-15T06:46:13+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Niuro está contratando: GTM Engineer, Back-end Developer, Founding Engineer, Lead Front-end Engineer (React/.NET), Lead .NET Back-end Engineer (Platform Migration), Lead AWS Infrastruc",
+    "url": "https://www.getonbrd.com/jobs/ai-engineer-product-quality-niuro-remote",
+    "fecha": "2026-12-31T15:59:24+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -1376,15 +1384,15 @@
   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-  "ultima_senal": "2026-12-15T06:46:13+00:00",
+  "ultima_senal": "2026-12-31T15:59:24+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2249,12 +2257,12 @@
   "ultima_senal": "2026-12-17T18:40:52+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -2482,6 +2490,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollad-r-mobile-mediastream-remote",
     "fecha": "2026-11-24T16:28:46+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "Mediastream está contratando: Operador de Monitoreo",
+    "url": "https://www.getonbrd.com/jobs/operador-de-monitoreo-mediastream-bogota-e1ad",
+    "fecha": "2026-12-11T22:03:13+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2496,7 +2512,7 @@
   "resumen": "Más de 18 años liderando la tecnología streaming, trabajando con grandes empresas y broadcasters en todo el mundo.\n",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-21T19:04:14+00:00",
-  "ultima_senal": "2026-11-24T16:28:46+00:00",
+  "ultima_senal": "2026-12-11T22:03:13+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -17633,12 +17649,12 @@
   "ultima_senal": "2026-12-17T11:51:22+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17671,12 +17687,12 @@
   "ultima_senal": "2026-12-17T16:36:38+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -17836,12 +17852,12 @@
   "ultima_senal": "2026-12-17T13:58:39+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17875,12 +17891,12 @@
   "ultima_senal": "2026-12-17T11:08:06+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -19144,15 +19160,15 @@
   "ultima_senal": "2026-12-17T14:06:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "n:spacerelays": {
@@ -20047,12 +20063,12 @@
   "ultima_senal": "2026-12-17T08:00:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -20179,6 +20195,14 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXZYVHFxWG1xdjk4TkprRkVObHVkWk00Yy0tWTlNQjZzMVdXT0xwNGUtYWZHUUZNSEtOUVhEOE16VWptMG9lWlRWVWE4dFhiYVBUUXZvU2NsOUg1SndodnNjN2RHa04wLXd5N0RCSE42VnR4RFVzUWhNRWNkUGEwbGtRNXY5SmJWcEVKWUpRUkFxRUFsMkVmcGNqQlVmZw?oc=5",
     "fecha": "2026-12-30T16:58:45+00:00",
     "medio": "Dealroom"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vocals raises $1.4 million to expand its voice AI copilot for technicians",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
+    "fecha": "2026-12-31T17:02:17+00:00",
+    "medio": "SaasRise"
    }
   ],
   "inversionistas": [],
@@ -20186,12 +20210,90 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Vocals",
-  "etapa": "desconocida",
+  "etapa": "seed",
   "tecnologia": true,
   "resumen": "Vocals raises €1.3M for its voice AI agent for maintenance techs Dealroom",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-30T16:58:45+00:00",
-  "ultima_senal": "2026-12-30T16:58:45+00:00",
+  "ultima_senal": "2026-12-31T17:02:17+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true,
+  "monto_usd": 1400000.0
+ },
+ "d:callbook.ai": {
+  "key": "d:callbook.ai",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Y Combinator",
+    "tipo": "aceleradora",
+    "titulo": "Callbook AI (Summer 2026) — AI collections agency for late stage portfolios",
+    "url": "https://www.ycombinator.com/companies/callbook-ai",
+    "fecha": "2026-08-18T03:17:57+00:00",
+    "medio": null
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 6.5,
+  "motor": "reglas",
+  "empresa": "Callbook AI",
+  "sitio_web": "https://callbook.ai",
+  "pais": "Colombia",
+  "sector": "B2B",
+  "etapa": "pre-seed",
+  "tecnologia": true,
+  "resumen": "Callbook AI is a collections agency operated by AI. We collect late stage portfolios by finding, contacting and negotiating with borrowers.",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-08-18T03:17:57+00:00",
+  "ultima_senal": "2026-08-18T03:17:57+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 87,
+  "desglose": {
+   "geografia": 25.0,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 9.0,
+   "calidad": 13.0
+  },
+  "prioridad": "A",
+  "en_tesis": true
+ },
+ "n:barcelonabasedvocals": {
+  "key": "n:barcelonabasedvocals",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVpOUlRXZURpZGJ2WWZtejZyMHVPamhfT08tT0dNNlpiaVFHeVFHZURHUW9mOGhMUlo1bjhGY1hZZTIwcWx5MTFxZ1Jidlc4T1JrWDd3YjE2VlhOZ2w5bnB0MzUzZEM4Q21xajBxd1FfZk5LMFo2WkYtTjRrOFVnRmItbDFBOEJhUVQyTTl1LUFwZVcyN29ES1l2ckw1a3lFVlIza1dEb18yQWtDR2VqV2d2N1ByUmhOanUxWV9FcDBKWVRnQVFjSHhNNzdKaG0zZjVINDVnamI?oc=5",
+    "fecha": "2026-12-31T12:06:06+00:00",
+    "medio": "EU-Startups"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Barcelona-based Vocals",
+  "etapa": "desconocida",
+  "tecnologia": true,
+  "resumen": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians EU-Startups",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-31T12:06:06+00:00",
+  "ultima_senal": "2026-12-31T12:06:06+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 51,
@@ -20203,6 +20305,155 @@
    "calidad": 10.0
   },
   "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:kauel": {
+  "key": "n:kauel",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Kauel levanta 28 millones en una ronda que duplica su valoración y la acerca al unicornio latinoamericano",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NN1UyM1ZjTzkxUks3MmxZeGctNWxHRGFKVG0xX3o2ZUhTRDBObFIzeC1TdlUxTjROUXltX1dzOVNuXzFlN1lwNkR6Z3BhdmMtQTBQczE3SWwwUGk5ZjYyTVZYazJPejNQNjNhM3Zpemw5NmFUUWxMb19zdmpZVGc?oc=5",
+    "fecha": "2026-12-31T15:34:00+00:00",
+    "medio": "Merca2.es"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Kauel",
+  "etapa": "desconocida",
+  "resumen": "Kauel levanta 28 millones en una ronda que duplica su valoración y la acerca al unicornio latinoamericano Merca2.es",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-31T15:34:00+00:00",
+  "ultima_senal": "2026-12-31T15:34:00+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 44,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 12.5,
+   "tecnologia": 7.5,
+   "senal": 6.0,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:trivore": {
+  "key": "n:trivore",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Trivore Raises $9.6 Million From Viking Growth to Manage AI Agent Identities",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZFVoaVVYbkZMQUg1ajQ5SnBlSHduRVdWT3pKNXVkOTQtczhBOWNMTEU3NFdBWkg3djE5bjgxZjcxdlJZc3JGa0hDMkFSamctRHY3ZmdJVmFEbWtxQ0ptZXdWTnFOUTZRTDltMTI0cUNTZjVsN3JPMU5pVzNhTkk3aGF3cER1cS16TjAzTW5BRklLUFFDdzJzNnpiUE51SmVsbG1JWjk3U1hheW0zVDZvNEg0cmtZNzVNSWt4VEZmZEZVdXMtU3RKU2dnelV3NE4zd2k3Z2Zn?oc=5",
+    "fecha": "2026-12-28T11:30:14+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Trivore",
+  "etapa": "serie-a",
+  "monto_usd": 9600000.0,
+  "tecnologia": true,
+  "resumen": "Trivore Raises $9.6 Million From Viking Growth to Manage AI Agent Identities NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-28T11:30:14+00:00",
+  "ultima_senal": "2026-12-28T11:30:14+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 50,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 7.5,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "C",
+  "en_tesis": true
+ },
+ "n:nectarfi": {
+  "key": "n:nectarfi",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "NectarFi Lands $170K Pre-Seed To Address Fragmentation In Crypto Markets",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTUVHM2hPd1RUeS0xd09WaExRcGFsRkhyODIwT0FScHRyT1lSNkhSemVVd0xkNUF4R1g5Mk51eVc2OTBfaGRfR280RE5uLWJLcVd2TGJTTjFnZkJDQzBsREZEd1dMYjlTOEs2VVVUS0xINVM0?oc=5",
+    "fecha": "2026-12-23T08:47:49+00:00",
+    "medio": "Tech Build Africa"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "NectarFi",
+  "etapa": "pre-seed",
+  "monto_usd": 170000.0,
+  "tecnologia": true,
+  "resumen": "NectarFi Lands $170K Pre-Seed To Address Fragmentation In Crypto Markets Tech Build Africa",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-23T08:47:49+00:00",
+  "ultima_senal": "2026-12-23T08:47:49+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:saudispiceplatform": {
+  "key": "n:saudispiceplatform",
+  "primera_vista": "2026-12-31T19:50:46+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Saudi SPICE platform raises $10 million in pre-seed funding round",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2UySkpVVEo3UFpCNExDZmVPRFdLM3Z0Rm12b2o5Z2d6STZUOUZJZWtmOTZSRS1vbVRCX3hCRE04SGZWTkIyZDlXNVNtd25XdWdqM0hQTG9CYWpMWXV4OHJLY0pBSjBBcWt1a1hvMG9vYUd2WVBwcERuY2h3QzdiVjRUaEtNRy1QZEs4LVg2Wl93TjFrV2JSSEpMZ3B0UQ?oc=5",
+    "fecha": "2026-12-22T09:14:12+00:00",
+    "medio": "entARABI"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Saudi SPICE platform",
+  "etapa": "pre-seed",
+  "monto_usd": 10000000.0,
+  "resumen": "Saudi SPICE platform raises $10 million in pre-seed funding round entARABI",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-22T09:14:12+00:00",
+  "ultima_senal": "2026-12-22T09:14:12+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 60,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
   "en_tesis": true
  }
 }

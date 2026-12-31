@@ -1935,6 +1935,49 @@
    "motor": "reglas"
   },
   {
+   "key": "d:callbook.ai",
+   "empresa": "Callbook AI",
+   "sitio_web": "https://callbook.ai",
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": "B2B",
+   "etapa": "pre-seed",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 6.5,
+   "resumen": "Callbook AI is a collections agency operated by AI. We collect late stage portfolios by finding, contacting and negotiating with borrowers.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 87,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 13.0
+   },
+   "prioridad": "A",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-08-18T03:17:57+00:00",
+   "ultima_senal": "2026-08-18T03:17:57+00:00",
+   "senales": [
+    {
+     "fuente": "Y Combinator",
+     "tipo": "aceleradora",
+     "titulo": "Callbook AI (Summer 2026) — AI collections agency for late stage portfolios",
+     "url": "https://www.ycombinator.com/companies/callbook-ai",
+     "fecha": "2026-08-18T03:17:57+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:dsac.ai",
    "empresa": "DSAC Chile",
    "sitio_web": "https://dsac.ai/",
@@ -3869,6 +3912,97 @@
    "motor": "reglas"
   },
   {
+   "key": "d:niuro.io",
+   "empresa": "Niuro",
+   "sitio_web": "https://niuro.io/",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
+   "ultima_senal": "2026-12-31T15:59:24+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: GTM Engineer, Senior Back-end Developer (.NET), AWS Infrastructure Engineer, AI Infrastructure Platform Engineer, Senior Cloud Engineer, Senior Web Designer & D",
+     "url": "https://www.getonbrd.com/jobs/web-designer-design-first-react-typescript-niuro-remote",
+     "fecha": "2026-10-22T21:15:48+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Front-end Engineer (React), Senior .NET Back-end Engineer (Modern Platform), Senior .NET Back-end Developer (Legacy",
+     "url": "https://www.getonbrd.com/jobs/access-network-engineer-gpon-ftth-niuro-san-salvador",
+     "fecha": "2026-11-27T19:49:23+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET)",
+     "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
+     "fecha": "2026-11-27T19:49:23+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer",
+     "url": "https://www.getonbrd.com/jobs/senior-data-engineer-niuro-remote-d443",
+     "fecha": "2026-12-01T16:28:26+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer, Member of Technical Staff (Infrastructure)",
+     "url": "https://www.getonbrd.com/jobs/member-of-technical-staff-infrastructure-niuro-san-francisco-ca",
+     "fecha": "2026-12-10T16:47:36+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer, Lead AWS Infrastructure Engineer, DevOps / Platform Engineer, Member of Technical Staff (Infrastruct",
+     "url": "https://www.getonbrd.com/jobs/senior-frontend-developer-ux-growth-y-conversion-niuro-remote",
+     "fecha": "2026-12-15T06:46:13+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Niuro está contratando: GTM Engineer, Back-end Developer, Founding Engineer, Lead Front-end Engineer (React/.NET), Lead .NET Back-end Engineer (Platform Migration), Lead AWS Infrastruc",
+     "url": "https://www.getonbrd.com/jobs/ai-engineer-product-quality-niuro-remote",
+     "fecha": "2026-12-31T15:59:24+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:itsmartglobal.com",
    "empresa": "ITSMART",
    "sitio_web": "https://itsmartglobal.com",
@@ -4060,89 +4194,6 @@
     }
    ],
    "motor": "llm"
-  },
-  {
-   "key": "d:grupomariposa.com",
-   "empresa": "Grupo Mariposa",
-   "sitio_web": "https://grupomariposa.com/",
-   "pais": "Guatemala",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
-   "ultima_senal": "2026-12-17T18:40:52+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Arquitecto de Datos (Data & AI), Data Engineer Senior, QA Manual Tester, Front-end Android Sr",
-     "url": "https://www.getonbrd.com/jobs/front-end-android-sr-grupo-mariposa-remote-bfe3",
-     "fecha": "2026-10-22T18:29:25+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Head of Enterprise Architecture & Integration, Arquitecto de Datos (Data & AI), QA Manual Tester",
-     "url": "https://www.getonbrd.com/jobs/qa-tester-grupo-mariposa-remote-8728",
-     "fecha": "2026-10-28T15:17:11+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead",
-     "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
-     "fecha": "2026-11-24T15:45:05+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
-     "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
-     "fecha": "2026-11-30T18:59:24+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
-     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
-     "fecha": "2026-12-02T23:06:51+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Grupo Mariposa está contratando: Site Reliability Engineer Jr, QA Automation Team Lead",
-     "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
-     "fecha": "2026-12-17T18:40:52+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
   },
   {
    "key": "d:23people.io",
@@ -5480,92 +5531,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:continuumhq.com",
-   "empresa": "Continuum",
-   "sitio_web": "http://www.continuumhq.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Somos una consultora dedicada a crear productos digitales y servicios innovadores. Nos mueve la búsqueda de excelencia, la curiosidad, la experimentación y una rebeldía inteligente para desafiar la forma tradicional de hacer las cosas.\n",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-17T13:58:39+00:00",
-   "ultima_senal": "2026-12-17T13:58:39+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Continuum está contratando: Tech Lead Salesforce Senior, Tech Lead SAP BTP Senior, Tech Lead Android Semi Senior (Kotlin)",
-     "url": "https://www.getonbrd.com/jobs/tech-lead-android-senior-kotlin-continuum-santiago",
-     "fecha": "2026-12-17T13:58:39+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:crossjoin.pt",
-   "empresa": "Crossjoin Solutions",
-   "sitio_web": "https://www.crossjoin.pt/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "We are Experts in IT Performance Optimization. Crossjoin is a technology consulting company founded in 2009, composed by a specialized team and present in several countries. We are specialists in optimizing information systems",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-17T11:08:06+00:00",
-   "ultima_senal": "2026-12-17T11:08:06+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Crossjoin Solutions está contratando: Oracle DBA Performance, OCI & Multicloud",
-     "url": "https://www.getonbrd.com/jobs/oracle-dba-performance-oci-multicloud-crossjoin-solutions-santiago",
-     "fecha": "2026-12-17T11:08:06+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:maquintel.com",
    "empresa": "Maquintel robotic services",
    "sitio_web": "http://maquintel.com/",
@@ -5877,89 +5842,6 @@
      "titulo": "Zaelot está contratando: Back-end Software Engineer",
      "url": "https://www.getonbrd.com/jobs/backend-software-engineer-zaelot-remote-fbc2",
      "fecha": "2026-10-07T13:09:05+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:niuro.io",
-   "empresa": "Niuro",
-   "sitio_web": "https://niuro.io/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-22T21:15:48+00:00",
-   "ultima_senal": "2026-12-15T06:46:13+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: GTM Engineer, Senior Back-end Developer (.NET), AWS Infrastructure Engineer, AI Infrastructure Platform Engineer, Senior Cloud Engineer, Senior Web Designer & D",
-     "url": "https://www.getonbrd.com/jobs/web-designer-design-first-react-typescript-niuro-remote",
-     "fecha": "2026-10-22T21:15:48+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Front-end Engineer (React), Senior .NET Back-end Engineer (Modern Platform), Senior .NET Back-end Developer (Legacy",
-     "url": "https://www.getonbrd.com/jobs/access-network-engineer-gpon-ftth-niuro-san-salvador",
-     "fecha": "2026-11-27T19:49:23+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET)",
-     "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
-     "fecha": "2026-11-27T19:49:23+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer",
-     "url": "https://www.getonbrd.com/jobs/senior-data-engineer-niuro-remote-d443",
-     "fecha": "2026-12-01T16:28:26+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer, Member of Technical Staff (Infrastructure)",
-     "url": "https://www.getonbrd.com/jobs/member-of-technical-staff-infrastructure-niuro-san-francisco-ca",
-     "fecha": "2026-12-10T16:47:36+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Niuro está contratando: Lead Front-end Engineer (React/.NET), Senior Data Engineer, Lead AWS Infrastructure Engineer, DevOps / Platform Engineer, Member of Technical Staff (Infrastruct",
-     "url": "https://www.getonbrd.com/jobs/senior-frontend-developer-ux-growth-y-conversion-niuro-remote",
-     "fecha": "2026-12-15T06:46:13+00:00",
      "medio": null
     }
    ],
@@ -6449,6 +6331,89 @@
    "motor": "reglas"
   },
   {
+   "key": "d:grupomariposa.com",
+   "empresa": "Grupo Mariposa",
+   "sitio_web": "https://grupomariposa.com/",
+   "pais": "Guatemala",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Somos una corporación multinacional de bebidas y alimentos fundada en 1885 con operaciones en más 14 países, con más de 15,000 colaboradores.",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-22T18:29:25+00:00",
+   "ultima_senal": "2026-12-17T18:40:52+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Arquitecto de Datos (Data & AI), Data Engineer Senior, QA Manual Tester, Front-end Android Sr",
+     "url": "https://www.getonbrd.com/jobs/front-end-android-sr-grupo-mariposa-remote-bfe3",
+     "fecha": "2026-10-22T18:29:25+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Head of Enterprise Architecture & Integration, Arquitecto de Datos (Data & AI), QA Manual Tester",
+     "url": "https://www.getonbrd.com/jobs/qa-tester-grupo-mariposa-remote-8728",
+     "fecha": "2026-10-28T15:17:11+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead",
+     "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-ff58",
+     "fecha": "2026-11-24T15:45:05+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead, Back-end Developer, Data Engineer Senior",
+     "url": "https://www.getonbrd.com/jobs/data-engineer-senior-grupo-mariposa-remote-a1d5",
+     "fecha": "2026-11-30T18:59:24+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Tech Lead, Tech Lead, Back-end Developer, Data Engineer Senior, Team Lead Flutter – Tribu B2B",
+     "url": "https://www.getonbrd.com/jobs/team-lead-flutter-tribu-b2b-grupo-mariposa-remote",
+     "fecha": "2026-12-02T23:06:51+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Grupo Mariposa está contratando: Site Reliability Engineer Jr, QA Automation Team Lead",
+     "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
+     "fecha": "2026-12-17T18:40:52+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:leytonmedia.com",
    "empresa": "LeytonMedia",
    "sitio_web": "http://leytonmedia.com",
@@ -6580,7 +6545,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-10-24T04:33:14+00:00",
    "fecha_evidencia": "2026-10-21T19:04:14+00:00",
-   "ultima_senal": "2026-11-24T16:28:46+00:00",
+   "ultima_senal": "2026-12-11T22:03:13+00:00",
    "senales": [
     {
      "fuente": "Get on Board",
@@ -6596,6 +6561,14 @@
      "titulo": "Mediastream está contratando: Desarrollador Full-Stack, Desarrollad@R Mobile",
      "url": "https://www.getonbrd.com/jobs/desarrollad-r-mobile-mediastream-remote",
      "fecha": "2026-11-24T16:28:46+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Mediastream está contratando: Operador de Monitoreo",
+     "url": "https://www.getonbrd.com/jobs/operador-de-monitoreo-mediastream-bogota-e1ad",
+     "fecha": "2026-12-11T22:03:13+00:00",
      "medio": null
     }
    ],
@@ -8637,44 +8610,87 @@
    "motor": "reglas"
   },
   {
-   "key": "n:persim",
-   "empresa": "Persim Labs",
-   "sitio_web": null,
-   "pais": null,
+   "key": "d:continuumhq.com",
+   "empresa": "Continuum",
+   "sitio_web": "http://www.continuumhq.com",
+   "pais": "Chile",
    "ciudad": null,
    "sector": null,
-   "etapa": "seed",
-   "monto_usd": 12000000.0,
+   "etapa": "desconocida",
+   "monto_usd": null,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation AI Insider",
+   "resumen": "Somos una consultora dedicada a crear productos digitales y servicios innovadores. Nos mueve la búsqueda de excelencia, la curiosidad, la experimentación y una rebeldía inteligente para desafiar la forma tradicional de hacer las cosas.\n",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
    "score": 68,
    "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
+    "geografia": 25.0,
+    "etapa": 12.5,
     "tecnologia": 15.0,
-    "senal": 10.5,
+    "senal": 6.0,
     "calidad": 10.0
    },
    "prioridad": "B",
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-12-17T17:56:34+00:00",
-   "fecha_evidencia": "2026-12-17T11:51:22+00:00",
-   "ultima_senal": "2026-12-17T11:51:22+00:00",
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-17T13:58:39+00:00",
+   "ultima_senal": "2026-12-17T13:58:39+00:00",
    "senales": [
     {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
-     "fecha": "2026-12-17T11:51:22+00:00",
-     "medio": "AI Insider"
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Continuum está contratando: Tech Lead Salesforce Senior, Tech Lead SAP BTP Senior, Tech Lead Android Semi Senior (Kotlin)",
+     "url": "https://www.getonbrd.com/jobs/tech-lead-android-senior-kotlin-continuum-santiago",
+     "fecha": "2026-12-17T13:58:39+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "d:crossjoin.pt",
+   "empresa": "Crossjoin Solutions",
+   "sitio_web": "https://www.crossjoin.pt/",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "We are Experts in IT Performance Optimization. Crossjoin is a technology consulting company founded in 2009, composed by a specialized team and present in several countries. We are specialists in optimizing information systems",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-17T11:08:06+00:00",
+   "ultima_senal": "2026-12-17T11:08:06+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Crossjoin Solutions está contratando: Oracle DBA Performance, OCI & Multicloud",
+     "url": "https://www.getonbrd.com/jobs/oracle-dba-performance-oci-multicloud-crossjoin-solutions-santiago",
+     "fecha": "2026-12-17T11:08:06+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -9027,6 +9043,100 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjRFcENmckpmTF9FX29TWmp0WXJGUnNVbFpSZS0wb1lLclNQQTVxY3Q3Undieko2Y0xzdXBpckxWX0JwUjdNbHZmWkk5Z1pVbk5ZM1NqUnFXb1h5Zk0wNmluWktoQVV5R2xZM3VkY1VKSlgxX3pmVndycnhRalcwLTU5WTdwVS1qcllEaWo5bzgwdVZiRHM5azYwbEttNXk1VVE?oc=5",
      "fecha": "2026-12-30T13:42:08+00:00",
      "medio": "Dealroom"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:vocals",
+   "empresa": "Vocals",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1400000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Vocals raises €1.3M for its voice AI agent for maintenance techs Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-30T23:44:04+00:00",
+   "fecha_evidencia": "2026-12-30T16:58:45+00:00",
+   "ultima_senal": "2026-12-31T17:02:17+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vocals raises €1.3M for its voice AI agent for maintenance techs",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXZYVHFxWG1xdjk4TkprRkVObHVkWk00Yy0tWTlNQjZzMVdXT0xwNGUtYWZHUUZNSEtOUVhEOE16VWptMG9lWlRWVWE4dFhiYVBUUXZvU2NsOUg1SndodnNjN2RHa04wLXd5N0RCSE42VnR4RFVzUWhNRWNkUGEwbGtRNXY5SmJWcEVKWUpRUkFxRUFsMkVmcGNqQlVmZw?oc=5",
+     "fecha": "2026-12-30T16:58:45+00:00",
+     "medio": "Dealroom"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vocals raises $1.4 million to expand its voice AI copilot for technicians",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
+     "fecha": "2026-12-31T17:02:17+00:00",
+     "medio": "SaasRise"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:nectarfi",
+   "empresa": "NectarFi",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 170000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "NectarFi Lands $170K Pre-Seed To Address Fragmentation In Crypto Markets Tech Build Africa",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-12-23T08:47:49+00:00",
+   "ultima_senal": "2026-12-23T08:47:49+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "NectarFi Lands $170K Pre-Seed To Address Fragmentation In Crypto Markets",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTUVHM2hPd1RUeS0xd09WaExRcGFsRkhyODIwT0FScHRyT1lSNkhSemVVd0xkNUF4R1g5Mk51eVc2OTBfaGRfR280RE5uLWJLcVd2TGJTTjFnZkJDQzBsREZEd1dMYjlTOEs2VVVUS0xINVM0?oc=5",
+     "fecha": "2026-12-23T08:47:49+00:00",
+     "medio": "Tech Build Africa"
     }
    ],
    "motor": "reglas"
@@ -10974,6 +11084,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:persim",
+   "empresa": "Persim Labs",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 12000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation AI Insider",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-17T17:56:34+00:00",
+   "fecha_evidencia": "2026-12-17T11:51:22+00:00",
+   "ultima_senal": "2026-12-17T11:51:22+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
+     "fecha": "2026-12-17T11:51:22+00:00",
+     "medio": "AI Insider"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:adstartupbigged",
    "empresa": "Ad Startup Bigged",
    "sitio_web": null,
@@ -12699,49 +12852,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:minoicintelligence",
-   "empresa": "Minoic Intelligence",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "pre-seed",
-   "monto_usd": 5900000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding TradingView",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-23T19:00:04+00:00",
-   "fecha_evidencia": "2026-12-17T14:06:00+00:00",
-   "ultima_senal": "2026-12-17T14:06:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHhwMEp2T1FBTzhXSlJZNjZ1YkxjSnVjMS1nbkIyRldWQlBia1Q4MFVMWkxmS0lTdHFVdDRvYUN6QlJwMnlHNDhwb3oxZmJaUmVXUlVZc3F3cVNqaldfZTBhbEs4ZnMtY2pmdFlKTlhlajdTSTNMRnVCNTRPSTM0ZXJXMUFOTVBNU3VDM2FXZHJFRlBfZkVuY1lMZXNZb2hRbDk1eTd2Z2Zwb0MyMVNJclBUUGpRamU4?oc=5",
-     "fecha": "2026-12-17T14:06:00+00:00",
-     "medio": "TradingView"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:galaxies",
    "empresa": "Galaxies",
    "sitio_web": null,
@@ -12823,6 +12933,49 @@
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdzZpTFJkTjdiRmlKX3VuM1k1UE5GekNMWV9mY19WbzhjT211cnNWa0lOdlVSVkE5U0cyZ1lWcUhxWGpzZXFWaUhkXzMyb2pSSllEVW9rVzU4Unk4bWtOeU8zdWhEeXRvTmZpQ0VzdWl1STJHY2pxTDltMFRhaGtTcWFtYUZWdUwwdmNCWk1TU1FFU0hDamgybWZESnNHREFfMlVkRTJEbi00SXltd081WmZ0Y2F0LWtWOFFiOFZsVFdxdkNyOHZGcmZWd2ktZWFkZVV4OVpuZjJrWFl1V1ZNRTQ2NA?oc=5",
      "fecha": "2026-12-25T23:35:49+00:00",
      "medio": "NewsBreak: Local News & Alerts"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:saudispiceplatform",
+   "empresa": "Saudi SPICE platform",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 10000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Saudi SPICE platform raises $10 million in pre-seed funding round entARABI",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 60,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-12-22T09:14:12+00:00",
+   "ultima_senal": "2026-12-22T09:14:12+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Saudi SPICE platform raises $10 million in pre-seed funding round",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2UySkpVVEo3UFpCNExDZmVPRFdLM3Z0Rm12b2o5Z2d6STZUOUZJZWtmOTZSRS1vbVRCX3hCRE04SGZWTkIyZDlXNVNtd25XdWdqM0hQTG9CYWpMWXV4OHJLY0pBSjBBcWt1a1hvMG9vYUd2WVBwcERuY2h3QzdiVjRUaEtNRy1QZEs4LVg2Wl93TjFrV2JSSEpMZ3B0UQ?oc=5",
+     "fecha": "2026-12-22T09:14:12+00:00",
+     "medio": "entARABI"
     }
    ],
    "motor": "reglas"
@@ -15006,6 +15159,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:minoicintelligence",
+   "empresa": "Minoic Intelligence",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 5900000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding TradingView",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-23T19:00:04+00:00",
+   "fecha_evidencia": "2026-12-17T14:06:00+00:00",
+   "ultima_senal": "2026-12-17T14:06:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Minoic Intelligence Raises $5.9M in Preseed/Seed Funding",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHhwMEp2T1FBTzhXSlJZNjZ1YkxjSnVjMS1nbkIyRldWQlBia1Q4MFVMWkxmS0lTdHFVdDRvYUN6QlJwMnlHNDhwb3oxZmJaUmVXUlVZc3F3cVNqaldfZTBhbEs4ZnMtY2pmdFlKTlhlajdTSTNMRnVCNTRPSTM0ZXJXMUFOTVBNU3VDM2FXZHJFRlBfZkVuY1lMZXNZb2hRbDk1eTd2Z2Zwb0MyMVNJclBUUGpRamU4?oc=5",
+     "fecha": "2026-12-17T14:06:00+00:00",
+     "medio": "TradingView"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:kabilio",
    "empresa": "Kabilio",
    "sitio_web": null,
@@ -16327,8 +16523,8 @@
    "motor": "reglas"
   },
   {
-   "key": "n:vocals",
-   "empresa": "Vocals",
+   "key": "n:barcelonabasedvocals",
+   "empresa": "Barcelona-based Vocals",
    "sitio_web": null,
    "pais": null,
    "ciudad": null,
@@ -16339,7 +16535,7 @@
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Vocals raises €1.3M for its voice AI agent for maintenance techs Dealroom",
+   "resumen": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians EU-Startups",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
    "score": 51,
@@ -16354,17 +16550,17 @@
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-12-30T23:44:04+00:00",
-   "fecha_evidencia": "2026-12-30T16:58:45+00:00",
-   "ultima_senal": "2026-12-30T16:58:45+00:00",
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-12-31T12:06:06+00:00",
+   "ultima_senal": "2026-12-31T12:06:06+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Vocals raises €1.3M for its voice AI agent for maintenance techs",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXZYVHFxWG1xdjk4TkprRkVObHVkWk00Yy0tWTlNQjZzMVdXT0xwNGUtYWZHUUZNSEtOUVhEOE16VWptMG9lWlRWVWE4dFhiYVBUUXZvU2NsOUg1SndodnNjN2RHa04wLXd5N0RCSE42VnR4RFVzUWhNRWNkUGEwbGtRNXY5SmJWcEVKWUpRUkFxRUFsMkVmcGNqQlVmZw?oc=5",
-     "fecha": "2026-12-30T16:58:45+00:00",
-     "medio": "Dealroom"
+     "titulo": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVpOUlRXZURpZGJ2WWZtejZyMHVPamhfT08tT0dNNlpiaVFHeVFHZURHUW9mOGhMUlo1bjhGY1hZZTIwcWx5MTFxZ1Jidlc4T1JrWDd3YjE2VlhOZ2w5bnB0MzUzZEM4Q21xajBxd1FfZk5LMFo2WkYtTjRrOFVnRmItbDFBOEJhUVQyTTl1LUFwZVcyN29ES1l2ckw1a3lFVlIza1dEb18yQWtDR2VqV2d2N1ByUmhOanUxWV9FcDBKWVRnQVFjSHhNNzdKaG0zZjVINDVnamI?oc=5",
+     "fecha": "2026-12-31T12:06:06+00:00",
+     "medio": "EU-Startups"
     }
    ],
    "motor": "reglas"
@@ -16859,49 +17055,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:vertical",
-   "empresa": "Vertical",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 15000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Vertical levanta US$15M para un ingeniero autónomo de IA El Ecosistema Startup",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 50,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-17T17:56:34+00:00",
-   "fecha_evidencia": "2026-12-17T16:36:38+00:00",
-   "ultima_senal": "2026-12-17T16:36:38+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Vertical levanta US$15M para un ingeniero autónomo de IA",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdThSdlAyaFBfSnRQYWc1bkRQcHZOM1NlMGU3RExyZ2hGVWJ5MVlwSUJ1RzRBbUxDa0pyWkRqWElVdEZoV2xGUUVsTlc1SlF3d0NldEVXWXlBWlV3RWpmYlhnYkROLUFiNFZUOUpwcXg0STdtWk1IY3lrU2dQYm5iVlFSS2I0Z2pMbURUeXlKZw?oc=5",
-     "fecha": "2026-12-17T16:36:38+00:00",
-     "medio": "El Ecosistema Startup"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:bokra",
    "empresa": "Bokra",
    "sitio_web": null,
@@ -17074,19 +17227,19 @@
    "motor": "reglas"
   },
   {
-   "key": "n:autofac",
-   "empresa": "Autofac",
+   "key": "n:trivore",
+   "empresa": "Trivore",
    "sitio_web": null,
    "pais": null,
    "ciudad": null,
    "sector": null,
    "etapa": "serie-a",
-   "monto_usd": 4500000.0,
+   "monto_usd": 9600000.0,
    "inversionistas": [],
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers BigGo Finance",
+   "resumen": "Trivore Raises $9.6 Million From Viking Growth to Manage AI Agent Identities NewsBreak: Local News & Alerts",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
    "score": 50,
@@ -17101,17 +17254,17 @@
    "en_tesis": true,
    "conocido": false,
    "conocido_fuente": null,
-   "primera_vista": "2026-12-30T23:44:04+00:00",
-   "fecha_evidencia": "2026-12-17T08:00:00+00:00",
-   "ultima_senal": "2026-12-17T08:00:00+00:00",
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-12-28T11:30:14+00:00",
+   "ultima_senal": "2026-12-28T11:30:14+00:00",
    "senales": [
     {
      "fuente": "Google News",
      "tipo": "noticia",
-     "titulo": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eWlTdjlUZUVYeWdQZjdLeHN1dHRCdzM2VVljT01BUGZXNEMwYnJ6OVNmbThjWEVNbDBiNTZlRzNUUnY5ekx4ZGYyYUJNMndFVGxydzkyTjB6ZmlfOFlhVXZIcnlMem1FN09YZzNKTEhXbl90R2c?oc=5",
-     "fecha": "2026-12-17T08:00:00+00:00",
-     "medio": "BigGo Finance"
+     "titulo": "Trivore Raises $9.6 Million From Viking Growth to Manage AI Agent Identities",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZFVoaVVYbkZMQUg1ajQ5SnBlSHduRVdWT3pKNXVkOTQtczhBOWNMTEU3NFdBWkg3djE5bjgxZjcxdlJZc3JGa0hDMkFSamctRHY3ZmdJVmFEbWtxQ0ptZXdWTnFOUTZRTDltMTI0cUNTZjVsN3JPMU5pVzNhTkk3aGF3cER1cS16TjAzTW5BRklLUFFDdzJzNnpiUE51SmVsbG1JWjk3U1hheW0zVDZvNEg0cmtZNzVNSWt4VEZmZEZVdXMtU3RKU2dnelV3NE4zd2k3Z2Zn?oc=5",
+     "fecha": "2026-12-28T11:30:14+00:00",
+     "medio": "NewsBreak: Local News & Alerts"
     }
    ],
    "motor": "reglas"
@@ -18119,6 +18272,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:vertical",
+   "empresa": "Vertical",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 15000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Vertical levanta US$15M para un ingeniero autónomo de IA El Ecosistema Startup",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 49,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-17T17:56:34+00:00",
+   "fecha_evidencia": "2026-12-17T16:36:38+00:00",
+   "ultima_senal": "2026-12-17T16:36:38+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vertical levanta US$15M para un ingeniero autónomo de IA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdThSdlAyaFBfSnRQYWc1bkRQcHZOM1NlMGU3RExyZ2hGVWJ5MVlwSUJ1RzRBbUxDa0pyWkRqWElVdEZoV2xGUUVsTlc1SlF3d0NldEVXWXlBWlV3RWpmYlhnYkROLUFiNFZUOUpwcXg0STdtWk1IY3lrU2dQYm5iVlFSS2I0Z2pMbURUeXlKZw?oc=5",
+     "fecha": "2026-12-17T16:36:38+00:00",
+     "medio": "El Ecosistema Startup"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:startupminml",
    "empresa": "start-up MINML",
    "sitio_web": null,
@@ -18157,6 +18353,49 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGlaLWR4Y3BVYm9LQjlDY3puTWFaUGZuUlNkb2FVaGNKdUs5UThTUnhpRU0zWkIwOG1VMjFzM2VLSWJVYTlCNXVQZDFZLThuNnlQUEZlblVvUF9Ha3gzbjhBTjVHcHdKSlhCbTlIM213bG92dDVNQm43cTZUeGpEdXlzVHQ5YlI4X25yYThWcURnUQ?oc=5",
      "fecha": "2026-12-10T08:00:00+00:00",
      "medio": "Mining.com"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:autofac",
+   "empresa": "Autofac",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 4500000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers BigGo Finance",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 49,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-30T23:44:04+00:00",
+   "fecha_evidencia": "2026-12-17T08:00:00+00:00",
+   "ultima_senal": "2026-12-17T08:00:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eWlTdjlUZUVYeWdQZjdLeHN1dHRCdzM2VVljT01BUGZXNEMwYnJ6OVNmbThjWEVNbDBiNTZlRzNUUnY5ekx4ZGYyYUJNMndFVGxydzkyTjB6ZmlfOFlhVXZIcnlMem1FN09YZzNKTEhXbl90R2c?oc=5",
+     "fecha": "2026-12-17T08:00:00+00:00",
+     "medio": "BigGo Finance"
     }
    ],
    "motor": "reglas"
@@ -18675,6 +18914,49 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmtEamwxTVRZZUctSlI5NWdXOHFGdXIyWFVibXNXRDE3MWhENmZmNGJmSTVkV3lyWGJTcW1JTlE5UHFfZV9VX0JkSmtMLW1aTzJ5dE9hN2FDNG5UUE5jRW5qU1ltRHk3cnY5Sm5CVE14bFMwY1BOdndKNldGRnY2dW03cXhJN0xSMUtrSzVnS3UwUjYzbzk4dlh0OGs0cDR2R3lnZ3lyYXU?oc=5",
      "fecha": "2026-12-22T08:00:00+00:00",
      "medio": "Arageek"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:kauel",
+   "empresa": "Kauel",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Kauel levanta 28 millones en una ronda que duplica su valoración y la acerca al unicornio latinoamericano Merca2.es",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 44,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 6.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-31T19:50:46+00:00",
+   "fecha_evidencia": "2026-12-31T15:34:00+00:00",
+   "ultima_senal": "2026-12-31T15:34:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Kauel levanta 28 millones en una ronda que duplica su valoración y la acerca al unicornio latinoamericano",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NN1UyM1ZjTzkxUks3MmxZeGctNWxHRGFKVG0xX3o2ZUhTRDBObFIzeC1TdlUxTjROUXltX1dzOVNuXzFlN1lwNkR6Z3BhdmMtQTBQczE3SWwwUGk5ZjYyTVZYazJPejNQNjNhM3Zpemw5NmFUUWxMb19zdmpZVGc?oc=5",
+     "fecha": "2026-12-31T15:34:00+00:00",
+     "medio": "Merca2.es"
     }
    ],
    "motor": "reglas"
@@ -22317,15 +22599,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-30T23:44:04+00:00",
+  "actualizado": "2026-12-31T19:50:46+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 77,
-  "prioridad_a_30d": 11,
-  "incremento_vs_baseline": 1.283,
-  "cumplimiento_meta": 12.83,
-  "total_deals": 465,
-  "total_calificados": 256,
+  "calificados_30d": 78,
+  "prioridad_a_30d": 10,
+  "incremento_vs_baseline": 1.3,
+  "cumplimiento_meta": 13.0,
+  "total_deals": 471,
+  "total_calificados": 259,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-10-12": 23,
@@ -22337,25 +22619,25 @@
    "2026-11-23": 31,
    "2026-11-30": 22,
    "2026-12-07": 20,
-   "2026-12-14": 23,
-   "2026-12-21": 15,
-   "2026-12-28": 2
+   "2026-12-14": 22,
+   "2026-12-21": 17,
+   "2026-12-28": 3
   },
   "por_fuente": {
-   "Google News": 139,
+   "Google News": 141,
    "Get on Board": 99,
    "LatamList": 21,
    "Startups Latam": 13,
-   "Y Combinator": 6,
+   "Y Combinator": 7,
    "Contxto": 3,
    "Techla Media": 1
   },
   "por_pais": {
    "Chile": 102,
-   "?": 84,
+   "?": 86,
    "México": 19,
+   "Colombia": 17,
    "Argentina": 17,
-   "Colombia": 16,
    "Uruguay": 5,
    "Perú": 4,
    "Venezuela": 3,
@@ -22366,84 +22648,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-12-01T02:01:00+00:00",
-    "fin": "2026-12-01T02:03:13+00:00",
-    "senales_crudas": 267,
-    "descartadas_prefiltro": 115,
-    "procesadas": 25,
-    "deals_nuevos": 7,
-    "calificados_nuevos": 3,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 11,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 174,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 44,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-12-02T10:51:27+00:00",
     "fin": "2026-12-02T10:52:06+00:00",
@@ -24702,6 +24906,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 38,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2026-12-31T19:49:58+00:00",
+    "fin": "2026-12-31T19:50:46+00:00",
+    "senales_crudas": 218,
+    "descartadas_prefiltro": 95,
+    "procesadas": 13,
+    "deals_nuevos": 6,
+    "calificados_nuevos": 3,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": false,
+      "senales": 0,
+      "error": "525 Server Error: <none> for url: https://contxto.com/es/feed/"
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 145,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 36,
       "error": null
      }
     ]
