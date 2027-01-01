@@ -2287,6 +2287,14 @@
     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
     "fecha": "2026-12-10T22:00:18+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-9d18",
+    "fecha": "2026-12-24T12:30:27+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -2301,15 +2309,15 @@
   "resumen": "Ayudamos a las empresas con su transformación digital, Creamos experiencias  para conectar a las marcas con sus usuarios desde 1994",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-10-19T19:51:14+00:00",
-  "ultima_senal": "2026-12-10T22:00:18+00:00",
+  "ultima_senal": "2026-12-24T12:30:27+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -15773,6 +15781,14 @@
     "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-vr-group-santiago",
     "fecha": "2026-12-10T22:23:22+00:00",
     "medio": null
+   },
+   {
+    "fuente": "Get on Board",
+    "tipo": "contratacion",
+    "titulo": "VR Group está contratando: Desarrollador/a RPA",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-rpa-vr-group-santiago",
+    "fecha": "2026-12-28T12:36:20+00:00",
+    "medio": null
    }
   ],
   "inversionistas": [],
@@ -15787,15 +15803,15 @@
   "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-09T16:34:48+00:00",
-  "ultima_senal": "2026-12-10T22:23:22+00:00",
+  "ultima_senal": "2026-12-28T12:36:20+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 70,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 7.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17930,12 +17946,12 @@
   "ultima_senal": "2026-12-18T15:00:14+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 70,
+  "score": 68,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 7.5,
+   "senal": 6.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -17968,12 +17984,12 @@
   "ultima_senal": "2026-12-18T16:46:51+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 67,
   "desglose": {
    "geografia": 25.0,
    "etapa": 12.5,
    "tecnologia": 15.0,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -18038,6 +18054,14 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHhmUGZZSi1hN3ctRVNGRWJGN0xORkRiTnZXODJCYWl1anllMmt5RHBvaS1fcHlrcXkyLWhENlY3RzNjWUdCVDktYmZXVlZCV3RxZk5fczRMb29YQUM0eTFMWWo1bVhlaE1ydkdfNDZtb29zWnRHNVRmZk1NeU1lSkJiRWJ5Sjg?oc=5",
     "fecha": "2026-12-22T00:40:19+00:00",
     "medio": "LatinFinance"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Motai Raises $110 Million to Finance Motorcycles for Gig Workers in Colombia",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRkRqMWFzdGFXM2dSdV92NU14U0dPNGY0WjlkNmtpNVNTTk1DSlhzZjlMOFpGTnVwejR0cmotRHd6aG55S0tmOTlIV2pnN2lBd1FrTnAwdlhlUzZzQ1ctVkt3R1BQZ3ZqRFBQX2dsN1JTdlhGbXgxTVZlc184T2dqdlh1QW04SnhocVNDaGwycHk3NUpPZFl5YzgzOHd1MTR4YklRdEQ5RWZCSC1sOGZZN3VyekNNY255eHNWeUFJNUFTVnI4SG9hMGtYU1ExdnJxTHZRRDdR?oc=5",
+    "fecha": "2026-12-29T19:25:43+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
    }
   ],
   "inversionistas": [],
@@ -18046,25 +18070,25 @@
   "motor": "reglas",
   "empresa": "Motai",
   "pais": "Colombia",
-  "etapa": "seed",
+  "etapa": "serie-b+",
   "monto_usd": 110000000.0,
   "tecnologia": true,
   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-  "ultima_senal": "2026-12-22T00:40:19+00:00",
+  "ultima_senal": "2026-12-29T19:25:43+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 88,
+  "score": 64,
   "desglose": {
    "geografia": 25.0,
-   "etapa": 25.0,
+   "etapa": 0.0,
    "tecnologia": 15.0,
    "senal": 13.5,
    "calidad": 10.0
   },
-  "prioridad": "A",
-  "en_tesis": true
+  "prioridad": "Fuera de tesis",
+  "en_tesis": false
  },
  "n:oddness": {
   "key": "n:oddness",
@@ -18094,12 +18118,12 @@
   "ultima_senal": "2026-12-18T15:55:28+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 68,
+  "score": 66,
   "desglose": {
    "geografia": 25.0,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "B",
@@ -18195,12 +18219,12 @@
   "ultima_senal": "2026-12-18T16:07:35+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 43,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 0.0,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "Fuera de tesis",
@@ -18272,12 +18296,12 @@
   "ultima_senal": "2026-12-18T14:45:00+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 50,
+  "score": 49,
   "desglose": {
    "geografia": 7.5,
    "etapa": 7.5,
    "tecnologia": 15.0,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -18309,15 +18333,15 @@
   "ultima_senal": "2026-12-18T16:48:23+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 60,
+  "score": 59,
   "desglose": {
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
-   "senal": 10.5,
+   "senal": 9.0,
    "calidad": 10.0
   },
-  "prioridad": "B",
+  "prioridad": "C",
   "en_tesis": true
  },
  "d:payku.com": {
@@ -18496,12 +18520,12 @@
   "ultima_senal": "2026-12-18T05:19:56+00:00",
   "conocido_fuente": null,
   "conocido": false,
-  "score": 44,
+  "score": 42,
   "desglose": {
    "geografia": 7.5,
    "etapa": 12.5,
    "tecnologia": 7.5,
-   "senal": 6.0,
+   "senal": 4.5,
    "calidad": 10.0
   },
   "prioridad": "C",
@@ -20203,6 +20227,14 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
     "fecha": "2026-12-31T17:02:17+00:00",
     "medio": "SaasRise"
+   },
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Vocals Raises €1.3M Pre-Seed for Voice AI Copilot",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjdWY05iQ0xtOWNFeEU0dWZTM1J5T1JsRXBpbmI0OWlvbzlsS0hiMzItRldVbHNrWXpOTVF6b1drWG80Q3M5Nm5VS3pLRUJSWGlSSmpBRGJJTVZ5SnQtWklGcGcwZHNVaWRpNTVxTzZmNGUxSEZQNVVKcGREYU5yZ3FySmlpV2FPM19xaQ?oc=5",
+    "fecha": "2027-01-01T04:09:45+00:00",
+    "medio": "n24.com.tr"
    }
   ],
   "inversionistas": [],
@@ -20210,12 +20242,12 @@
   "calidad": 5.0,
   "motor": "reglas",
   "empresa": "Vocals",
-  "etapa": "seed",
+  "etapa": "pre-seed",
   "tecnologia": true,
   "resumen": "Vocals raises €1.3M for its voice AI agent for maintenance techs Dealroom",
   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
   "fecha_evidencia": "2026-12-30T16:58:45+00:00",
-  "ultima_senal": "2026-12-31T17:02:17+00:00",
+  "ultima_senal": "2027-01-01T04:09:45+00:00",
   "conocido_fuente": null,
   "conocido": false,
   "score": 68,
@@ -20450,6 +20482,44 @@
    "geografia": 7.5,
    "etapa": 25.0,
    "tecnologia": 7.5,
+   "senal": 10.5,
+   "calidad": 10.0
+  },
+  "prioridad": "B",
+  "en_tesis": true
+ },
+ "n:sablefell": {
+  "key": "n:sablefell",
+  "primera_vista": "2027-01-01T19:52:12+00:00",
+  "senales": [
+   {
+    "fuente": "Google News",
+    "tipo": "noticia",
+    "titulo": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDBpRUpkd0U2X2JsbzE4aUJfT1ZidGhOT3pJVlZ6Tm9vQzVUSE5HWEY3Vm9HQURaNFo0NkdzY3BydG5XZUhxbjhJUzV2aTJRaWVhazNfQTk5VHJlZWNHMWg4UzFvenk1TzEyYTBiUURMd0U1SVg4SkhScUZjRmZhSkNiNlJMUUh6b3VYQVptSkszaW5NUWpfY1N4c3pSR0RiZWQ5OEwtT0k0UzNzaURMZWVVdmlIOFo0RlVxbDhMRHVFM0NDNWF2SjlqMEYySERXd1E?oc=5",
+    "fecha": "2026-12-29T10:41:55+00:00",
+    "medio": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "inversionistas": [],
+  "fundadores": [],
+  "calidad": 5.0,
+  "motor": "reglas",
+  "empresa": "Sablefell",
+  "etapa": "pre-seed",
+  "monto_usd": 7000000.0,
+  "tecnologia": true,
+  "resumen": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe NewsBreak: Local News & Alerts",
+  "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+  "fecha_evidencia": "2026-12-29T10:41:55+00:00",
+  "ultima_senal": "2026-12-29T10:41:55+00:00",
+  "conocido_fuente": null,
+  "conocido": false,
+  "score": 68,
+  "desglose": {
+   "geografia": 7.5,
+   "etapa": 25.0,
+   "tecnologia": 15.0,
    "senal": 10.5,
    "calidad": 10.0
   },

@@ -1401,97 +1401,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:motai",
-   "empresa": "Motai",
-   "sitio_web": null,
-   "pais": "Colombia",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 110000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 88,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 25.0,
-    "tecnologia": 15.0,
-    "senal": 13.5,
-    "calidad": 10.0
-   },
-   "prioridad": "A",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
-   "ultima_senal": "2026-12-22T00:40:19+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
-     "fecha": "2026-12-18T15:36:56+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
-     "fecha": "2026-12-19T02:12:16+00:00",
-     "medio": "contxto.com"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
-     "fecha": "2026-12-18T19:18:24+00:00",
-     "medio": "Mundo Ejecutivo"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110M in a seed round through equity and debt",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
-     "fecha": "2026-12-18T19:24:51+00:00",
-     "medio": "LatamList"
-    },
-    {
-     "fuente": "Contxto",
-     "tipo": "noticia",
-     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
-     "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
-     "fecha": "2026-12-18T19:01:32+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai levanta US$110M para financiar motos de trabajo",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
-     "fecha": "2026-12-19T19:03:30+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Motai raises $110m in seed round",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHhmUGZZSi1hN3ctRVNGRWJGN0xORkRiTnZXODJCYWl1anllMmt5RHBvaS1fcHlrcXkyLWhENlY3RzNjWUdCVDktYmZXVlZCV3RxZk5fczRMb29YQUM0eTFMWWo1bVhlaE1ydkdfNDZtb29zWnRHNVRmZk1NeU1lSkJiRWJ5Sjg?oc=5",
-     "fecha": "2026-12-22T00:40:19+00:00",
-     "medio": "LatinFinance"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:pokerclubhub.com",
    "empresa": "PokerClubHub",
    "sitio_web": "https://www.pokerclubhub.com",
@@ -4196,6 +4105,65 @@
    "motor": "llm"
   },
   {
+   "key": "d:leytonmedia.com",
+   "empresa": "LeytonMedia",
+   "sitio_web": "http://leytonmedia.com",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Ayudamos a las empresas con su transformación digital, Creamos experiencias  para conectar a las marcas con sus usuarios desde 1994",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-10-24T04:33:14+00:00",
+   "fecha_evidencia": "2026-10-19T19:51:14+00:00",
+   "ultima_senal": "2026-12-24T12:30:27+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "LeytonMedia está contratando: Diseñador Digital",
+     "url": "https://www.getonbrd.com/jobs/disenador-digital-leytonmedia-santiago-481e",
+     "fecha": "2026-10-19T19:51:14+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
+     "fecha": "2026-12-10T22:00:18+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-9d18",
+     "fecha": "2026-12-24T12:30:27+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "d:23people.io",
    "empresa": "23people",
    "sitio_web": "https://www.23people.io",
@@ -5429,6 +5397,65 @@
    "motor": "reglas"
   },
   {
+   "key": "d:vrgroup.cl",
+   "empresa": "VR Group",
+   "sitio_web": "http://www.vrgroup.cl",
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 70,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 7.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-10T03:01:51+00:00",
+   "fecha_evidencia": "2026-12-09T16:34:48+00:00",
+   "ultima_senal": "2026-12-28T12:36:20+00:00",
+   "senales": [
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "VR Group está contratando: Desarrollador/a Web",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
+     "fecha": "2026-12-09T16:34:48+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "VR Group está contratando: Data Engineer GCP",
+     "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-vr-group-santiago",
+     "fecha": "2026-12-10T22:23:22+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "VR Group está contratando: Desarrollador/a RPA",
+     "url": "https://www.getonbrd.com/jobs/desarrollador-a-rpa-vr-group-santiago",
+     "fecha": "2026-12-28T12:36:20+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:bancame",
    "empresa": "Banca.me",
    "sitio_web": null,
@@ -5525,49 +5552,6 @@
      "titulo": "CoyanServices está contratando: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo), Data Scientist Senior – AWS / SageMaker / Python, DevOps Senior, Desarrollador Full-Stack – Node.js, R",
      "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-node-js-react-native-y-aws-coyanservices-remote-7b04",
      "fecha": "2026-12-24T19:55:10+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:maquintel.com",
-   "empresa": "Maquintel robotic services",
-   "sitio_web": "http://maquintel.com/",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Somos una empresa de robótica dedicada a la monitoreo de activos.",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 70,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 7.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:00:14+00:00",
-   "ultima_senal": "2026-12-18T15:00:14+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "Maquintel robotic services está contratando: Ingeniero(a) Junior de Software y Robótica",
-     "url": "https://www.getonbrd.com/jobs/ingeniero-a-junior-de-software-y-robotica-maquintel-robotic-services-santiago-ec48",
-     "fecha": "2026-12-18T15:00:14+00:00",
      "medio": null
     }
    ],
@@ -6408,57 +6392,6 @@
      "titulo": "Grupo Mariposa está contratando: Site Reliability Engineer Jr, QA Automation Team Lead",
      "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
      "fecha": "2026-12-17T18:40:52+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "d:leytonmedia.com",
-   "empresa": "LeytonMedia",
-   "sitio_web": "http://leytonmedia.com",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Ayudamos a las empresas con su transformación digital, Creamos experiencias  para conectar a las marcas con sus usuarios desde 1994",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-10-24T04:33:14+00:00",
-   "fecha_evidencia": "2026-10-19T19:51:14+00:00",
-   "ultima_senal": "2026-12-10T22:00:18+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "LeytonMedia está contratando: Diseñador Digital",
-     "url": "https://www.getonbrd.com/jobs/disenador-digital-leytonmedia-santiago-481e",
-     "fecha": "2026-10-19T19:51:14+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "LeytonMedia está contratando: Desarrollador/a de Software",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
-     "fecha": "2026-12-10T22:00:18+00:00",
      "medio": null
     }
    ],
@@ -8344,57 +8277,6 @@
    "motor": "reglas"
   },
   {
-   "key": "d:vrgroup.cl",
-   "empresa": "VR Group",
-   "sitio_web": "http://www.vrgroup.cl",
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "En VR Group Digital Consulting “Traemos las oportunidades del futuro al mundo de hoy” a través de nuestros servicios de consultoría en optimización de procesos de gestión, riesgo, cumplimiento, tecnología y transformación digital, por medio",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 12.5,
-    "tecnologia": 15.0,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-10T03:01:51+00:00",
-   "fecha_evidencia": "2026-12-09T16:34:48+00:00",
-   "ultima_senal": "2026-12-10T22:23:22+00:00",
-   "senales": [
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "VR Group está contratando: Desarrollador/a Web",
-     "url": "https://www.getonbrd.com/jobs/desarrollador-a-web-vr-group-santiago",
-     "fecha": "2026-12-09T16:34:48+00:00",
-     "medio": null
-    },
-    {
-     "fuente": "Get on Board",
-     "tipo": "contratacion",
-     "titulo": "VR Group está contratando: Data Engineer GCP",
-     "url": "https://www.getonbrd.com/jobs/data-engineer-gcp-vr-group-santiago",
-     "fecha": "2026-12-10T22:23:22+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "d:inexoos.com",
    "empresa": "Inexoos",
    "sitio_web": "https://www.inexoos.com/",
@@ -8696,10 +8578,10 @@
    "motor": "reglas"
   },
   {
-   "key": "n:quipu",
-   "empresa": "Quipu",
-   "sitio_web": null,
-   "pais": "Colombia",
+   "key": "d:maquintel.com",
+   "empresa": "Maquintel robotic services",
+   "sitio_web": "http://maquintel.com/",
+   "pais": "Chile",
    "ciudad": null,
    "sector": null,
    "etapa": "desconocida",
@@ -8708,7 +8590,7 @@
    "fundadores": [],
    "tecnologia": true,
    "calidad": 5.0,
-   "resumen": "Colombian fintech Quipu secured an investment from Compensar. The investment follows Quipu’s bridge round in February 2026. Founded… The post Quipu secures investment from Compensar appeared first on LatamList .",
+   "resumen": "Somos una empresa de robótica dedicada a la monitoreo de activos.",
    "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
    "mensaje": null,
    "score": 68,
@@ -8724,58 +8606,15 @@
    "conocido": false,
    "conocido_fuente": null,
    "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T16:46:51+00:00",
-   "ultima_senal": "2026-12-18T16:46:51+00:00",
+   "fecha_evidencia": "2026-12-18T15:00:14+00:00",
+   "ultima_senal": "2026-12-18T15:00:14+00:00",
    "senales": [
     {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Quipu secures investment from Compensar",
-     "url": "https://latamlist.com/quipu-secures-investment-from-compensar/",
-     "fecha": "2026-12-18T16:46:51+00:00",
-     "medio": null
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:oddness",
-   "empresa": "Oddness",
-   "sitio_web": null,
-   "pais": "Chile",
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 1800000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Chilean logistics startup Oddness raised $1.8M in a Pre-Series A round led by Kamay Ventures. Founded by Vicente… The post Oddness raises $1.8M to expand across Latin America appeared first on LatamList .",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 68,
-   "desglose": {
-    "geografia": 25.0,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T15:55:28+00:00",
-   "ultima_senal": "2026-12-18T15:55:28+00:00",
-   "senales": [
-    {
-     "fuente": "LatamList",
-     "tipo": "noticia",
-     "titulo": "Oddness raises $1.8M to expand across Latin America",
-     "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/",
-     "fecha": "2026-12-18T15:55:28+00:00",
+     "fuente": "Get on Board",
+     "tipo": "contratacion",
+     "titulo": "Maquintel robotic services está contratando: Ingeniero(a) Junior de Software y Robótica",
+     "url": "https://www.getonbrd.com/jobs/ingeniero-a-junior-de-software-y-robotica-maquintel-robotic-services-santiago-ec48",
+     "fecha": "2026-12-18T15:00:14+00:00",
      "medio": null
     }
    ],
@@ -9054,7 +8893,7 @@
    "pais": null,
    "ciudad": null,
    "sector": null,
-   "etapa": "seed",
+   "etapa": "pre-seed",
    "monto_usd": 1400000.0,
    "inversionistas": [],
    "fundadores": [],
@@ -9077,7 +8916,7 @@
    "conocido_fuente": null,
    "primera_vista": "2026-12-30T23:44:04+00:00",
    "fecha_evidencia": "2026-12-30T16:58:45+00:00",
-   "ultima_senal": "2026-12-31T17:02:17+00:00",
+   "ultima_senal": "2027-01-01T04:09:45+00:00",
    "senales": [
     {
      "fuente": "Google News",
@@ -9094,6 +8933,14 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
      "fecha": "2026-12-31T17:02:17+00:00",
      "medio": "SaasRise"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Vocals Raises €1.3M Pre-Seed for Voice AI Copilot",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjdWY05iQ0xtOWNFeEU0dWZTM1J5T1JsRXBpbmI0OWlvbzlsS0hiMzItRldVbHNrWXpOTVF6b1drWG80Q3M5Nm5VS3pLRUJSWGlSSmpBRGJJTVZ5SnQtWklGcGcwZHNVaWRpNTVxTzZmNGUxSEZQNVVKcGREYU5yZ3FySmlpV2FPM19xaQ?oc=5",
+     "fecha": "2027-01-01T04:09:45+00:00",
+     "medio": "n24.com.tr"
     }
    ],
    "motor": "reglas"
@@ -9137,6 +8984,49 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTUVHM2hPd1RUeS0xd09WaExRcGFsRkhyODIwT0FScHRyT1lSNkhSemVVd0xkNUF4R1g5Mk51eVc2OTBfaGRfR280RE5uLWJLcVd2TGJTTjFnZkJDQzBsREZEd1dMYjlTOEs2VVVUS0xINVM0?oc=5",
      "fecha": "2026-12-23T08:47:49+00:00",
      "medio": "Tech Build Africa"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:sablefell",
+   "empresa": "Sablefell",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "pre-seed",
+   "monto_usd": 7000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe NewsBreak: Local News & Alerts",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 68,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 15.0,
+    "senal": 10.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2027-01-01T19:52:12+00:00",
+   "fecha_evidencia": "2026-12-29T10:41:55+00:00",
+   "ultima_senal": "2026-12-29T10:41:55+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDBpRUpkd0U2X2JsbzE4aUJfT1ZidGhOT3pJVlZ6Tm9vQzVUSE5HWEY3Vm9HQURaNFo0NkdzY3BydG5XZUhxbjhJUzV2aTJRaWVhazNfQTk5VHJlZWNHMWg4UzFvenk1TzEyYTBiUURMd0U1SVg4SkhScUZjRmZhSkNiNlJMUUh6b3VYQVptSkszaW5NUWpfY1N4c3pSR0RiZWQ5OEwtT0k0UzNzaURMZWVVdmlIOFo0RlVxbDhMRHVFM0NDNWF2SjlqMEYySERXd1E?oc=5",
+     "fecha": "2026-12-29T10:41:55+00:00",
+     "medio": "NewsBreak: Local News & Alerts"
     }
    ],
    "motor": "reglas"
@@ -9223,6 +9113,49 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEpldllnUUpFR1dYZnF1Q1YyMjVqV3Z4dUhlNnlKNEx2TmMwT0FuRkpHRlh0a1RTcTVicGdRX2lWTVZpTmZzRE1BaENLMkVSVHd6MzZBT2Jka3VGWlZ0ZkFPTUJzd3djNkRUR3lrTFBjZWNYM2RQVUVIOU8wbG9CUE5UTWM2S0dlZlpIaTUycWtkVFBtM2QxMDBaUEpJU1hyQkF5RnZ5cElPWWhGOGQzTmNYSGMyWDd5WVl4UkpzWE9TbElXcDA4YmlB?oc=5",
      "fecha": "2026-12-10T19:28:39+00:00",
      "medio": "Gestión"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:quipu",
+   "empresa": "Quipu",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Colombian fintech Quipu secured an investment from Compensar. The investment follows Quipu’s bridge round in February 2026. Founded… The post Quipu secures investment from Compensar appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 67,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 12.5,
+    "tecnologia": 15.0,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T16:46:51+00:00",
+   "ultima_senal": "2026-12-18T16:46:51+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Quipu secures investment from Compensar",
+     "url": "https://latamlist.com/quipu-secures-investment-from-compensar/",
+     "fecha": "2026-12-18T16:46:51+00:00",
+     "medio": null
     }
    ],
    "motor": "reglas"
@@ -11127,6 +11060,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:oddness",
+   "empresa": "Oddness",
+   "sitio_web": null,
+   "pais": "Chile",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 1800000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Chilean logistics startup Oddness raised $1.8M in a Pre-Series A round led by Kamay Ventures. Founded by Vicente… The post Oddness raises $1.8M to expand across Latin America appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 66,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "B",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T15:55:28+00:00",
+   "ultima_senal": "2026-12-18T15:55:28+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Oddness raises $1.8M to expand across Latin America",
+     "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/",
+     "fecha": "2026-12-18T15:55:28+00:00",
+     "medio": null
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:adstartupbigged",
    "empresa": "Ad Startup Bigged",
    "sitio_web": null,
@@ -12723,49 +12699,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:pragma",
-   "empresa": "Pragma",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "seed",
-   "monto_usd": 1750000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "Pragma raises $1.75M in seed round LatamList",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 60,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 25.0,
-    "tecnologia": 7.5,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "B",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-19T17:03:42+00:00",
-   "fecha_evidencia": "2026-12-18T16:48:23+00:00",
-   "ultima_senal": "2026-12-18T16:48:23+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Pragma raises $1.75M in seed round",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQjJaVFFmVGhLMkc5dGI2QlJfT2pxYjhWeDNfRVZodERLZFp1WmtsVWNiVGFaeS1iOU9ZSExZbzlQLVBVdEhtbXFJLVV6cW1scXdPaXM2NFJKTmVRaGtvMHpXc29uOGfSAWxBVV95cUxPTV94eDVQN2U4U3JYWlFMUjZYMVFDdV96OHV2NlIzNDRlZ2d4YmhhRHphRGlTVWdvV2dkQkREMk1DTHlXM3JZcE04MXJpXzROSjdNbDJFdWpxbzlpVUNZMmhfOURqVXdES2I3Vm0?oc=5",
-     "fecha": "2026-12-18T16:48:23+00:00",
-     "medio": "LatamList"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:earendil",
    "empresa": "Earendil",
    "sitio_web": null,
@@ -13306,6 +13239,105 @@
     }
    ],
    "motor": "llm"
+  },
+  {
+   "key": "n:motai",
+   "empresa": "Motai",
+   "sitio_web": null,
+   "pais": "Colombia",
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 110000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Colombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led… The post Motai raises $110M in a seed round through equity and debt appeared first on LatamList .",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 64,
+   "desglose": {
+    "geografia": 25.0,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 13.5,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T15:36:56+00:00",
+   "ultima_senal": "2026-12-29T19:25:43+00:00",
+   "senales": [
+    {
+     "fuente": "LatamList",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+     "fecha": "2026-12-18T15:36:56+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1E4T0JtQmVVbWxZWG01OFV5OEIyLTJyOGlWVUxYcXBZX0hTRXFUMUtrSGJUTm9QRXVYUUF6R1FDcmw5c0w5NWJwczVHdnBpM1NxVEZNOE44SlpLNWVKX18zWnpyYmgzczZJSTZjRThBeXJxU2JwWkdCczUtVkpNdEplYmFjNnRnYUk3bUd0blpKV1BpZ2pObHFjOEszaHB5ejNuNTZfaDVUTEh5S2MwTUlaSVI?oc=5",
+     "fecha": "2026-12-19T02:12:16+00:00",
+     "medio": "contxto.com"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai cierra ronda de inversión semilla por 110 millones de dólares",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUYxQS1naWJFSmJKZFhQcmw4VjVnbEc1cXQtZDJxUGl6ZmE5Vk5lZHZJNk1YT25fMmlTUVNmTFhHbGdjaXMtRjRESTY2Y3VLZHJDOThMeHJhZDBJaEVpbGdoV1VPZlJ0ZjBOTDUyN2JNU05HQkxDdXQyeGlnd05iTTR0aUZpSl9Rc1VEaUhuTTU3MFdaSEs2T2hsVTJtdjZycW8zN0hSMWU3U1h0dURCYw?oc=5",
+     "fecha": "2026-12-18T19:18:24+00:00",
+     "medio": "Mundo Ejecutivo"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110M in a seed round through equity and debt",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+     "fecha": "2026-12-18T19:24:51+00:00",
+     "medio": "LatamList"
+    },
+    {
+     "fuente": "Contxto",
+     "tipo": "noticia",
+     "titulo": "Motai levanta $110 millones de dólares para financiar motos de trabajo en Colombia",
+     "url": "https://contxto.com/es/news/motai-levanta-110-millones-de-dolares-para-financiar-motos-de-trabajo-en-colombia/",
+     "fecha": "2026-12-18T19:01:32+00:00",
+     "medio": null
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai levanta US$110M para financiar motos de trabajo",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0pnVktsNmlKM28ySUVsQ1FHNTJKb1pqZFowdTBsRndSek5kUGVZb0Q4YXl1bktvV0VSY2FSR0tsMDNGLW5jRHF6RGkzdHRySWFxVDBuX2czUERKQm1LOFkxdXVUcmxzRm5vSE5DXy12SEVnUFdUNWEyMlhLUmdYQTlYeWJqWnBMaUdF?oc=5",
+     "fecha": "2026-12-19T19:03:30+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai raises $110m in seed round",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHhmUGZZSi1hN3ctRVNGRWJGN0xORkRiTnZXODJCYWl1anllMmt5RHBvaS1fcHlrcXkyLWhENlY3RzNjWUdCVDktYmZXVlZCV3RxZk5fczRMb29YQUM0eTFMWWo1bVhlaE1ydkdfNDZtb29zWnRHNVRmZk1NeU1lSkJiRWJ5Sjg?oc=5",
+     "fecha": "2026-12-22T00:40:19+00:00",
+     "medio": "LatinFinance"
+    },
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Motai Raises $110 Million to Finance Motorcycles for Gig Workers in Colombia",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRkRqMWFzdGFXM2dSdV92NU14U0dPNGY0WjlkNmtpNVNTTk1DSlhzZjlMOFpGTnVwejR0cmotRHd6aG55S0tmOTlIV2pnN2lBd1FrTnAwdlhlUzZzQ1ctVkt3R1BQZ3ZqRFBQX2dsN1JTdlhGbXgxTVZlc184T2dqdlh1QW04SnhocVNDaGwycHk3NUpPZFl5YzgzOHd1MTR4YklRdEQ5RWZCSC1sOGZZN3VyekNNY255eHNWeUFJNUFTVnI4SG9hMGtYU1ExdnJxTHZRRDdR?oc=5",
+     "fecha": "2026-12-29T19:25:43+00:00",
+     "medio": "NewsBreak: Local News & Alerts"
+    }
+   ],
+   "motor": "reglas"
   },
   {
    "key": "n:avla",
@@ -15153,6 +15185,49 @@
      "titulo": "Jumpad raises $2.6M in seed funding",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92WHdReUk2VGMtUEMtbmwteDZjSlEyNk9GLThSUTEtbmVkQWI5Q21FdVZlaHlZUEFKS2Vab3VCb1JaRzlKWlpBSkN2UjVnTFcyY2YtdnJWWVlSNDg5VHR5enZ0ODFJelh00gFuQVVfeXFMTkZFTmwxbVZ6NERXeWkxa0paWTMyNG13WF9FSUpuY19IenVDWkZDZ0RpNXJ6UFdPTzluMXRuSHdPUlk5ZWVGYXZtVjVTaS1RMXZQbWIzSnB1WXowOVVuNV9SM3FMTUs5dlRnMFpMN0E?oc=5",
      "fecha": "2026-12-15T23:44:16+00:00",
+     "medio": "LatamList"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:pragma",
+   "empresa": "Pragma",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "seed",
+   "monto_usd": 1750000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "Pragma raises $1.75M in seed round LatamList",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 59,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 25.0,
+    "tecnologia": 7.5,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-19T17:03:42+00:00",
+   "fecha_evidencia": "2026-12-18T16:48:23+00:00",
+   "ultima_senal": "2026-12-18T16:48:23+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Pragma raises $1.75M in seed round",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQjJaVFFmVGhLMkc5dGI2QlJfT2pxYjhWeDNfRVZodERLZFp1WmtsVWNiVGFaeS1iOU9ZSExZbzlQLVBVdEhtbXFJLVV6cW1scXdPaXM2NFJKTmVRaGtvMHpXc29uOGfSAWxBVV95cUxPTV94eDVQN2U4U3JYWlFMUjZYMVFDdV96OHV2NlIzNDRlZ2d4YmhhRHphRGlTVWdvV2dkQkREMk1DTHlXM3JZcE04MXJpXzROSjdNbDJFdWpxbzlpVUNZMmhfOURqVXdES2I3Vm0?oc=5",
+     "fecha": "2026-12-18T16:48:23+00:00",
      "medio": "LatamList"
     }
    ],
@@ -17055,49 +17130,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:bokra",
-   "empresa": "Bokra",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-a",
-   "monto_usd": 7400000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria Techish Kenya",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 50,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 7.5,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-19T17:03:42+00:00",
-   "fecha_evidencia": "2026-12-18T14:45:00+00:00",
-   "ultima_senal": "2026-12-18T14:45:00+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tUWUxUnJpdENmdHBlNWFySjk1OU9DXzB5Slc3S0FTSmEyUjJxSDhpR29TMGZLbVpjSFZaNDBKR0luN2FrdERNSVB0ZnhwMmlTeEpuWWJOcjY3c0RLZEdYaGRCVWxJaTl4aTNLVEt5LTVlX3J4?oc=5",
-     "fecha": "2026-12-18T14:45:00+00:00",
-     "medio": "Techish Kenya"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:databricks",
    "empresa": "Databricks",
    "sitio_web": null,
@@ -18315,6 +18347,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:bokra",
+   "empresa": "Bokra",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-a",
+   "monto_usd": 7400000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria Techish Kenya",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 49,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 7.5,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-19T17:03:42+00:00",
+   "fecha_evidencia": "2026-12-18T14:45:00+00:00",
+   "ultima_senal": "2026-12-18T14:45:00+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Bokra raises USD 7.4m to take its Islamic savings app to Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tUWUxUnJpdENmdHBlNWFySjk1OU9DXzB5Slc3S0FTSmEyUjJxSDhpR29TMGZLbVpjSFZaNDBKR0luN2FrdERNSVB0ZnhwMmlTeEpuWWJOcjY3c0RLZEdYaGRCVWxJaTl4aTNLVEt5LTVlX3J4?oc=5",
+     "fecha": "2026-12-18T14:45:00+00:00",
+     "medio": "Techish Kenya"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:startupminml",
    "empresa": "start-up MINML",
    "sitio_web": null,
@@ -18661,49 +18736,6 @@
    "motor": "reglas"
   },
   {
-   "key": "n:francesymago",
-   "empresa": "France's Ymago",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "desconocida",
-   "monto_usd": null,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": null,
-   "calidad": 5.0,
-   "resumen": "France's Ymago raises €540,000 to grow tanning-free leather from fungus Dealroom",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 44,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 12.5,
-    "tecnologia": 7.5,
-    "senal": 6.0,
-    "calidad": 10.0
-   },
-   "prioridad": "C",
-   "en_tesis": true,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-20T17:21:32+00:00",
-   "fecha_evidencia": "2026-12-18T05:19:56+00:00",
-   "ultima_senal": "2026-12-18T05:19:56+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "France's Ymago raises €540,000 to grow tanning-free leather from fungus",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDVZRE9hYmdVWEZualdwWkltMDgwWEFjenJWVjNBTW9jclBmM1FYTVM1ZFlSUVN3OFlzNU01RGRpSjFFM0hBQTllOHhPX2FVQ2hkLU11SjBSNHY4NExBcWtrVVZVeWFIRTNrSi1WV2xyUmhuYWpLWlRtaHdWSVFhSVU3a0ZxamdUb3JwVW5zdlFlT19IakRSWTZ4RzQ2T3p4MzVwRXJDVQ?oc=5",
-     "fecha": "2026-12-18T05:19:56+00:00",
-     "medio": "Dealroom"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
    "key": "n:croatiansportsanalyticsstartup",
    "empresa": "Croatian Sports Analytics Startup",
    "sitio_web": null,
@@ -18957,49 +18989,6 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NN1UyM1ZjTzkxUks3MmxZeGctNWxHRGFKVG0xX3o2ZUhTRDBObFIzeC1TdlUxTjROUXltX1dzOVNuXzFlN1lwNkR6Z3BhdmMtQTBQczE3SWwwUGk5ZjYyTVZYazJPejNQNjNhM3Zpemw5NmFUUWxMb19zdmpZVGc?oc=5",
      "fecha": "2026-12-31T15:34:00+00:00",
      "medio": "Merca2.es"
-    }
-   ],
-   "motor": "reglas"
-  },
-  {
-   "key": "n:savitarenterprises",
-   "empresa": "Savitar Enterprises",
-   "sitio_web": null,
-   "pais": null,
-   "ciudad": null,
-   "sector": null,
-   "etapa": "serie-b+",
-   "monto_usd": 45000000.0,
-   "inversionistas": [],
-   "fundadores": [],
-   "tecnologia": true,
-   "calidad": 5.0,
-   "resumen": "Savitar Enterprises Raises $45 Million For Utility AI Bharat Fast",
-   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
-   "mensaje": null,
-   "score": 43,
-   "desglose": {
-    "geografia": 7.5,
-    "etapa": 0.0,
-    "tecnologia": 15.0,
-    "senal": 10.5,
-    "calidad": 10.0
-   },
-   "prioridad": "Fuera de tesis",
-   "en_tesis": false,
-   "conocido": false,
-   "conocido_fuente": null,
-   "primera_vista": "2026-12-18T17:43:37+00:00",
-   "fecha_evidencia": "2026-12-18T16:07:35+00:00",
-   "ultima_senal": "2026-12-18T16:07:35+00:00",
-   "senales": [
-    {
-     "fuente": "Google News",
-     "tipo": "noticia",
-     "titulo": "Savitar Enterprises Raises $45 Million For Utility AI",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VSTFR3eW43ZGw3ZE50amlwMzFlcDFPMmZWTUJ1QjctWE9ZYmw5Tk9CNnJwSGgwS1dDOTR2WUNVdjBfVjk0bW9VbXN0dUNUZ1V3bzFwNkhSdjN4M0tNYkJ1RGFYVjNiWkxHQnR3bUYzRklITTQ1ZFZMdk1kWlh5cFhOWU9xNFhLZ1prd3VsQ0dabHVQSlRxUF9TcEJ5Zw?oc=5",
-     "fecha": "2026-12-18T16:07:35+00:00",
-     "medio": "Bharat Fast"
     }
    ],
    "motor": "reglas"
@@ -21644,6 +21633,49 @@
    "motor": "reglas"
   },
   {
+   "key": "n:savitarenterprises",
+   "empresa": "Savitar Enterprises",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "serie-b+",
+   "monto_usd": 45000000.0,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": true,
+   "calidad": 5.0,
+   "resumen": "Savitar Enterprises Raises $45 Million For Utility AI Bharat Fast",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 0.0,
+    "tecnologia": 15.0,
+    "senal": 9.0,
+    "calidad": 10.0
+   },
+   "prioridad": "Fuera de tesis",
+   "en_tesis": false,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-18T17:43:37+00:00",
+   "fecha_evidencia": "2026-12-18T16:07:35+00:00",
+   "ultima_senal": "2026-12-18T16:07:35+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "Savitar Enterprises Raises $45 Million For Utility AI",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VSTFR3eW43ZGw3ZE50amlwMzFlcDFPMmZWTUJ1QjctWE9ZYmw5Tk9CNnJwSGgwS1dDOTR2WUNVdjBfVjk0bW9VbXN0dUNUZ1V3bzFwNkhSdjN4M0tNYkJ1RGFYVjNiWkxHQnR3bUYzRklITTQ1ZFZMdk1kWlh5cFhOWU9xNFhLZ1prd3VsQ0dabHVQSlRxUF9TcEJ5Zw?oc=5",
+     "fecha": "2026-12-18T16:07:35+00:00",
+     "medio": "Bharat Fast"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
    "key": "n:ukgreenhydrogenstartup",
    "empresa": "UK green hydrogen start-up",
    "sitio_web": null,
@@ -21682,6 +21714,49 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUw3ZXVwLVNYN240OTVtX24xbE0wY2ZCS1NDaHJnUUxSaTNpdnFiWFJVbnFSbVFaY0NSa1hJZFlKSXhCRUZHcjI3N1BxUjNub2s2M3lSTm5XUUdzRkdBLXJobVQzUjFTVzZmOFJKdl9FUU1iOExxaXF3allwWTVPdC1JRU1wMWpHa0dSSEI1WnJYcEVQbkZ1RWhjcVlxcjlvOVF2MWxfRmhSQWVoWnBwNVUxOXhnRHJOQWJzOVJyVUlQNEFHU1RJNkN6RVhqbm93?oc=5",
      "fecha": "2026-12-07T08:00:00+00:00",
      "medio": "Hydrogen Insight"
+    }
+   ],
+   "motor": "reglas"
+  },
+  {
+   "key": "n:francesymago",
+   "empresa": "France's Ymago",
+   "sitio_web": null,
+   "pais": null,
+   "ciudad": null,
+   "sector": null,
+   "etapa": "desconocida",
+   "monto_usd": null,
+   "inversionistas": [],
+   "fundadores": [],
+   "tecnologia": null,
+   "calidad": 5.0,
+   "resumen": "France's Ymago raises €540,000 to grow tanning-free leather from fungus Dealroom",
+   "razon": "Clasificado por reglas (sin LLM): calidad neutral salvo aceleradora reconocida.",
+   "mensaje": null,
+   "score": 42,
+   "desglose": {
+    "geografia": 7.5,
+    "etapa": 12.5,
+    "tecnologia": 7.5,
+    "senal": 4.5,
+    "calidad": 10.0
+   },
+   "prioridad": "C",
+   "en_tesis": true,
+   "conocido": false,
+   "conocido_fuente": null,
+   "primera_vista": "2026-12-20T17:21:32+00:00",
+   "fecha_evidencia": "2026-12-18T05:19:56+00:00",
+   "ultima_senal": "2026-12-18T05:19:56+00:00",
+   "senales": [
+    {
+     "fuente": "Google News",
+     "tipo": "noticia",
+     "titulo": "France's Ymago raises €540,000 to grow tanning-free leather from fungus",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDVZRE9hYmdVWEZualdwWkltMDgwWEFjenJWVjNBTW9jclBmM1FYTVM1ZFlSUVN3OFlzNU01RGRpSjFFM0hBQTllOHhPX2FVQ2hkLU11SjBSNHY4NExBcWtrVVZVeWFIRTNrSi1WV2xyUmhuYWpLWlRtaHdWSVFhSVU3a0ZxamdUb3JwVW5zdlFlT19IakRSWTZ4RzQ2T3p4MzVwRXJDVQ?oc=5",
+     "fecha": "2026-12-18T05:19:56+00:00",
+     "medio": "Dealroom"
     }
    ],
    "motor": "reglas"
@@ -22599,15 +22674,15 @@
   }
  ],
  "metricas": {
-  "actualizado": "2026-12-31T19:50:46+00:00",
+  "actualizado": "2027-01-01T19:52:12+00:00",
   "baseline_mes": 60,
   "meta_incremental_mes": 6,
-  "calificados_30d": 78,
-  "prioridad_a_30d": 10,
-  "incremento_vs_baseline": 1.3,
-  "cumplimiento_meta": 13.0,
-  "total_deals": 471,
-  "total_calificados": 259,
+  "calificados_30d": 72,
+  "prioridad_a_30d": 8,
+  "incremento_vs_baseline": 1.2,
+  "cumplimiento_meta": 12.0,
+  "total_deals": 472,
+  "total_calificados": 258,
   "conocidos_detectados": 2,
   "por_semana": {
    "2026-10-12": 23,
@@ -22619,25 +22694,25 @@
    "2026-11-23": 31,
    "2026-11-30": 22,
    "2026-12-07": 20,
-   "2026-12-14": 22,
+   "2026-12-14": 20,
    "2026-12-21": 17,
-   "2026-12-28": 3
+   "2026-12-28": 4
   },
   "por_fuente": {
-   "Google News": 141,
+   "Google News": 140,
    "Get on Board": 99,
-   "LatamList": 21,
+   "LatamList": 20,
    "Startups Latam": 13,
    "Y Combinator": 7,
-   "Contxto": 3,
+   "Contxto": 2,
    "Techla Media": 1
   },
   "por_pais": {
    "Chile": 102,
    "?": 86,
    "México": 19,
-   "Colombia": 17,
    "Argentina": 17,
+   "Colombia": 16,
    "Uruguay": 5,
    "Perú": 4,
    "Venezuela": 3,
@@ -22648,84 +22723,6 @@
    "Ecuador": 1
   },
   "corridas": [
-   {
-    "inicio": "2026-12-02T10:51:27+00:00",
-    "fin": "2026-12-02T10:52:06+00:00",
-    "senales_crudas": 267,
-    "descartadas_prefiltro": 113,
-    "procesadas": 36,
-    "deals_nuevos": 13,
-    "calificados_nuevos": 3,
-    "motor": "llm",
-    "fuentes": [
-     {
-      "fuente": "LatamList",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Contxto",
-      "ok": true,
-      "senales": 12,
-      "error": null
-     },
-     {
-      "fuente": "Startupeable",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
-     },
-     {
-      "fuente": "TechCrunch LatAm",
-      "ok": true,
-      "senales": 0,
-      "error": null
-     },
-     {
-      "fuente": "Pulso Social",
-      "ok": false,
-      "senales": 0,
-      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
-     },
-     {
-      "fuente": "Startups Latam",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Techla Media",
-      "ok": true,
-      "senales": 10,
-      "error": null
-     },
-     {
-      "fuente": "Google News",
-      "ok": true,
-      "senales": 174,
-      "error": null
-     },
-     {
-      "fuente": "Y Combinator",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Hacker News",
-      "ok": true,
-      "senales": 4,
-      "error": null
-     },
-     {
-      "fuente": "Get on Board",
-      "ok": true,
-      "senales": 43,
-      "error": null
-     }
-    ]
-   },
    {
     "inicio": "2026-12-03T15:03:13+00:00",
     "fin": "2026-12-03T15:04:06+00:00",
@@ -24984,6 +24981,84 @@
       "fuente": "Get on Board",
       "ok": true,
       "senales": 36,
+      "error": null
+     }
+    ]
+   },
+   {
+    "inicio": "2027-01-01T19:51:27+00:00",
+    "fin": "2027-01-01T19:52:12+00:00",
+    "senales_crudas": 206,
+    "descartadas_prefiltro": 90,
+    "procesadas": 9,
+    "deals_nuevos": 1,
+    "calificados_nuevos": 1,
+    "motor": "llm",
+    "fuentes": [
+     {
+      "fuente": "LatamList",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Contxto",
+      "ok": false,
+      "senales": 0,
+      "error": "525 Server Error: <none> for url: https://contxto.com/es/feed/"
+     },
+     {
+      "fuente": "Startupeable",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://startupeable.com/feed/"
+     },
+     {
+      "fuente": "TechCrunch LatAm",
+      "ok": true,
+      "senales": 0,
+      "error": null
+     },
+     {
+      "fuente": "Pulso Social",
+      "ok": false,
+      "senales": 0,
+      "error": "404 Client Error: Not Found for url: https://pulsosocial.com/feed/"
+     },
+     {
+      "fuente": "Startups Latam",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Techla Media",
+      "ok": true,
+      "senales": 10,
+      "error": null
+     },
+     {
+      "fuente": "Google News",
+      "ok": true,
+      "senales": 134,
+      "error": null
+     },
+     {
+      "fuente": "Y Combinator",
+      "ok": true,
+      "senales": 2,
+      "error": null
+     },
+     {
+      "fuente": "Hacker News",
+      "ok": true,
+      "senales": 5,
+      "error": null
+     },
+     {
+      "fuente": "Get on Board",
+      "ok": true,
+      "senales": 35,
       "error": null
      }
     ]
